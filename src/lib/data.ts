@@ -1,283 +1,627 @@
+/*
+ * All site copy lives here. Pages only read from this file.
+ *
+ * Optional fields: if a field is left empty ("" or removed), the section that
+ * uses it is hidden on the live site. Look for "TODO" comments to find the
+ * places that still need your own text, numbers or pictures.
+ */
+
+export const site = {
+  name: "Halenur Gürel",
+  shortName: "HALENUR",
+  location: "İzmir · Open to remote",
+  // TODO: put your CV in /public (e.g. /public/halenur-gurel-cv.pdf) and set the path here.
+  // While this is empty, every "Download CV" button stays hidden.
+  cvUrl: "",
+};
+
+export const contact = {
+  email: "halenur.gurel@hotmail.com",
+  linkedin: "https://www.linkedin.com/in/halenurgurel/",
+  instagram: "https://instagram.com/itshalegurel",
+  github: "https://github.com/halenurgurel",
+};
+
+export const nav = [
+  { label: "Journey", href: "/journey" },
+  { label: "Work", href: "/work" },
+  { label: "Skills", href: "/skills" },
+  { label: "Experience", href: "/experience" },
+  { label: "Contact", href: "#contact" },
+];
+
+export const footer = {
+  title: "Looking for someone to own your social?",
+};
+
+/* ------------------------------------------------------------------ */
+/* Home                                                                */
+/* ------------------------------------------------------------------ */
+
+export const home = {
+  hello: "Hi, I'm Hale.",
+  title: "Social media, from the comment box to the content plan.",
+  intro:
+    "Social media and content specialist. I've looked after customers in the DMs, run brand channels, read the data behind them, and grown my own audience as a creator.",
+  photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gürel" },
+  pillarsTitle: "What I bring to a social team",
+  pillarsNote: "six sides of the same job →",
+  stats: [
+    { value: "5 yrs", label: "In social media, since 2021" },
+    {
+      value: "7",
+      label: "Platforms: Instagram, TikTok, YouTube, LinkedIn, Spotify, X, Facebook",
+    },
+    { value: "4", label: "Brands: SunExpress, Eva Commerce, Ravlexo, Vueria" },
+    { value: "12+", label: "Months creating on my own channels" },
+  ],
+  /* Short cards on Home. The Skills page uses the longer `pillars` list below. */
+  pillars: [
+    {
+      title: "Social media customer relations",
+      text: "3+ years answering, calming and winning back customers for SunExpress Airlines on Instagram, X and Facebook.",
+      href: "/work/customer-relations",
+    },
+    {
+      title: "Content strategy & management",
+      text: "Planning calendars, writing scripts and running brand channels from idea to published post.",
+      href: "/skills",
+    },
+    {
+      title: "Video & podcast production",
+      text: "Short and long form editing in CapCut, and a podcast series produced end to end.",
+      href: "/skills",
+    },
+    {
+      title: "Data & analytics",
+      text: "KPI and monthly reports, Google Analytics, and an API-based YouTube data pipeline.",
+      href: "/skills",
+    },
+    {
+      title: "Algorithms & trends",
+      text: "Studying what each platform rewards, and testing formats on my own channels first.",
+      href: "/work/my-channels",
+    },
+    {
+      title: "Creator on my own channels",
+      text: "Growing itshalegurel on Instagram, TikTok and YouTube for over a year.",
+      href: "/work/my-channels",
+    },
+  ],
+  journeyTitle: "My journey",
+  journeyIntro:
+    "Sociology taught me how people behave. Customer relations taught me how they talk to brands. Code and content taught me how to reach them.",
+  workTitle: "Selected work",
+};
+
+/* The six skill pillars on the Skills page. */
+export const pillars = [
+  {
+    title: "Social media customer relations",
+    long: "Answering in public, calmly and fast. Turning a complaint into a follower.",
+    tags: [
+      "Inbox and comment management",
+      "Crisis-aware replies",
+      "Sentiment tracking",
+      "CRM and sales personas",
+    ],
+    href: "/work/customer-relations",
+  },
+  {
+    title: "Content strategy & management",
+    long: "From content pillars to a calendar the team can actually keep.",
+    tags: [
+      "Content strategy & planning",
+      "Brand positioning",
+      "Scriptwriting & copywriting",
+      "LinkedIn newsletter",
+      "Notion workflows",
+    ],
+    href: "/work/brand-content",
+  },
+  {
+    title: "Video & podcast production",
+    long: "Shooting, editing and cutting one recording into many pieces.",
+    tags: [
+      "Short & long form editing",
+      "CapCut",
+      "Podcast production end to end",
+      "Canva carousels & visuals",
+    ],
+    href: "/work/brand-content",
+  },
+  {
+    title: "Data & analytics",
+    long: "Reports that end with a decision, not just a chart.",
+    tags: [
+      "Monthly & weekly KPI reports",
+      "Google Analytics & SEO",
+      "Meta Business",
+      "API-based YouTube reporting",
+    ],
+    href: "/work/brand-content",
+  },
+  {
+    title: "Algorithms & trends",
+    long: "Watching what each platform rewards, then testing it on my own channels.",
+    tags: [
+      "Trend & competitor monitoring",
+      "Hook and format testing",
+      "Instagram & TikTok analytics",
+    ],
+    href: "/work/my-channels",
+  },
+  {
+    title: "AI-powered content",
+    long: "Using AI to move faster without losing the human voice.",
+    tags: [
+      "Claude & Claude Design",
+      "GPT Image",
+      "Higgsfield, Sora, Veo3, Nano Banana",
+      "Static to motion visuals",
+    ],
+    href: "/work/brand-content",
+  },
+];
+
+export const learning = [
+  "Digital Marketing Bootcamp · Digital Hub",
+  "Full-Stack Web Development · GoIT",
+  "Meta Business 101",
+  "Power of Storytelling · Neoskola",
+  "McKinsey Forward Program",
+  "Understanding JIRA · Udemy",
+];
+
+/* ------------------------------------------------------------------ */
+/* Journey                                                             */
+/* ------------------------------------------------------------------ */
+
+export const journeyPage = {
+  kicker: "my journey",
+  title: "From sociology to social media.",
+  intro:
+    "Six chapters that look different on paper, and each one is part of how I work today.",
+};
+
+export const journey = [
+  {
+    period: "2014 – 2019",
+    short: "2014–19",
+    title: "Studying people",
+    where: "BA Sociology (English), İzmir University of Economics",
+    summary: "BA Sociology, İzmir University of Economics. Full scholarship.",
+    text: "Full merit scholarship. Social research methods, consumer behaviour and how groups make decisions.",
+    gave: "why people do what they do",
+    image: { src: "/images/journey/campus.jpg", alt: "Graduation day", position: "center 30%" },
+  },
+  {
+    period: "2021 – 2025",
+    short: "2021–25",
+    title: "Talking to customers",
+    where: "Social Media Customer Relations, Turkcell Global Bilgi for SunExpress Airlines",
+    summary: "Social media customer relations for SunExpress Airlines.",
+    text: "Three and a half years in an airline's Instagram, X and Facebook inbox: solving problems in public, updating content, tracking competitors and reporting KPIs every week.",
+    gave: "how people talk to brands",
+    image: { src: "/images/journey/work.jpg", alt: "At work for SunExpress", position: "center 30%" },
+  },
+  {
+    period: "2024",
+    short: "2024",
+    title: "Learning the craft",
+    where: "Digital Marketing Bootcamp, Digital Hub",
+    summary: "Digital Marketing Bootcamp: SEO, Meta Business, influencer marketing.",
+    text: "Performance marketing on Meta, SEO with Semrush and Google Analytics, influencer marketing and viral content strategy.",
+    gave: "the marketing toolbox",
+    image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "left center" },
+  },
+  {
+    period: "2025 – 2026",
+    short: "2025–26",
+    title: "Learning how products are built",
+    where: "Full-Stack Bootcamp at GoIT, then JuniusTech and Invora",
+    summary: "Full-Stack bootcamp, then front-end roles. I learned how products are built.",
+    text: "React, TypeScript and Next.js. Agile teams, code reviews, and designing interfaces people find easy.",
+    gave: "how to think in systems",
+    image: { src: "/images/journey/coding.jpg", alt: "My coding setup", position: "center 55%" },
+  },
+  {
+    period: "2026",
+    short: "2026",
+    title: "Running brand channels",
+    where: "Marketing Specialist, Eva Commerce",
+    summary: "Marketing Specialist: podcast, video and brand social for an ecommerce group.",
+    text: "A podcast from zero, Reels, LinkedIn and YouTube, two sub-brands, and monthly reports built on the data.",
+    gave: "putting it all together",
+    image: { src: "/images/journey/filming.jpg", alt: "Selfie while filming", position: "center 30%" },
+  },
+  {
+    period: "Now",
+    short: "Now",
+    title: "Creating on my own channels",
+    where: "itshalegurel on Instagram, TikTok and YouTube",
+    summary: "Creating on my own channels and looking for my next brand.",
+    text: "Testing formats and hooks on my own audience, and looking for the next brand to grow.",
+    gave: "what's next",
+    image: { src: "/images/journey/creator.jpg", alt: "Shooting creator content", position: "center 35%" },
+  },
+];
+
+/* ------------------------------------------------------------------ */
+/* Work                                                                */
+/* ------------------------------------------------------------------ */
+
+export const workPage = {
+  kicker: "selected work",
+  title: "Work that started conversations.",
+  intro:
+    "Three kinds of work: talking to customers, building brand channels, and growing my own.",
+  insideTitle: "Inside the brand work",
+  insideNote: "smaller pieces →",
+};
+
+export type Tone = "coral" | "navy" | "paper";
+
+export const caseStudies = [
+  {
+    slug: "my-channels",
+    tone: "coral" as Tone,
+    label: "My own channels",
+    longLabel: "My own channels",
+    title: "Growing itshalegurel",
+    teaser: "Who each post is for, the hook, and why it landed.",
+    description:
+      "Who each post is for, the hook, and why it landed. Plus what I've learned about each platform's algorithm.",
+    image: {
+      src: "/images/work/instagram-profile.jpg",
+      alt: "Instagram profile of itshalegurel",
+      kind: "phone" as const,
+      background: "#8F3322",
+    },
+  },
+  {
+    slug: "customer-relations",
+    tone: "navy" as Tone,
+    label: "Customer relations",
+    longLabel: "Customer relations · SunExpress Airlines",
+    title: "Turning complaints into loyal followers",
+    teaser: "How I handled an airline's social inbox, and what the KPI reports showed.",
+    description:
+      "How I handled an airline's social inbox for three and a half years, and what the weekly KPI reports showed.",
+    image: {
+      src: "/images/work/sunexpress.jpg",
+      alt: "SunExpress Airlines illustration",
+      kind: "contain" as const,
+      background: "#F29200",
+    },
+  },
+  {
+    slug: "brand-content",
+    tone: "paper" as Tone,
+    label: "Brand content",
+    longLabel: "Brand content · Eva Commerce",
+    title: "A podcast, Reels and LinkedIn for a B2B brand",
+    teaser: "Why we made each format and how I shot and edited it.",
+    description:
+      "Why we made each format, how I shot and edited it, and what changed.",
+    image: {
+      src: "/images/work/eva-accelerate.jpg",
+      alt: "Eva Commerce post for Amazon Accelerate 2026",
+      kind: "contain" as const,
+      background: "#FFFFFF",
+    },
+  },
+];
+
+/* ---------- Case study: my own channels ---------- */
+
+export const myChannels = {
+  kicker: "case study · my own channels",
+  title: "I test ideas on my own audience first.",
+  intro:
+    "Over a year of growing itshalegurel on Instagram, TikTok and YouTube: what I post, who it's for, and what the numbers taught me.",
+  stats: [
+    { value: "6.4K", label: "Instagram followers" },
+    { value: "171", label: "Instagram posts" },
+    { value: "3", label: "Platforms: Instagram, TikTok, YouTube" },
+    { value: "12+", label: "Months creating" },
+  ],
+  profileTitle: "The profile today",
+  profileText:
+    "A beauty channel built around nail polish, makeup and skincare. Every post is a small test: a hook, a format, a time of day.",
+  // TODO: describe 2–3 audiences. Section is hidden while this list is empty.
+  // Example: { title: "Students on a budget", text: "Who they are, what they want, what makes them save or share." }
+  audiences: [] as { title: string; text: string }[],
+  // TODO: add your best posts. Section is hidden while this list is empty.
+  // image: put the cover in /public/images/work/ and write its path, e.g. "/images/work/post-1.jpg"
+  posts: [] as {
+    format: string;
+    title: string;
+    image?: string;
+    madeFor: string;
+    hook: string;
+    whyItWorked: string;
+    howIEdited: string;
+    results: { value: string; label: string }[];
+  }[],
+  // TODO: what each platform rewards and how you test it. Section is hidden while empty.
+  algorithms: [] as { platform: string; text: string }[],
+};
+
+/* ---------- Case study: customer relations ---------- */
+
+export const customerRelations = {
+  kicker: "case study · customer relations",
+  title: "Turning complaints into loyal followers.",
+  intro:
+    "Three and a half years answering SunExpress Airlines customers in public, on Instagram, X and Facebook.",
+  facts: [
+    { label: "Role", value: "Social Media Customer Relations Specialist" },
+    { label: "Where", value: "Turkcell Global Bilgi for SunExpress" },
+    { label: "When", value: "Oct 2021 – Feb 2025" },
+    { label: "Channels", value: "Instagram · X · Facebook" },
+  ],
+  // TODO: airline customers write when something has gone wrong. Describe the volume,
+  // the tone, and why answering well in public mattered. Hidden while empty.
+  challenge: "",
+  handled: [
+    "Answered and resolved inquiries across three platforms, often while the whole timeline was watching",
+    "Kept the brand's social content fresh and in line with current trends",
+    "Monitored brand and competitor conversations, turning them into insights for B2B clients",
+    "Prepared weekly KPI reports: engagement, audience demographics and sentiment",
+    "Joined B2B meetings to shape CRM solutions, sales personas and social selling",
+  ],
+  // TODO: walk through one real (anonymised) conversation. Hidden while empty.
+  proudReply: {
+    text: "",
+    images: [] as { src: string; alt: string }[],
+  },
+  results: [
+    { value: "+100%", label: "Customer loyalty growth, year on year" },
+    { value: "+75%", label: "Customer satisfaction" },
+    { value: "+80%", label: "User engagement on refreshed content" },
+  ],
+  // TODO: how talking to customers every day shapes the way you write content now. Hidden while empty.
+  taught: "",
+};
+
+/* ---------- Case study: brand content ---------- */
+
+export const brandContent = {
+  kicker: "case study · brand content",
+  title: "A podcast, Reels and LinkedIn for a B2B brand.",
+  intro:
+    "What I built for Eva Commerce, an ecommerce services group: why we made each format, and how I made it.",
+  facts: [
+    { label: "Role", value: "Marketing Specialist" },
+    { label: "Company", value: "Eva Commerce" },
+    { label: "When", value: "2026" },
+    { label: "Tools", value: "CapCut · Canva · Notion · AI tools" },
+  ],
+  // For each block, "why" and "changed" are optional (hidden while empty).
+  // images: put files in /public/images/work/ and list them like { src: "/images/work/x.jpg", alt: "..." }
+  blocks: [
+    {
+      id: "podcast",
+      label: "Podcast",
+      title: "Connected Commerce, from zero",
+      why: "", // TODO: the goal of the podcast and who it was for
+      how: "Guest outreach, scripting, recording and editing, then cutting clips for Shorts, Instagram and LinkedIn.",
+      changed: "", // TODO: episodes published, listens, guests
+      images: [] as { src: string; alt: string }[],
+    },
+    {
+      id: "instagram",
+      label: "Instagram",
+      title: "Reels and a daily rhythm",
+      why: "", // TODO: what the account looked like before, and who the brand needed to reach
+      how: "Introduced Reels, a daily posting cadence and branded Story Highlights; carousels in Canva; motion from AI visuals.",
+      changed: "Average views per post up more than 400% in 90 days.",
+      images: [] as { src: string; alt: string }[],
+    },
+    {
+      id: "linkedin",
+      label: "LinkedIn",
+      title: "Newsletter and CEO posts",
+      why: "", // TODO: why LinkedIn mattered for a B2B brand
+      how: "Wrote the company newsletter and designed a CEO amplification plan with original posts and reposts.",
+      changed: "In 90 days: impressions +41%, page views +40%, new followers +32%.",
+      images: [] as { src: string; alt: string }[],
+    },
+    {
+      id: "youtube",
+      label: "YouTube",
+      title: "Marketplace Monday and a channel brought back",
+      why: "", // TODO: why restart the channel
+      how: "Filmed, edited and produced the Marketplace Monday series in CapCut, and moved reporting to an API data pipeline.",
+      changed: "Views and watch time grew sharply in 90 days.",
+      images: [] as { src: string; alt: string }[],
+    },
+    {
+      id: "sub-brands",
+      label: "Sub-brands",
+      title: "Positioning Ravlexo and Vueria",
+      why: "", // TODO: what each sub-brand needed
+      how: "Developed social media positioning for Ravlexo and wrote employee-generated content scripts for Vueria.",
+      changed: "", // TODO: launch, first posts, reception
+      images: [] as { src: string; alt: string }[],
+    },
+  ],
+};
+
+/* ------------------------------------------------------------------ */
+/* Skills                                                              */
+/* ------------------------------------------------------------------ */
+
+export const skillsPage = {
+  kicker: "what i bring",
+  title: "Six sides of the same job.",
+  intro:
+    "Social media is customer care, content, production, data and a bit of algorithm-reading. Here is what I bring to each.",
+};
+
+/* ------------------------------------------------------------------ */
+/* Experience                                                          */
+/* ------------------------------------------------------------------ */
+
+export const experiencePage = {
+  kicker: "experience",
+  title: "Five years in social, with a product detour.",
+  intro:
+    "Every role, in full. Social and content work first, with the product years that taught me how digital things get built.",
+};
+
 export const experience = [
   {
     role: "Marketing Specialist",
     company: "Eva Commerce",
-    companyUrl: "https://eva.guru",
+    // TODO: set your end month, e.g. "Jul 2026 – Dec 2026"
+    period: "2026",
     location: "Remote",
-    period: "Jul 2026 – Present",
-    current: true,
+    tag: "Brand content",
     bullets: [
-      "Lead partnership development, running outreach to ecommerce agencies for referral partnerships and leading partnership meetings with agencies and technology partners",
-      "Launched and run the Connected Commerce podcast series end to end, covering guest outreach, scripting, editing, and distribution across YouTube, YouTube Shorts, Spotify, Instagram, and LinkedIn",
-      "Rebuilt Instagram strategy by introducing Reels, a daily posting cadence, and branded Story Highlights, increasing average views per post by over 400% in 90 days",
-      "Grew the LinkedIn company page within 90 days: impressions up 41%, reactions up 90%, page views up 40%, unique visitors up 27%, and new followers up 32%",
-      "Write and publish the company LinkedIn newsletter, and designed a CEO amplification strategy using original posts and reposts from the CEO’s personal account to extend reach",
-      "Reactivated the YouTube channel, growing views by over 999% and watch time by 419% in 90 days",
-      "Film, edit, and produce the Marketplace Monday video series, and edit employee-generated videos and on-camera content in CapCut",
-      "Developed and launched social media brand positioning for Ravlexo, and wrote employee-generated content scripts for Vueria, both technology subsidiaries of Eva Commerce",
-      "Manage the client case study and testimonial pipeline, organizing success stories by type for sales use, and created promotional materials for the Amazon brand intelligence report service",
-      "Design Instagram and LinkedIn carousels and blog visuals in Canva, and create images and videos with AI tools (GPT Image, Higgsfield, Claude), turning static visuals into motion videos via Claude Design",
-      "Produce SEO-focused blog articles informed by Google Analytics insights, and drive community engagement through timely responses to comments",
-      "Track and report LinkedIn, Instagram, and YouTube performance in monthly reports, migrating YouTube reporting to an API-based data pipeline; manage content workflows in Notion",
+      "Launched and ran the Connected Commerce podcast end to end: guest outreach, scripting, editing and distribution across YouTube, Shorts, Spotify, Instagram and LinkedIn",
+      "Rebuilt the Instagram strategy with Reels, a daily posting cadence and branded Story Highlights",
+      "Grew the LinkedIn company page, wrote the company newsletter and designed a CEO amplification strategy",
+      "Reactivated the YouTube channel; filmed, edited and produced the Marketplace Monday video series in CapCut",
+      "Built social media brand positioning for Ravlexo and wrote employee-generated content scripts for Vueria",
+      "Ran the client case study and testimonial pipeline, and partnership outreach to ecommerce agencies",
+      "Designed carousels and blog visuals in Canva, and created images and video with AI tools",
+      "Tracked LinkedIn, Instagram and YouTube in monthly reports, moving YouTube reporting to an API-based pipeline",
     ],
-    accent: "var(--color-mauve)",
   },
   {
-    role: "Front-end Developer",
+    role: "Front-End Developer",
     company: "Invora",
-    location: "Remote",
     period: "Apr 2026 – Jul 2026",
-    current: false,
+    location: "Remote",
+    tag: "Product",
     bullets: [
-      "Developed an enterprise-scale SaaS product using React, Redux Toolkit, Next.js, and TypeScript, with a focus on scalable front-end architecture",
-      "Made user-centered design decisions throughout the development process to ensure intuitive and accessible UI",
-      "Audited API endpoints against UI requirements, identifying gaps and providing structured feedback to the backend team, tracked in a detailed Notion table",
-      "Contributed to full-stack features, bridging client-side logic with overall product structure",
+      "Built an enterprise SaaS product with React, Redux Toolkit, Next.js and TypeScript",
+      "Designed the product's UX and UI with user-centred, accessible decisions",
+      "Audited API endpoints against UI needs and tracked gaps with the backend team in Notion",
     ],
-    accent: "var(--color-rose)",
   },
   {
     role: "Full-Stack Web Developer Intern",
     company: "JuniusTech",
-    location: "Remote",
     period: "Jan 2026 – Mar 2026",
-    current: false,
+    location: "Remote",
+    tag: "Product",
     bullets: [
-      "Contributed to real-world web development projects within a professional Agile team environment, participating in daily standups, sprint planning, and task management using Juniflow which is JuniusTech's custom Agile project management tool.",
-      "Built responsive and dynamic user interfaces using React, TypeScript, and Tailwind CSS; collaborated through code reviews and pull requests to ensure code quality and consistency.",
-      "Took on increasing back - end responsibility. Built REST API modules with NestJS and MongoDB as part of Therhappy, a full- stack online therapy platform: JWT - based auth flows, admin approval pipeline, session booking system with an i18n(EN / TR) React frontend with strict TypeScript throughout.",
+      "Worked in an Agile team with daily standups, sprint planning and code reviews",
+      "Built React, TypeScript and Tailwind interfaces, and NestJS and MongoDB API modules for an online therapy platform",
     ],
-    accent: "var(--color-amber)",
   },
   {
     role: "Social Media Customer Relations Specialist",
     company: "Turkcell Global Bilgi · SunExpress Airlines",
-    location: "İzmir, Turkey",
     period: "Oct 2021 – Feb 2025",
-    current: false,
+    location: "İzmir, Türkiye",
+    tag: "Customer relations",
     bullets: [
-      "Achieved over 100% customer loyalty growth by managing and responding to customer inquiries across Instagram, Twitter, and Facebook on an annual basis.",
-      "Developed and executed a comprehensive social media content and engagement strategy to enhance SunExpress Airlines’ brand visibility and online reputation.",
-      "Monitored brand - related and competitor social media trends to deliver strategic insights for B2B clients and support informed decision- making.",
-      "Compiled and presented weekly KPI reports, including engagement analytics, audience demographics, and sentiment analysis, to guide strategic planning.",
-      "Participated in B2B meetings to offer CRM solutions, define sales personas, and optimize social media - based sales strategies.",
+      "Managed and answered customer conversations across Instagram, X and Facebook",
+      "Resolved customer issues in public channels with clear, calm troubleshooting",
+      "Kept SunExpress social content fresh and aligned with current trends",
+      "Monitored brand and competitor trends to give B2B clients strategic insight",
+      "Prepared weekly KPI reports: engagement, audience demographics and sentiment",
+      "Joined B2B meetings on CRM solutions, sales personas and social selling",
     ],
-    accent: "var(--color-mint)",
-  },
-];
-
-export const skills = [
-  {
-    category: "Marketing & Strategy",
-    accent: "var(--color-mauve)",
-    bg: "rgba(162, 153, 184, 0.08)",
-    border: "rgba(162, 153, 184, 0.18)",
-    items: [
-      "Content Strategy & Planning",
-      "Social Media Strategy & Analytics",
-      "Partnership Development & Outreach",
-      "Brand Positioning",
-      "Brand Reputation Management",
-      "Social Media Listening and Interactions",
-      "SEO & Google Analytics",
-      "Meta Business",
-    ],
-  },
-  {
-    category: "Content Creation",
-    accent: "var(--color-amber)",
-    bg: "rgba(255, 184, 118, 0.08)",
-    border: "rgba(255, 184, 118, 0.18)",
-    items: [
-      "Podcast Production",
-      "Short & Long Form Video Editing",
-      "Scriptwriting & Copywriting",
-      "LinkedIn Newsletter & Blog Writing",
-      "Canva",
-      "CapCut",
-      "Notion",
-      "AI Tools (Claude, Claude Design, GPT Image, Higgsfield, Sora, Veo3, Nano Banana)",
-    ],
-  },
-  {
-    category: "Technical",
-    accent: "var(--color-rose)",
-    bg: "rgba(227, 112, 131, 0.08)",
-    border: "rgba(227, 112, 131, 0.18)",
-    items: ["JavaScript/TypeScript", "HTML & CSS/Tailwind CSS", "JIRA"],
-  },
-];
-
-export const projects = [
-  {
-    title: "Psychologists Services",
-    subtitle: "Therapist Discovery & Booking Platform",
-    role: "Solo Developer",
-    period: "May 2026",
-    description:
-      "A full-stack platform for discovering and booking sessions with licensed psychologists. Features a searchable therapist directory with sorting and pagination, favorites management, and appointment scheduling. All backed by Firebase Firestore with protected routes for authenticated users.",
-    tech: [
-      "Next.js 16",
-      "React 19",
-      "TypeScript",
-      "Tailwind CSS v4",
-      "Firebase Auth",
-      "Firestore",
-      "Zustand",
-      "React Hook Form",
-      "Yup",
-    ],
-    github: "https://github.com/halenurgurel/psychologists-services",
-    live: "https://hales-psychologist-services.vercel.app/",
-    screenshots: [
-      "/screenshots/psy1.png",
-      "/screenshots/psy2.png",
-      "/screenshots/psy3.png",
-      "/screenshots/psy4.png",
-      "/screenshots/psy5.png",
-      "/screenshots/psy6.png",
-      "/screenshots/psy7.png",
-    ] as string[],
-  },
-  {
-    title: "Travel Trucks",
-    subtitle: "Camper Van Rental Platform",
-    role: "Solo Developer",
-    period: "Apr 2026",
-    description:
-      "A camper van rental browsing platform with filtering by equipment and vehicle type, favourites management, and a booking form. Built with a focus on clean UX and responsive layout.",
-    tech: [
-      "React 19",
-      "Redux Toolkit",
-      "React Router v7",
-      "Axios",
-      "Tailwind CSS v4",
-      "MUI Icons",
-      "Vite",
-      "Sonner",
-      "react-photo-view",
-      "react-day-picker",
-    ],
-    github: "https://github.com/halenurgurel/travel-trucks",
-    live: "https://halenur-gurel-travel-trucks.vercel.app/",
-    screenshots: [
-      "/screenshots/travel-trucks1.png",
-      "/screenshots/travel-trucks2.png",
-      "/screenshots/travel-trucks3.png",
-    ] as string[],
-  },
-
-  {
-    title: "CinePink",
-    subtitle: "Movie Discovery App",
-    role: "Solo Developer",
-    period: "Feb 2026 - Apr 2026",
-    description:
-      "A personal movie discovery app built with a bold pink aesthetic. Features movie browsing, search, and detailed film pages powered by a public movie API.",
-    tech: [
-      "React 19",
-      "React Router v7",
-      "Tailwind CSS v4",
-      "Firebase",
-      "TMDB API",
-      "Axios",
-      "Swiper",
-      "MUI Icons",
-      "Sonner",
-    ],
-    github: "https://github.com/halenurgurel/cinepink",
-    live: "https://cinepink.vercel.app/",
-    screenshots: [
-      "/screenshots/cinepink1.png",
-      "/screenshots/cinepink2.png",
-      "/screenshots/cinepink3.png",
-      "/screenshots/cinepink4.png",
-    ] as string[],
-  },
-  {
-    title: "Slim Mom",
-    subtitle: "Calorie Tracker App",
-    role: "Team Leader · Scrum Master",
-    period: "Mar 2026 – Apr 2026",
-    description:
-      "A full-stack calorie tracking application built during GoIT Node.js Bootcamp. Led team coordination and Agile workflow while delivering key features including user authentication, daily calorie calculation, food diary management, and product database search.",
-    tech: ["React", "Redux Toolkit", "Node.js", "Express", "MongoDB"],
-    github: "https://github.com/halenurgurel/slim-moms",
-    live: "https://goit-slim-moms.vercel.app/",
-    screenshots: ["/screenshots/slim-mom1.png"] as string[],
-  },
-  {
-    title: "Money Guard",
-    subtitle: "FinTech Project",
-    role: "Team Leader · Scrum Master",
-    period: "Mar 2026 – Apr 2026",
-    description:
-      "Led a team of 8 to build a React-based personal finance tracker. Managed sprint planning, task distribution, and Git workflow while contributing to core features including income/expense management, category-based statistics, and live exchange rates via Monobank API.",
-    tech: ["React", "Redux Toolkit", "Chart.js", "Monobank API"],
-    github: "https://github.com/halenurgurel/money-guard",
-    live: "https://goit-react-money-guard.vercel.app/",
-    screenshots: [
-      "/screenshots/money-guard1.png",
-      "/screenshots/money-guard2.png",
-    ] as string[],
-  },
-  {
-    title: "Cinemania",
-    subtitle: "Movie Search App",
-    role: "Scrum Master",
-    period: "Jan 2026 – Feb 2026",
-    description:
-      "A collaborative cinema-themed web application built with a team of 7 developers as part of GoIT training. Features dynamic content rendering, DOM manipulation, and responsive design with an Agile-style Git workflow using branching and pull requests.",
-    tech: ["Vanilla JavaScript", "HTML", "CSS", "Vite"],
-    github: "https://github.com/halenurgurel/cinemania",
-    live: "https://january-javascript-project.github.io/cinemania/",
-    screenshots: [
-      "/screenshots/cinemania1.png",
-      "/screenshots/cinemania2.png",
-      "/screenshots/cinemania3.png",
-      "/screenshots/cinemania4.png",
-    ] as string[],
   },
 ];
 
 export const education = [
   {
+    period: "Sep 2025 – Apr 2026",
     degree: "Full-Stack Web Developer Bootcamp",
     school: "GoIT Global",
-    period: "2025 – 2026",
-    accent: "var(--color-rose)",
-    bullets: [
-      "React, Redux Toolkit, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL",
-      "Team Leader & Scrum Master on 2 graduation projects (Slim Mom, Money Guard)",
-      "Agile workflow: sprint planning, daily standups, PR-based Git collaboration",
-    ],
   },
   {
+    period: "Jun – Aug 2024",
     degree: "Digital Marketing Bootcamp",
     school: "Digital Hub",
-    period: "2024",
-    accent: "var(--color-amber)",
-    bullets: [
-      "Performance marketing, SEO, Meta Business, Google Ads, influencer campaigns",
-      "Content strategy, audience segmentation, and conversion funnel optimisation",
-    ],
   },
   {
-    degree: "BA Sociology (English)",
-    school: "İzmir University of Economics",
     period: "2014 – 2019",
-    detail: "Full scholarship",
-    accent: "var(--color-mint)",
-    bullets: [
-      "Full merit scholarship, ranked in top percentile nationwide university entrance exam",
-      "Focus on social research methods, consumer behaviour, and organisational dynamics",
-    ],
+    degree: "BA Sociology (English)",
+    school: "İzmir University of Economics · Full scholarship",
   },
 ];
 
-export const contact = {
-  email: "halenur.gurel@hotmail.com",
-  github: "https://github.com/halenurgurel",
-  linkedin: "https://www.linkedin.com/in/halenurgurel/",
-  instagram: "https://instagram.com/itshalegurel",
+export const certificates = [
+  "Power of Storytelling · Neoskola",
+  "Meta Business 101 · Digital Hub",
+  "Digital Marketing · Digital Hub",
+  "McKinsey Forward Program",
+  "Understanding JIRA · Udemy",
+];
+
+export const languages = ["Turkish · Native", "English · Advanced"];
+
+/* ------------------------------------------------------------------ */
+/* Dev projects (footer link only)                                     */
+/* ------------------------------------------------------------------ */
+
+export const devPage = {
+  kicker: "the product side",
+  title: "I also speak developer.",
+  intro:
+    "A year of React, TypeScript and Next.js taught me how digital products are built. That helps me work with product and tech teams as a marketer.",
 };
+
+export const projects = [
+  {
+    title: "Psychologists Services",
+    role: "Solo",
+    period: "May 2026",
+    summary: "Therapist discovery & booking · Next.js · Firebase · Zustand",
+    github: "https://github.com/halenurgurel/psychologists-services",
+    live: "https://hales-psychologist-services.vercel.app/",
+    image: "/screenshots/psy1.png",
+  },
+  {
+    title: "Travel Trucks",
+    role: "Solo",
+    period: "Apr 2026",
+    summary: "Camper van rental · React · Redux Toolkit · React Router",
+    github: "https://github.com/halenurgurel/travel-trucks",
+    live: "https://halenur-gurel-travel-trucks.vercel.app/",
+    image: "/screenshots/travel-trucks1.png",
+  },
+  {
+    title: "CinePink",
+    role: "Solo",
+    period: "2026",
+    summary: "Movie discovery · React · Firebase · TMDB API",
+    github: "https://github.com/halenurgurel/cinepink",
+    live: "https://cinepink.vercel.app/",
+    image: "/screenshots/cinepink1.png",
+  },
+  {
+    title: "Slim Mom",
+    role: "Team lead",
+    period: "2026",
+    summary: "Calorie tracker · React · Node.js · MongoDB",
+    github: "https://github.com/halenurgurel/slim-moms",
+    live: "https://goit-slim-moms.vercel.app/",
+    image: "/screenshots/slim-mom1.png",
+  },
+  {
+    title: "Money Guard",
+    role: "Team lead of 8",
+    period: "2026",
+    summary: "Personal finance tracker · React · Redux · Chart.js",
+    github: "https://github.com/halenurgurel/money-guard",
+    live: "https://goit-react-money-guard.vercel.app/",
+    image: "/screenshots/money-guard1.png",
+  },
+  {
+    title: "Cinemania",
+    role: "Scrum master",
+    period: "2026",
+    summary: "Movie search · Vanilla JS · Vite",
+    github: "https://github.com/halenurgurel/cinemania",
+    live: "https://january-javascript-project.github.io/cinemania/",
+    image: "/screenshots/cinemania1.png",
+  },
+];

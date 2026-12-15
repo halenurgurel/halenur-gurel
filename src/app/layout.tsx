@@ -1,43 +1,45 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Caveat, Inter, Syne } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
-import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import "./globals.css";
 
 const inter = Inter({
   variable: "--font-inter",
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin"],
+const syne = Syne({
+  variable: "--font-syne",
+  subsets: ["latin", "latin-ext"],
+  weight: ["500", "600", "700"],
   display: "swap",
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
+const caveat = Caveat({
+  variable: "--font-caveat",
+  subsets: ["latin", "latin-ext"],
+  weight: ["500"],
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Halenur Gürel - Portfolio",
-  description: "Personal portfolio of Halenur Gürel",
-
+  metadataBase: new URL("https://halenur-gurel.vercel.app"),
+  title: {
+    default: "Halenur Gürel · Social media & content",
+    template: "%s · Halenur Gürel",
+  },
+  description:
+    "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
   openGraph: {
-    title: "Halenur Gurel - Portfolio",
+    title: "Halenur Gürel · Social media & content",
     description:
-      "Full-Stack Developer with a background in Social Media Marketing and UX.",
-    url: "",
-    siteName: "Halenur Gurel",
+      "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
+    siteName: "Halenur Gürel",
     images: [
       {
-        url: "/public/halenur-gurel.jpg",
-        width: 1200,
-        height: 630,
-        alt: "Halenur Gurel",
+        url: "/halenur-gurel.jpg",
+        alt: "Halenur Gürel",
       },
     ],
     locale: "en_US",
@@ -53,11 +55,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      suppressHydrationWarning
-      className={`${inter.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${syne.variable} ${caveat.variable}`}
     >
-      <body className="min-h-screen flex flex-col antialiased">
-        <ThemeProvider>{children}</ThemeProvider>
+      <body className="min-h-screen antialiased">
+        {children}
         <Analytics />
       </body>
     </html>
