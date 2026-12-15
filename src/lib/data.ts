@@ -1,10 +1,15 @@
 /*
  * All site copy lives here. Pages only read from this file.
  *
- * Optional fields: if a field is left empty ("" or removed), the section that
- * uses it is hidden on the live site. Look for "TODO" comments to find the
- * places that still need your own text, numbers or pictures.
+ * Placeholders: text in [square brackets] is a placeholder that is shown on the
+ * live site until you replace it. Search this file for "[" to find them all.
+ * Pictures with src: "" show a grey box with their label; put your file in
+ * /public/images/work/ and write its path, e.g. src: "/images/work/reel.jpg".
+ *
+ * Optional fields: if a text is "" or a list is empty, that section is hidden.
  */
+
+import type { Picture } from "@/components/ui/PictureSlot";
 
 export const site = {
   name: "Halenur Gürel",
@@ -148,6 +153,7 @@ export const pillars = [
       "Trend & competitor monitoring",
       "Hook and format testing",
       "Instagram & TikTok analytics",
+      "[your method]",
     ],
     href: "/work/my-channels",
   },
@@ -329,23 +335,60 @@ export const myChannels = {
   profileTitle: "The profile today",
   profileText:
     "A beauty channel built around nail polish, makeup and skincare. Every post is a small test: a hook, a format, a time of day.",
-  // TODO: describe 2–3 audiences. Section is hidden while this list is empty.
-  // Example: { title: "Students on a budget", text: "Who they are, what they want, what makes them save or share." }
-  audiences: [] as { title: string; text: string }[],
-  // TODO: add your best posts. Section is hidden while this list is empty.
-  // image: put the cover in /public/images/work/ and write its path, e.g. "/images/work/post-1.jpg"
-  posts: [] as {
+  // Who you make content for (2–3 audiences).
+  audiences: [
+    { title: "[Audience 1]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
+    { title: "[Audience 2]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
+    { title: "[Audience 3]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
+  ],
+  // Your best posts. Add or remove items to change how many are shown.
+  posts: [
+    {
+      format: "[Reel / Carousel / TikTok]",
+      title: "[Post title or topic]",
+      image: { src: "", alt: "Post 01 cover" },
+      madeFor: "[Target audience]",
+      hook: "[First line or first 2 seconds]",
+      whyItWorked: "[Trend, timing, relatability, format]",
+      howIEdited: "[Cuts, captions, sound, cover]",
+      results: [
+        { value: "[views]", label: "Views" },
+        { value: "[saves]", label: "Saves" },
+        { value: "[shares]", label: "Shares" },
+        { value: "[follows]", label: "Follows from post" },
+      ],
+    },
+    {
+      format: "[Reel / Carousel / TikTok]",
+      title: "[Post title or topic]",
+      image: { src: "", alt: "Post 02 cover" },
+      madeFor: "[Target audience]",
+      hook: "[First line or first 2 seconds]",
+      whyItWorked: "[Trend, timing, relatability, format]",
+      howIEdited: "[Cuts, captions, sound, cover]",
+      results: [
+        { value: "[views]", label: "Views" },
+        { value: "[saves]", label: "Saves" },
+        { value: "[shares]", label: "Shares" },
+        { value: "[follows]", label: "Follows from post" },
+      ],
+    },
+  ] as {
     format: string;
     title: string;
-    image?: string;
+    image: Picture;
     madeFor: string;
     hook: string;
     whyItWorked: string;
     howIEdited: string;
     results: { value: string; label: string }[];
   }[],
-  // TODO: what each platform rewards and how you test it. Section is hidden while empty.
-  algorithms: [] as { platform: string; text: string }[],
+  // What each platform rewards and how you test it.
+  algorithms: [
+    { platform: "Instagram", text: "[What you've noticed this platform rewards, and how you test it.]" },
+    { platform: "TikTok", text: "[What you've noticed this platform rewards, and how you test it.]" },
+    { platform: "YouTube", text: "[What you've noticed this platform rewards, and how you test it.]" },
+  ],
 };
 
 /* ---------- Case study: customer relations ---------- */
@@ -361,9 +404,8 @@ export const customerRelations = {
     { label: "When", value: "Oct 2021 – Feb 2025" },
     { label: "Channels", value: "Instagram · X · Facebook" },
   ],
-  // TODO: airline customers write when something has gone wrong. Describe the volume,
-  // the tone, and why answering well in public mattered. Hidden while empty.
-  challenge: "",
+  challenge:
+    "[Airline customers write when something has gone wrong: a delay, lost luggage, a refund. Describe the volume, the tone, and why answering well in public mattered for the brand.]",
   handled: [
     "Answered and resolved inquiries across three platforms, often while the whole timeline was watching",
     "Kept the brand's social content fresh and in line with current trends",
@@ -371,18 +413,23 @@ export const customerRelations = {
     "Prepared weekly KPI reports: engagement, audience demographics and sentiment",
     "Joined B2B meetings to shape CRM solutions, sales personas and social selling",
   ],
-  // TODO: walk through one real (anonymised) conversation. Hidden while empty.
+  // One real (anonymised) conversation. Blur names and photos in the screenshots.
   proudReply: {
-    text: "",
-    images: [] as { src: string; alt: string }[],
+    text: "[Walk through one real (anonymised) conversation: what the customer needed, how you answered, and how it ended.]",
+    images: [
+      { src: "", alt: "Anonymised complaint", ratio: "4 / 5" },
+      { src: "", alt: "My reply and the outcome", ratio: "4 / 5" },
+    ] as Picture[],
   },
   results: [
     { value: "+100%", label: "Customer loyalty growth, year on year" },
     { value: "+75%", label: "Customer satisfaction" },
     { value: "+80%", label: "User engagement on refreshed content" },
   ],
-  // TODO: how talking to customers every day shapes the way you write content now. Hidden while empty.
-  taught: "",
+  // Shown under the numbers. Leave "" to hide.
+  resultsNote: "[Add context: how each was measured and over what period.]",
+  taught:
+    "[How talking to customers every day shapes the way you write content now: tone, empathy, speed.]",
 };
 
 /* ---------- Case study: brand content ---------- */
@@ -395,56 +442,72 @@ export const brandContent = {
   facts: [
     { label: "Role", value: "Marketing Specialist" },
     { label: "Company", value: "Eva Commerce" },
-    { label: "When", value: "2026" },
+    { label: "When", value: "Jul 2026 – [end]" },
     { label: "Tools", value: "CapCut · Canva · Notion · AI tools" },
   ],
-  // For each block, "why" and "changed" are optional (hidden while empty).
-  // images: put files in /public/images/work/ and list them like { src: "/images/work/x.jpg", alt: "..." }
+  // For each block: why we made it, how you made it, what changed, and pictures.
   blocks: [
     {
       id: "podcast",
       label: "Podcast",
       title: "Connected Commerce, from zero",
-      why: "", // TODO: the goal of the podcast and who it was for
-      how: "Guest outreach, scripting, recording and editing, then cutting clips for Shorts, Instagram and LinkedIn.",
-      changed: "", // TODO: episodes published, listens, guests
-      images: [] as { src: string; alt: string }[],
+      why: "[The goal of the podcast and who it was for.]",
+      how: "Guest outreach, scripting, recording and editing, then cutting clips for Shorts, Instagram and LinkedIn. [Your editing process.]",
+      changed: "[Episodes published, listens, guests.]",
+      images: [
+        { src: "", alt: "Episode cover", ratio: "1 / 1" },
+        { src: "", alt: "Recording still", ratio: "16 / 9" },
+        { src: "", alt: "Short clip", ratio: "9 / 16" },
+      ] as Picture[],
     },
     {
       id: "instagram",
       label: "Instagram",
       title: "Reels and a daily rhythm",
-      why: "", // TODO: what the account looked like before, and who the brand needed to reach
-      how: "Introduced Reels, a daily posting cadence and branded Story Highlights; carousels in Canva; motion from AI visuals.",
-      changed: "Average views per post up more than 400% in 90 days.",
-      images: [] as { src: string; alt: string }[],
+      why: "[What the account looked like before, and who the brand needed to reach.]",
+      how: "Introduced Reels, a daily posting cadence and branded Story Highlights; carousels in Canva; motion from AI visuals. [Your hooks and cuts.]",
+      changed: "Average views per post up more than 400% in 90 days. [From X to Y.]",
+      images: [
+        { src: "", alt: "Reel", ratio: "9 / 16" },
+        { src: "", alt: "Carousel", ratio: "4 / 5" },
+        { src: "", alt: "Highlights", ratio: "1 / 1" },
+      ] as Picture[],
     },
     {
       id: "linkedin",
       label: "LinkedIn",
       title: "Newsletter and CEO posts",
-      why: "", // TODO: why LinkedIn mattered for a B2B brand
+      why: "[Why LinkedIn mattered for a B2B brand.]",
       how: "Wrote the company newsletter and designed a CEO amplification plan with original posts and reposts.",
-      changed: "In 90 days: impressions +41%, page views +40%, new followers +32%.",
-      images: [] as { src: string; alt: string }[],
+      changed: "In 90 days: impressions +41%, page views +40%, new followers +32%. [Add real numbers.]",
+      images: [
+        { src: "", alt: "Newsletter", ratio: "4 / 5" },
+        { src: "", alt: "CEO post", ratio: "4 / 5" },
+      ] as Picture[],
     },
     {
       id: "youtube",
       label: "YouTube",
       title: "Marketplace Monday and a channel brought back",
-      why: "", // TODO: why restart the channel
+      why: "[Why restart the channel.]",
       how: "Filmed, edited and produced the Marketplace Monday series in CapCut, and moved reporting to an API data pipeline.",
-      changed: "Views and watch time grew sharply in 90 days.",
-      images: [] as { src: string; alt: string }[],
+      changed: "Views and watch time grew sharply in 90 days. [From X to Y views.]",
+      images: [
+        { src: "", alt: "Video thumbnail", ratio: "16 / 9" },
+        { src: "", alt: "Series still", ratio: "16 / 9" },
+      ] as Picture[],
     },
     {
       id: "sub-brands",
       label: "Sub-brands",
       title: "Positioning Ravlexo and Vueria",
-      why: "", // TODO: what each sub-brand needed
+      why: "[What each sub-brand needed.]",
       how: "Developed social media positioning for Ravlexo and wrote employee-generated content scripts for Vueria.",
-      changed: "", // TODO: launch, first posts, reception
-      images: [] as { src: string; alt: string }[],
+      changed: "[Launch, first posts, reception.]",
+      images: [
+        { src: "", alt: "Ravlexo visual", ratio: "1 / 1" },
+        { src: "", alt: "Vueria script or still", ratio: "9 / 16" },
+      ] as Picture[],
     },
   ],
 };
@@ -475,8 +538,7 @@ export const experience = [
   {
     role: "Marketing Specialist",
     company: "Eva Commerce",
-    // TODO: set your end month, e.g. "Jul 2026 – Dec 2026"
-    period: "2026",
+    period: "Jul 2026 – [end]",
     location: "Remote",
     tag: "Brand content",
     bullets: [

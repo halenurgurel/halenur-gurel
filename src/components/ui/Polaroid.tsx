@@ -30,14 +30,20 @@ export default function Polaroid({
       style={{ transform: `rotate(${rotate}deg)` }}
     >
       <div className="relative aspect-square w-full overflow-hidden">
-        <Image
-          src={src}
-          alt={alt}
-          fill
-          sizes={sizes}
-          className="object-cover"
-          style={{ objectPosition: position }}
-        />
+        {src ? (
+          <Image
+            src={src}
+            alt={alt}
+            fill
+            sizes={sizes}
+            className="object-cover"
+            style={{ objectPosition: position }}
+          />
+        ) : (
+          <div className="flex size-full items-center justify-center bg-[#ddd5c6] p-2 text-center text-[13px] text-muted">
+            {alt}
+          </div>
+        )}
       </div>
       <span
         className={cx(

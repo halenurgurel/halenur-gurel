@@ -2,9 +2,11 @@
 export default function StatBand({
   stats,
   size = "lg",
+  note,
 }: {
   stats: { value: string; label: string }[];
   size?: "lg" | "md";
+  note?: string;
 }) {
   return (
     <section className="bg-coral-dark text-white">
@@ -25,6 +27,9 @@ export default function StatBand({
             </span>
           </div>
         ))}
+        {note && (
+          <p className="col-span-full m-0 text-[15px] text-[#f6e3dc]">{note}</p>
+        )}
       </div>
     </section>
   );

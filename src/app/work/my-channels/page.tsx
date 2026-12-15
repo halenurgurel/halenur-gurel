@@ -75,16 +75,14 @@ export default function MyChannelsPage() {
                 key={p.title}
                 className="flex flex-wrap items-center gap-12 border-t border-[#d3c9b8] py-12"
               >
-                {p.image && (
-                  <div className="mx-auto w-full max-w-[280px] flex-[0_1_280px] p-3 md:mx-0">
-                    <Polaroid
-                      src={p.image}
-                      alt={p.title}
-                      caption={`post ${String(i + 1).padStart(2, "0")}`}
-                      rotate={i % 2 ? 2 : -2}
-                    />
-                  </div>
-                )}
+                <div className="mx-auto w-full max-w-[280px] flex-[0_1_280px] p-3 md:mx-0">
+                  <Polaroid
+                    src={p.image.src}
+                    alt={p.image.alt}
+                    caption={`post ${String(i + 1).padStart(2, "0")}`}
+                    rotate={i % 2 ? 2 : -2}
+                  />
+                </div>
                 <div className="flex min-w-0 flex-[999_1_480px] flex-col gap-5">
                   <div className="flex flex-col gap-1.5">
                     <span className="font-display text-[15px] font-semibold text-coral-dark">
