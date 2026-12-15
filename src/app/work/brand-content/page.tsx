@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Footer from "@/components/layout/Footer";
 import PageHero from "@/components/layout/PageHero";
 import CaseFacts from "@/components/ui/CaseFacts";
+import PictureSlot from "@/components/ui/PictureSlot";
 import NextCase from "@/components/ui/NextCase";
 import { Container, Label } from "@/components/ui/Section";
 import { brandContent as bc } from "@/lib/data";
@@ -47,17 +47,9 @@ export default function BrandContentPage() {
                 ))}
               </div>
               {b.images.length > 0 && (
-                <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-3">
+                <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,240px))] items-start gap-3">
                   {b.images.map((img) => (
-                    <Image
-                      key={img.src}
-                      src={img.src}
-                      alt={img.alt}
-                      width={800}
-                      height={800}
-                      sizes="(max-width: 768px) 100vw, 400px"
-                      className="h-auto w-full rounded"
-                    />
+                    <PictureSlot key={img.alt} picture={img} />
                   ))}
                 </div>
               )}

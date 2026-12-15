@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Footer from "@/components/layout/Footer";
 import PageHero from "@/components/layout/PageHero";
 import CaseFacts from "@/components/ui/CaseFacts";
 import CaseSection from "@/components/ui/CaseSection";
+import PictureSlot from "@/components/ui/PictureSlot";
 import NextCase from "@/components/ui/NextCase";
 import { Container } from "@/components/ui/Section";
 import StatBand from "@/components/ui/StatBand";
@@ -45,15 +45,7 @@ export default function CustomerRelationsPage() {
             {cr.proudReply.images.length > 0 && (
               <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-3">
                 {cr.proudReply.images.map((img) => (
-                  <Image
-                    key={img.src}
-                    src={img.src}
-                    alt={img.alt}
-                    width={600}
-                    height={900}
-                    sizes="(max-width: 768px) 100vw, 400px"
-                    className="h-auto w-full rounded"
-                  />
+                  <PictureSlot key={img.alt} picture={img} />
                 ))}
               </div>
             )}
@@ -61,7 +53,7 @@ export default function CustomerRelationsPage() {
         )}
       </Container>
 
-      <StatBand stats={cr.results} size="md" />
+      <StatBand stats={cr.results} size="md" note={cr.resultsNote} />
 
       {cr.taught && (
         <Container className="py-24">
