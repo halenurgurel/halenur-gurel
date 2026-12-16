@@ -2,7 +2,7 @@
 
 # Project: halenur-gurel Portfolio
 
-Personal portfolio site for Halenur Gürel (social media & content). Multi-page Next.js 16 App Router site with React 19 and Tailwind CSS v4.
+Personal portfolio site for Halenur Gurel (social media & content). Multi-page Next.js 16 App Router site with React 19 and Tailwind CSS v4.
 
 ## Tech Stack
 
@@ -23,16 +23,16 @@ src/
     globals.css                   # Tailwind import + design tokens (@theme inline)
     page.tsx                      # Home: hero, pillars, stat band, journey preview, selected work
     journey/page.tsx              # Six chapters with polaroids
-    work/page.tsx                 # Case study list + "Inside the brand work"
+    work/page.tsx                 # Work cards (newest first)
     work/my-channels/page.tsx     # Case study: own creator channels
     work/customer-relations/page.tsx  # Case study: SunExpress customer relations
     work/brand-content/page.tsx   # Case study: Eva Commerce brand content
     skills/page.tsx
     experience/page.tsx
-    dev/page.tsx                  # Web dev projects (linked from the footer only)
+    dev/page.tsx                  # Web dev projects (linked from "See the projects" cards on Home and Work)
   components/
     layout/  Header.tsx (active nav link), PageHero.tsx (navy hero), Footer.tsx (contact CTA)
-    ui/      Button, Polaroid, StatBand, WorkCard, CaseFacts, CaseSection, NextCase, Section (Container, SectionHeading, Label, Pill)
+    ui/      Button, Polaroid, StatBand, WorkCard, CaseFacts, NextCase, Reel (video), Carousel (swipe), FormatBlock, Section (Container, SectionHeading, Label, Pill)
   lib/
     data.ts                       # ALL copy, numbers and image paths
     cx.ts                         # className join helper

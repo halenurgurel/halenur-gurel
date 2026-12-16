@@ -5,7 +5,7 @@ import { Container } from "./Section";
 export default function NextCase({
   href,
   title,
-  label = "Next case",
+  label = "Next",
 }: {
   href: string;
   title: string;
@@ -14,7 +14,7 @@ export default function NextCase({
   return (
     <section className="border-t border-[#d3c9b8]">
       <Container className="flex flex-col gap-3 py-20">
-        <span className="font-hand text-[26px] text-coral-dark">{label}</span>
+        <span className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">{label}</span>
         <Link
           href={href}
           className="font-display text-[clamp(30px,3.4vw,46px)] font-semibold tracking-[-0.02em]"

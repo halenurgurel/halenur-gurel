@@ -1,64 +1,175 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Footer from "@/components/layout/Footer";
 import PageHero from "@/components/layout/PageHero";
 import CaseFacts from "@/components/ui/CaseFacts";
-import PictureSlot from "@/components/ui/PictureSlot";
+import Carousel from "@/components/ui/Carousel";
+import FormatBlock, { MediaItem } from "@/components/ui/FormatBlock";
 import NextCase from "@/components/ui/NextCase";
-import { Container, Label } from "@/components/ui/Section";
+import Reel from "@/components/ui/Reel";
+import { Container } from "@/components/ui/Section";
 import { brandContent as bc } from "@/lib/data";
 
-export const metadata: Metadata = { title: "Brand content case study" };
+export const metadata: Metadata = { title: "Eva Commerce brand content" };
 
 export default function BrandContentPage() {
+  const { podcast, marketplaceMonday: mm, bigDealDays: bdd, accelerate, fullService } = bc;
+
   return (
     <main className="overflow-hidden">
       <PageHero kicker={bc.kicker} title={bc.title} intro={bc.intro}>
         <CaseFacts facts={bc.facts} />
       </PageHero>
 
-      <Container className="flex flex-col pb-16 pt-10">
-        {bc.blocks.map((b, i) => {
-          const columns = [
-            { label: "Why we made it", text: b.why },
-            { label: "How I made & edited it", text: b.how },
-            { label: "What changed", text: b.changed },
-          ].filter((c) => c.text);
-
-          return (
-            <article
-              key={b.id}
-              id={b.id}
-              className="flex scroll-mt-8 flex-col gap-7 border-t border-[#d3c9b8] py-14 first:border-t-0"
-            >
-              <div className="flex flex-col gap-2">
-                <span className="font-display text-[15px] font-semibold text-coral-dark">
-                  {String(i + 1).padStart(2, "0")} · {b.label}
+      <Container className="pb-24 pt-6">
+        {/* 01 Podcast */}
+        <FormatBlock id="podcast" first kicker={podcast.kicker} title={podcast.title} columns={podcast.columns}>
+          <div className="flex flex-wrap items-stretch gap-6">
+            <MediaItem width={270} caption={podcast.cover.caption}>
+              <Image
+                src={podcast.cover.src}
+                alt={podcast.cover.alt}
+                width={806}
+                height={1390}
+                sizes="270px"
+                className="block h-auto w-full rounded-[18px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+              />
+            </MediaItem>
+            <MediaItem width={270} caption={podcast.reel.caption}>
+              <Reel src={podcast.reel.src} poster={podcast.reel.poster} label={podcast.reel.label} />
+            </MediaItem>
+            <div className="flex min-w-0 flex-[1_1_280px] flex-col justify-between gap-6 rounded-[18px] bg-navy p-7 text-cream md:p-9">
+              <div className="flex flex-col gap-3">
+                <span className="font-hand text-[30px] leading-none text-gold">{podcast.highlight.note}</span>
+                <span className="font-display text-2xl font-semibold leading-[1.2]">
+                  {podcast.highlight.quote}
                 </span>
-                <h2 className="m-0 font-display text-[clamp(28px,3vw,36px)] font-semibold tracking-[-0.02em]">
-                  {b.title}
-                </h2>
-              </div>
-              <div className="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-7">
-                {columns.map((c) => (
-                  <div key={c.label} className="flex flex-col gap-2">
-                    <Label>{c.label}</Label>
-                    <span className="text-base leading-[1.65]">{c.text}</span>
-                  </div>
-                ))}
-              </div>
-              {b.images.length > 0 && (
-                <div className="grid grid-cols-[repeat(auto-fit,minmax(180px,240px))] items-start gap-3">
-                  {b.images.map((img) => (
-                    <PictureSlot key={img.alt} picture={img} />
+                <span className="text-[15px] leading-relaxed text-sub">{podcast.highlight.text}</span>
+                <div className="flex gap-7 pt-1.5">
+                  {podcast.highlight.stats.map((s) => (
+                    <div key={s.label} className="flex flex-col gap-0.5">
+                      <span
+                        className={`font-display text-[28px] font-semibold ${s.highlight ? "text-gold" : "text-cream"}`}
+                      >
+                        {s.value}
+                      </span>
+                      <span className="text-[13px] text-sub">{s.label}</span>
+                    </div>
                   ))}
                 </div>
-              )}
-            </article>
-          );
-        })}
+              </div>
+              <div className="flex flex-col gap-2.5">
+                {podcast.highlight.links.map((l) => (
+                  <a
+                    key={l.href}
+                    href={l.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold underline underline-offset-4"
+                  >
+                    {l.label}
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </FormatBlock>
+
+        {/* 02 Marketplace Monday */}
+        <FormatBlock id="marketplace-monday" kicker={mm.kicker} title={mm.title} columns={mm.columns}>
+          <div className="flex flex-wrap items-start gap-6">
+            <a
+              href={mm.youtube.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-w-0 flex-[1_1_440px] flex-col gap-2.5"
+            >
+              <Image
+                src={mm.youtube.image.src}
+                alt={mm.youtube.image.alt}
+                width={680}
+                height={376}
+                sizes="(max-width: 768px) 100vw, 520px"
+                className="block h-auto w-full rounded-[14px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+              />
+              <span className="text-[15px] font-semibold">{mm.youtube.label}</span>
+            </a>
+            <MediaItem width={270} caption={mm.reel.caption}>
+              <Reel
+                src={mm.reel.src}
+                poster={mm.reel.poster}
+                label={mm.reel.label}
+                ratio="391 / 626"
+                fit="contain"
+              />
+            </MediaItem>
+            <MediaItem width={352} caption={mm.carousel.caption}>
+              <Carousel slides={mm.carousel.slides} label="Marketplace Monday carousel" />
+            </MediaItem>
+          </div>
+        </FormatBlock>
+
+        {/* 03 Prime Big Deal Days */}
+        <FormatBlock id="big-deal-days" kicker={bdd.kicker} title={bdd.title} columns={bdd.columns}>
+          <div className="flex flex-wrap items-start gap-6">
+            {bdd.carousels.map((c) => (
+              <MediaItem
+                key={c.tag}
+                width={270}
+                tag={c.tag}
+                caption={`${c.caption} Swipe for ${c.slides.length} slides →`}
+              >
+                <Carousel slides={c.slides} label={`Prime Big Deal Days: ${c.tag}`} sizes="270px" />
+              </MediaItem>
+            ))}
+          </div>
+        </FormatBlock>
+
+        {/* 04 Amazon Accelerate */}
+        <FormatBlock id="accelerate" kicker={accelerate.kicker} title={accelerate.title} columns={accelerate.columns}>
+          <div className="flex flex-wrap items-start gap-6">
+            {accelerate.items.map((item) => (
+              <MediaItem
+                key={item.tag}
+                width={item.kind === "image" ? 300 : 220}
+                tag={item.tag}
+                caption={item.caption}
+              >
+                {item.kind === "video" ? (
+                  <Reel src={item.src} poster={item.poster} label={item.alt} />
+                ) : (
+                  <Image
+                    src={item.src}
+                    alt={item.alt}
+                    width={800}
+                    height={804}
+                    sizes="300px"
+                    className="block h-auto w-full rounded-[14px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+                  />
+                )}
+              </MediaItem>
+            ))}
+          </div>
+        </FormatBlock>
+
+        {/* 05 Full service */}
+        <FormatBlock id="full-service" kicker={fullService.kicker} title={fullService.title} columns={fullService.columns}>
+          <div className="flex flex-wrap items-start gap-8">
+            {fullService.carousels.map((c) => (
+              <MediaItem
+                key={c.tag}
+                width={352}
+                tag={c.tag}
+                caption={`${c.caption} Swipe for ${c.slides.length} slides →`}
+              >
+                <Carousel slides={c.slides} label={`${c.tag} full-service carousel`} />
+              </MediaItem>
+            ))}
+          </div>
+        </FormatBlock>
       </Container>
 
-      <NextCase href="/work/my-channels" title="Growing itshalegurel" />
+      <NextCase href="/work/customer-relations" title="Managing an airline's reputation on social" />
       <Footer />
     </main>
   );
