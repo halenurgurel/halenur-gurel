@@ -9,6 +9,10 @@ type Props = {
   position?: string;
   size?: "sm" | "lg";
   sizes?: string;
+  /* "contain" shows the whole picture (e.g. a certificate) instead of filling the frame. */
+  fit?: "cover" | "contain";
+  /* Frame shape; square by default. */
+  aspect?: string;
 };
 
 /* White-framed photo with a handwritten caption. */
@@ -20,6 +24,8 @@ export default function Polaroid({
   position = "center",
   size = "lg",
   sizes = "300px",
+  fit = "cover",
+  aspect = "1 / 1",
 }: Props) {
   return (
     <div
@@ -29,14 +35,14 @@ export default function Polaroid({
       )}
       style={{ transform: `rotate(${rotate}deg)` }}
     >
-      <div className="relative aspect-square w-full overflow-hidden">
+      <div className="relative w-full overflow-hidden bg-white" style={{ aspectRatio: aspect }}>
         {src ? (
           <Image
             src={src}
             alt={alt}
             fill
             sizes={sizes}
-            className="object-cover"
+            className={fit === "contain" ? "object-contain" : "object-cover"}
             style={{ objectPosition: position }}
           />
         ) : (

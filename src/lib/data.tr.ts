@@ -45,11 +45,11 @@ export const nav = [
 
 export const footer = {
   title: "Sosyal medyanızı emanet edebileceğiniz birini mi arıyorsunuz?",
-  emailMe: "E-posta gönder ↗",
 };
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
 export const ui = {
+  social: { email: "E-posta gönder", linkedin: "LinkedIn", instagram: "Instagram", github: "GitHub" },
   langSwitch: { label: "EN", title: "English" },
   meta: {
     siteTitle: "Halenur Gurel · Sosyal medya ve içerik",
@@ -68,9 +68,6 @@ export const ui = {
   home: {
     seeMyWork: "Çalışmalarımı gör ↗",
     downloadCv: "CV'yi indir",
-    email: "E-posta ↗",
-    linkedin: "LinkedIn ↗",
-    instagram: "Instagram ↗",
     readJourney: "Hikâyenin tamamı →",
     allWork: "Tüm çalışmalar →",
     learningTitle: "Öğrenmeye devam",
@@ -274,6 +271,7 @@ export const journey = [
       src: "/images/journey/campus.jpg",
       alt: "Graduation day",
       position: "center 30%",
+      wide: false,
     },
   },
   {
@@ -289,6 +287,7 @@ export const journey = [
       src: "/images/journey/work.jpg",
       alt: "At work for SunExpress",
       position: "center 30%",
+      wide: false,
     },
   },
   {
@@ -303,7 +302,8 @@ export const journey = [
     image: {
       src: "/images/journey/bootcamp.jpg",
       alt: "Digital Marketing Bootcamp certificate",
-      position: "left center",
+      position: "center",
+      wide: true,
     },
   },
   {
@@ -318,6 +318,7 @@ export const journey = [
       src: "/images/journey/coding.jpg",
       alt: "My coding setup",
       position: "center 55%",
+      wide: false,
     },
   },
   {
@@ -333,6 +334,7 @@ export const journey = [
       src: "/images/journey/frontend.jpg",
       alt: "At my desk as a front-end developer",
       position: "center",
+      wide: false,
     },
   },
   {
@@ -348,6 +350,7 @@ export const journey = [
       src: "/images/journey/filming.jpg",
       alt: "Selfie while filming",
       position: "center 30%",
+      wide: false,
     },
   },
   {
@@ -362,6 +365,7 @@ export const journey = [
       src: "/images/journey/creator.jpg",
       alt: "Shooting creator content",
       position: "center 35%",
+      wide: false,
     },
   },
 ];

@@ -6,6 +6,7 @@ import Button from "@/components/ui/Button";
 import Polaroid from "@/components/ui/Polaroid";
 import StatBand from "@/components/ui/StatBand";
 import { Container, Pill } from "@/components/ui/Section";
+import SocialLinks from "@/components/ui/SocialLinks";
 import WorkCard from "@/components/ui/WorkCard";
 import { getContent, localHref, type Lang } from "@/lib/i18n";
 
@@ -44,27 +45,15 @@ export default function Home({ lang }: { lang: Lang }) {
                 </Button>
               )}
             </div>
-            <div className="flex flex-wrap items-center gap-x-[22px] gap-y-2.5 text-[15px]">
+            <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
               <span className="font-hand text-2xl text-gold">{home.sayHi}</span>
-              <a href={`mailto:${contact.email}`} className="border-b border-current font-semibold">
-                {ui.home.email}
-              </a>
-              <a
-                href={contact.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="border-b border-current font-semibold"
-              >
-                {ui.home.linkedin}
-              </a>
-              <a
-                href={contact.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="border-b border-current font-semibold"
-              >
-                {ui.home.instagram}
-              </a>
+              <SocialLinks
+                links={[
+                  { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
+                  { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },
+                  { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
+                ]}
+              />
             </div>
           </div>
           <div className="relative flex-[1_1_300px] max-w-[440px]">
@@ -138,6 +127,7 @@ export default function Home({ lang }: { lang: Lang }) {
                   alt={c.image.alt}
                   caption={c.short}
                   position={c.image.position}
+                  fit={c.image.wide ? "contain" : "cover"}
                   size="sm"
                   sizes="160px"
                 />

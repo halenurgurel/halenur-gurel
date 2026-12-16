@@ -1,9 +1,9 @@
 import { getContent, type Lang } from "@/lib/i18n";
-import Button from "@/components/ui/Button";
+import SocialLinks from "@/components/ui/SocialLinks";
 
 /* Dark footer with the contact call to action. `big` shows the giant name (Home only). */
 export default function Footer({ big = false, lang = "en" }: { big?: boolean; lang?: Lang }) {
-  const { contact, footer, site } = getContent(lang);
+  const { contact, footer, site, ui } = getContent(lang);
   return (
     <footer id="contact" className="bg-ink text-cream">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-12 px-5 pb-10 pt-24 sm:px-8 md:pt-28">
@@ -11,20 +11,16 @@ export default function Footer({ big = false, lang = "en" }: { big?: boolean; la
           <h2 className="m-0 max-w-[760px] font-display text-[clamp(40px,5vw,72px)] font-semibold leading-[1.02] tracking-[-0.02em]">
             {footer.title}
           </h2>
-          <div className="flex flex-wrap gap-3">
-            <Button href={`mailto:${contact.email}`} variant="light">
-              {footer.emailMe}
-            </Button>
-            <Button href={contact.linkedin} variant="outline-light" external>
-              LinkedIn
-            </Button>
-            <Button href={contact.instagram} variant="outline-light" external>
-              Instagram
-            </Button>
-            <Button href={contact.github} variant="outline-light" external>
-              GitHub
-            </Button>
-          </div>
+          <SocialLinks
+            size="lg"
+            className="gap-3"
+            links={[
+              { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
+              { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },
+              { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
+              { kind: "github", href: contact.github, label: ui.social.github },
+            ]}
+          />
         </div>
 
         {big && (
