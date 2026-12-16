@@ -119,12 +119,13 @@ export const home = {
   sayHi: "ya da bana bi' merhaba de:",
   photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gurel" },
   pillarsTitle: "Sosyal medya ekibinize neler katabilirim?",
-  pillarsNote: "tek işin altı yönü →",
+  pillarsNote: "bir işin altı yönü →",
   stats: [
     { value: "5 yıl", label: "2021'den beri sosyal medyada" },
     {
       value: "7",
-      label: "platform: Instagram, TikTok, YouTube, LinkedIn, Spotify, X, Facebook",
+      label:
+        "platform: Instagram, TikTok, YouTube, LinkedIn, Spotify, X, Facebook",
     },
     { value: "4", label: "marka: SunExpress, Eva Commerce, Ravlexo, Vueria" },
     { value: "12+", label: "aydır kendi kanallarımda içerik üretiyorum" },
@@ -269,17 +270,26 @@ export const journey = [
     summary: "İzmir Ekonomi Üniversitesi, Sosyoloji. Tam burslu.",
     text: "Tam başarı bursuyla okudum. Sosyal araştırma yöntemleri, tüketici davranışı ve grupların nasıl karar aldığı üzerine çalıştım.",
     gave: "insanların davranışlarının ardındaki nedenleri görmek",
-    image: { src: "/images/journey/campus.jpg", alt: "Graduation day", position: "center 30%" },
+    image: {
+      src: "/images/journey/campus.jpg",
+      alt: "Graduation day",
+      position: "center 30%",
+    },
   },
   {
     period: "2021 – 2025",
     short: "2021–25",
     title: "Her şeyin başladığı yer",
-    where: "Sosyal Medya Müşteri İlişkileri, Turkcell Global Bilgi (SunExpress Havayolları)",
+    where:
+      "Sosyal Medya Müşteri İlişkileri, Turkcell Global Bilgi (SunExpress Havayolları)",
     summary: "SunExpress Havayolları'nın sosyal medya müşteri ilişkileri.",
     text: "Bir havayolu şirketinin Instagram, X ve Facebook mesajlarında geçen üç buçuk yıl: sorunları herkesin gözü önünde çözdük, içerikleri güncel tuttuk, rakipleri takip ettik ve her hafta KPI raporladık.",
     gave: "insanların markalarla nasıl konuştuğunu anlamak",
-    image: { src: "/images/journey/work.jpg", alt: "At work for SunExpress", position: "center 30%" },
+    image: {
+      src: "/images/journey/work.jpg",
+      alt: "At work for SunExpress",
+      position: "center 30%",
+    },
   },
   {
     period: "2024",
@@ -290,7 +300,11 @@ export const journey = [
       "Dijital Pazarlama Bootcamp: SEO, Meta Business, sosyal medya ve influencer pazarlaması.",
     text: "Neler Öğrendim?\nMeta'da performans pazarlaması, Semrush ve Google Analytics ile SEO, sosyal medya pazarlaması, influencer pazarlaması ve viral içerik stratejisi.",
     gave: "pazarlamanın temel araçları",
-    image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "left center" },
+    image: {
+      src: "/images/journey/bootcamp.jpg",
+      alt: "Digital Marketing Bootcamp certificate",
+      position: "left center",
+    },
   },
   {
     period: "2025 – 2026",
@@ -300,27 +314,41 @@ export const journey = [
     summary: "GoIT Full-Stack Bootcamp: React, TypeScript, Next.js ve Node.js.",
     text: "React, TypeScript, Next.js ve Node.js. Ekip projelerini Agile sprintlerle yürüttük: günlük toplantılar, kod incelemeleri ve ortak teslim tarihleri.",
     gave: "sistem odaklı düşünmek",
-    image: { src: "/images/journey/coding.jpg", alt: "My coding setup", position: "center 55%" },
+    image: {
+      src: "/images/journey/coding.jpg",
+      alt: "My coding setup",
+      position: "center 55%",
+    },
   },
   {
     period: "Oca – Tem 2026",
     short: "Oca–Tem 26",
     title: "Ürün geliştirmek",
     where: "Front-End Developer, JuniusTech ve Invora",
-    summary: "JuniusTech ve Invora'da front-end geliştirici. Bir ürünün nasıl geliştirildiğini içeriden gördüm.",
+    summary:
+      "JuniusTech ve Invora'da front-end geliştirici. Bir ürünün nasıl geliştirildiğini içeriden gördüm.",
     text: "Önce JuniusTech'te bir online terapi platformunun arayüzlerini, ardından Invora'da kurumsal bir SaaS ürününü geliştirdim. React, Next.js ve TypeScript ile çalıştım, UX ve UI kararlarında yer aldım, backend ekipleriyle yakın çalıştım.",
     gave: "bir ürünün nasıl geliştirilip yayına alındığını görmek",
-    image: { src: "/images/journey/frontend.jpg", alt: "At my desk as a front-end developer", position: "center" },
+    image: {
+      src: "/images/journey/frontend.jpg",
+      alt: "At my desk as a front-end developer",
+      position: "center",
+    },
   },
   {
     period: "2026",
     short: "2026",
     title: "Marka kanallarını yönetmek",
     where: "Pazarlama Uzmanı, Eva Commerce",
-    summary: "Pazarlama Uzmanı: bir e-ticaret grubunun podcast, video ve sosyal medya çalışmaları.",
+    summary:
+      "Pazarlama Uzmanı: bir e-ticaret grubunun podcast, video ve sosyal medya çalışmaları.",
     text: "Sıfırdan kurulan bir podcast, Reels, LinkedIn ve YouTube içerikleri, iki alt marka ve veriye dayalı aylık raporlar.",
     gave: "öğrendiklerimin hepsini bir arada kullanmak",
-    image: { src: "/images/journey/filming.jpg", alt: "Selfie while filming", position: "center 30%" },
+    image: {
+      src: "/images/journey/filming.jpg",
+      alt: "Selfie while filming",
+      position: "center 30%",
+    },
   },
   {
     period: "Ara 2025 – günümüz",
@@ -330,7 +358,11 @@ export const journey = [
     summary: "Instagram, TikTok ve YouTube'da içerik üreticisi.",
     text: "Aralık 2025'ten beri Instagram, TikTok ve YouTube için içerik üretiyorum. Kendi kategorimde format, hook ve kurgu denemeleri yapıyor, izleyiciyi neyin ekranda tuttuğunu öğreniyorum.",
     gave: "neyin işe yaradığını bizzat deneyimlemek",
-    image: { src: "/images/journey/creator.jpg", alt: "Shooting creator content", position: "center 35%" },
+    image: {
+      src: "/images/journey/creator.jpg",
+      alt: "Shooting creator content",
+      position: "center 35%",
+    },
   },
 ];
 
@@ -351,14 +383,20 @@ export const workCards = [
     label: "İçerik Üreticisi",
     longLabel: "İçerik Üreticisi · Ara 2025 – günümüz",
     title: "Merak uyandıran içerik paylaşılır",
-    teaser: "2026'da Instagram'da 17,6 milyon izlenmeye ulaşan bir güzellik kanalı.",
+    teaser:
+      "2026'da Instagram'da 17,6 milyon izlenmeye ulaşan bir güzellik kanalı.",
     description:
       "Manikür, makyaj ve cilt bakımı üzerine bir güzellik kanalı. 2026'da Instagram'da 17,6 milyon izlenme. Üç paylaşımın detaylı analizi ve bir içeriği daha fazla kişiye ulaştırmak için öğrendiklerim.",
     cta: "İncele →",
     visual: {
       kind: "phone" as const,
       background: "#8F3322",
-      images: [{ src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" }],
+      images: [
+        {
+          src: "/images/work/instagram-profile.jpg",
+          alt: "itshalegurel Instagram profile",
+        },
+      ],
     },
   },
   {
@@ -368,12 +406,18 @@ export const workCards = [
     longLabel: "Pazarlama · Eva Commerce · 2026",
     title: "Bir B2B markasının sesini her kanalda duyurmak",
     teaser: "Her formatı neden hazırladığımız, nasıl çekip kurguladığım.",
-    description: "Her formatı neden hazırladığımız, nasıl çekip kurguladığım ve ortaya çıkan sonuçlar.",
+    description:
+      "Her formatı neden hazırladığımız, nasıl çekip kurguladığım ve ortaya çıkan sonuçlar.",
     cta: "İncele →",
     visual: {
       kind: "contain" as const,
       background: "#FFFFFF",
-      images: [{ src: "/images/work/eva-accelerate.jpg", alt: "Eva Commerce at Amazon Accelerate 2026 post" }],
+      images: [
+        {
+          src: "/images/work/eva-accelerate.jpg",
+          alt: "Eva Commerce at Amazon Accelerate 2026 post",
+        },
+      ],
     },
   },
   {
@@ -382,7 +426,8 @@ export const workCards = [
     label: "Front-end geliştirici",
     longLabel: "Front-end geliştirici · JuniusTech ve Invora · Oca – Tem 2026",
     title: "React ve Next.js ile ürün geliştirmek",
-    teaser: "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim projeler.",
+    teaser:
+      "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim projeler.",
     description:
       "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim altı proje: kalori takip uygulamasından terapist randevu uygulamasına.",
     cta: "Projeleri incele →",
@@ -409,7 +454,12 @@ export const workCards = [
     visual: {
       kind: "photo" as const,
       background: "#2C3A5C",
-      images: [{ src: "/images/work/sunexpress-flag.jpg", alt: "SunExpress flag on the customer relations desk" }],
+      images: [
+        {
+          src: "/images/work/sunexpress-flag.jpg",
+          alt: "SunExpress flag on the customer relations desk",
+        },
+      ],
     },
   },
 ];
@@ -431,7 +481,10 @@ export const myChannels = {
   profileTitle: "Bugün itshalegurel Profilim",
   profileText:
     "Manikür, makyaj ve cilt bakımı üzerine kurulu bir güzellik kanalı. Her paylaşım küçük bir deney haline getiriyorum. Bir kanca, bir format ve izleyicinin kaydırmayı bırakması için bir sebep olacak içerikler üretiyorum.",
-  profileImage: { src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" },
+  profileImage: {
+    src: "/images/work/instagram-profile.jpg",
+    alt: "itshalegurel Instagram profile",
+  },
   audiencesTitle: "Kimler için içerik üretiyorum?",
   audiencesIntro:
     "Her içeriğimi hedef kitlemin duygularına, yaşadıklarına ve sorunlarına hitap edecek şekilde kurguluyorum. İlk anda merak uyandırmak çok önemli: izleyiciyi videoda tutan, sonra kaydetmesini ya da paylaşmasını sağlayan şey de aslında bu merak.",
@@ -470,7 +523,11 @@ export const myChannels = {
   posts: [
     {
       title: "5 yaz ojesi",
-      video: { src: "/images/work/creator/reel01.mp4", poster: "/images/work/creator/reel01.jpg", label: "5 summer nail polishes Reel" },
+      video: {
+        src: "/images/work/creator/reel01.mp4",
+        poster: "/images/work/creator/reel01.jpg",
+        label: "5 summer nail polishes Reel",
+      },
       madeFor: "Bu yaz için yeni oje rengi arayanlar",
       hook: "Yazı: “5 yaz ojesi” ve\nGörsel: İlk saniyeden ekranda tüm ojelerin renklerini gösterme",
       whyItWorked:
@@ -481,11 +538,20 @@ export const myChannels = {
         { value: "29,9B", label: "Kaydetme" },
         { value: "27B", label: "Paylaşım" },
       ],
-      links: [{ label: "Instagram'da incele ↗", href: "https://www.instagram.com/p/DYhlcI2sEWv/" }],
+      links: [
+        {
+          label: "Instagram'da incele ↗",
+          href: "https://www.instagram.com/p/DYhlcI2sEWv/",
+        },
+      ],
     },
     {
       title: "Okula dönüş için açık renk ojeler",
-      video: { src: "/images/work/creator/reel02.mp4", poster: "/images/work/creator/reel02.jpg", label: "Light polish picks Reel" },
+      video: {
+        src: "/images/work/creator/reel02.mp4",
+        poster: "/images/work/creator/reel02.jpg",
+        label: "Light polish picks Reel",
+      },
       madeFor: "Okula ya da işe dönerken sade ve açık renk bir oje arayanlar",
       hook: "Yazı: “Okulda sürebileceğin 5 açık renkli oje”. Görsel: Kameraya doğru tutulan oje şişeleri",
       whyItWorked:
@@ -496,11 +562,20 @@ export const myChannels = {
         { value: "40,6B", label: "Kaydetme" },
         { value: "18,3B", label: "Paylaşım" },
       ],
-      links: [{ label: "Instagram'da incele ↗", href: "https://www.instagram.com/p/DdMlopssOEx/" }],
+      links: [
+        {
+          label: "Instagram'da incele ↗",
+          href: "https://www.instagram.com/p/DdMlopssOEx/",
+        },
+      ],
     },
     {
       title: "LYKD'nin viral aydınlatıcısı",
-      video: { src: "/images/work/creator/reel03.mp4", poster: "/images/work/creator/reel03.jpg", label: "LYKD highlighter review Reel" },
+      video: {
+        src: "/images/work/creator/reel03.mp4",
+        poster: "/images/work/creator/reel03.jpg",
+        label: "LYKD highlighter review Reel",
+      },
       madeFor: "Viral bir ürünü almadan önce denenmiş halini görmek isteyenler",
       hook: "Yazı: “Lykd'ın viral aydınlatıcısı”\nGörsel: İlk saniyeden ürünü gösterme",
       whyItWorked:
@@ -512,7 +587,10 @@ export const myChannels = {
         { value: "1,8B", label: "Paylaşım" },
       ],
       links: [
-        { label: "Instagram'da incele ↗", href: "https://www.instagram.com/p/DfnBQftsr23/" },
+        {
+          label: "Instagram'da incele ↗",
+          href: "https://www.instagram.com/p/DfnBQftsr23/",
+        },
         {
           label: "Mağazanın TikTok paylaşımını incele ↗",
           href: "https://www.tiktok.com/@gratistr/video/7713920853964115221",
@@ -543,13 +621,13 @@ export const myChannels = {
   ],
   hooksTitle: "İzleyiciyi videoda tutan hook'lar",
   hooks: [
-    "\"Eğer ... yapmak istiyorsan .... yapmalısın/yapmamalısın\"",
-    "\"... yapmana rağmen sonuç alamıyorsun, çünkü...\"",
-    "\"... yapmadan önce bu 3/5 şeyi kontrol et\"",
+    '"Eğer ... yapmak istiyorsan .... yapmalısın/yapmamalısın"',
+    '"... yapmana rağmen sonuç alamıyorsun, çünkü..."',
+    '"... yapmadan önce bu 3/5 şeyi kontrol et"',
     "“…'nın 5 yolu”",
-    "\"... yapmak için 5 yöntem\", \"herkes ... diyor ama, aslında tam tersi\"",
+    '"... yapmak için 5 yöntem", "herkes ... diyor ama, aslında tam tersi"',
     "“Benim yerimde olsan bunu yapar mıydın?”",
-    "\"Ben mi yanlış düşünüyorum?\"",
+    '"Ben mi yanlış düşünüyorum?"',
   ],
   reach: {
     title: "Bir içeriği nasıl daha fazla kişiye ulaştırıyorum?",
@@ -562,7 +640,8 @@ export const myChannels = {
       "Videonun yarısında izleyicilerin en az yarısı hâlâ izliyor.",
       "Gönderilerimi kaydedilecek ya da birine gönderilecek kadar değerli hale getiriyorum.",
     ],
-    outro: "Beğeniler artık eskisi kadar önemli değil. Bunların hepsini karşılayan bir içerik çok daha geniş bir kitleye ulaşıyor. Bunu Instagram'ın CEO'su Adam Mosseri söylüyor.",
+    outro:
+      "Beğeniler artık eskisi kadar önemli değil. Bunların hepsini karşılayan bir içerik çok daha geniş bir kitleye ulaşıyor. Bunu Instagram'ın CEO'su Adam Mosseri söylüyor.",
     stats: [
       { value: "326B", label: "Kaydetme", highlight: true },
       { value: "173B", label: "Paylaşım", highlight: true },
@@ -573,7 +652,10 @@ export const myChannels = {
   upToDate: {
     label: "Instagram · güncel kalmak",
     text: "Instagram'ın başındaki isim Adam Mosseri'yi takip ediyorum. Algoritma değişiklikleri ve ipuçları ilk olarak onun cuma günleri hikâyelerde yaptığı soru-cevaplarda ve Voice Notes kanalında paylaşılıyor.",
-    link: { label: "Instagram'da @mosseri ↗", href: "https://www.instagram.com/mosseri/" },
+    link: {
+      label: "Instagram'da @mosseri ↗",
+      href: "https://www.instagram.com/mosseri/",
+    },
   },
 };
 
@@ -588,7 +670,10 @@ export const brandContent = {
     { label: "Pozisyon", value: "Pazarlama Uzmanı" },
     { label: "Şirket", value: "Eva Commerce" },
     { label: "Tarih", value: "Tem 2026 – Kas 2026" },
-    { label: "Araçlar", value: "CapCut · Canva · Notion · Yapay zekâ araçları" },
+    {
+      label: "Araçlar",
+      value: "CapCut · Canva · Notion · Yapay zekâ araçları",
+    },
   ],
   podcast: {
     kicker: "01 · Podcast · YouTube, Instagram ve Spotify",
@@ -607,7 +692,11 @@ export const brandContent = {
         text: "13 bölüm, 13 konuk. Her konuğa kendi hesaplarından paylaşabilmesi için linkler, video, kapak görseli ve collab bağlantısından oluşan bir içerik paketi hazırladık.",
       },
     ],
-    cover: { src: "/images/work/eva/podcast/cover.jpg", alt: "Connected Commerce episode cover", caption: "Bölüm kapağı" },
+    cover: {
+      src: "/images/work/eva/podcast/cover.jpg",
+      alt: "Connected Commerce episode cover",
+      caption: "Bölüm kapağı",
+    },
     reel: {
       src: "/images/work/eva/podcast/reel.mp4",
       poster: "/images/work/eva/podcast/reel-poster.jpg",
@@ -616,7 +705,8 @@ export const brandContent = {
     },
     highlight: {
       note: "B2B'de bile çok izlenen bir Reel",
-      quote: "“Amazon ürün sayfanızın artık iki okuru var: insanlar ve yapay zekâ.”",
+      quote:
+        "“Amazon ürün sayfanızın artık iki okuru var: insanlar ve yapay zekâ.”",
       text: "Eva'nın CEO'su ve White Label Agency'den Yuliia Arsheniuk, hem alıcıların hem de yapay zekânın anlayacağı Amazon ürün sayfalarının nasıl yazılacağını konuşuyor. Konukla ortak paylaşım (collab) olarak yayınlandı.",
       stats: [
         { value: "17,1B", label: "İzlenme", highlight: true },
@@ -624,8 +714,14 @@ export const brandContent = {
         { value: "54", label: "Beğeni", highlight: false },
       ],
       links: [
-        { label: "Bölümün tamamı YouTube'da ↗", href: "https://youtu.be/mNiDR6sa0-c" },
-        { label: "Reel'i Instagram'da incele ↗", href: "https://www.instagram.com/reel/DecS3f2CPiw/" },
+        {
+          label: "Bölümün tamamı YouTube'da ↗",
+          href: "https://youtu.be/mNiDR6sa0-c",
+        },
+        {
+          label: "Reel'i Instagram'da incele ↗",
+          href: "https://www.instagram.com/reel/DecS3f2CPiw/",
+        },
       ],
     },
   },
@@ -644,7 +740,10 @@ export const brandContent = {
     ],
     youtube: {
       href: "https://youtu.be/McQJeF4S8Xs",
-      image: { src: "/images/work/eva/marketplace-monday/youtube.jpg", alt: "Marketplace Monday YouTube episode thumbnail" },
+      image: {
+        src: "/images/work/eva/marketplace-monday/youtube.jpg",
+        alt: "Marketplace Monday YouTube episode thumbnail",
+      },
       label: "Bölümü YouTube'da izle ↗",
     },
     reel: {
@@ -675,10 +774,31 @@ export const brandContent = {
       },
     ],
     carousels: [
-      { tag: "Öncesi", caption: "İndirim döneminden kârla çıkmak için 6 adımlık plan.", file: "c1", count: 8 },
-      { tag: "1. gün", caption: "Üç müşteri mağazası: normal bir günün 3,3 katına varan satış.", file: "c2", count: 6 },
-      { tag: "2. gün", caption: "İki gün: bir önceki haftanın 2 katına varan satış.", file: "c3", count: 6 },
-      { tag: "Sonrası", caption: "Kampanya sonrası hafta için beş adım.", file: "c4", count: 7 },
+      {
+        tag: "Öncesi",
+        caption: "İndirim döneminden kârla çıkmak için 6 adımlık plan.",
+        file: "c1",
+        count: 8,
+      },
+      {
+        tag: "1. gün",
+        caption:
+          "Üç müşteri mağazası: normal bir günün 3,3 katına varan satış.",
+        file: "c2",
+        count: 6,
+      },
+      {
+        tag: "2. gün",
+        caption: "İki gün: bir önceki haftanın 2 katına varan satış.",
+        file: "c3",
+        count: 6,
+      },
+      {
+        tag: "Sonrası",
+        caption: "Kampanya sonrası hafta için beş adım.",
+        file: "c4",
+        count: 7,
+      },
     ].map((c) => ({
       tag: c.tag,
       caption: c.caption,
@@ -752,7 +872,8 @@ export const brandContent = {
     carousels: [
       {
         tag: "Amazon",
-        caption: "Reklam, arama, kreatif, operasyon ve gelir geri kazanımı tek bir sistemde.",
+        caption:
+          "Reklam, arama, kreatif, operasyon ve gelir geri kazanımı tek bir sistemde.",
         slides: Array.from({ length: 6 }, (_, i) => ({
           src: `/images/work/eva/full-service/amazon-${i + 1}.jpg`,
           alt: `Amazon full-service carousel slide ${i + 1}`,
@@ -760,7 +881,8 @@ export const brandContent = {
       },
       {
         tag: "Shopify",
-        caption: "Yapay zekâ aramalarına hazırlık, Shopify SEO temelleriyle başlar.",
+        caption:
+          "Yapay zekâ aramalarına hazırlık, Shopify SEO temelleriyle başlar.",
         slides: Array.from({ length: 5 }, (_, i) => ({
           src: `/images/work/eva/full-service/shopify-${i + 1}.jpg`,
           alt: `Shopify SEO and AI search carousel slide ${i + 1}`,
@@ -777,7 +899,11 @@ export const customerRelations = {
   title: "Bir havayolu şirketinin sosyal medyadaki itibarını yönetmek.",
   intro:
     "Her şeyin başladığı yer. Ekibimle birlikte üç buçuk yıl boyunca SunExpress Havayolları'nın Instagram, X ve Facebook'taki sosyal medya hesaplarını yönettik. Buradaki pozisyonum sayesinde sosyal medyaya ilgim arttı ve 2024 yazında bir dijital pazarlama bootcamp'ine katıldım.",
-  photo: { src: "/images/work/sunexpress/hq.jpg", alt: "Hale at SunExpress headquarters", caption: "her şeyin başladığı yer" },
+  photo: {
+    src: "/images/work/sunexpress/hq.jpg",
+    alt: "Hale at SunExpress headquarters",
+    caption: "her şeyin başladığı yer",
+  },
   facts: [
     { label: "Pozisyon", value: "Sosyal Medya Müşteri İlişkileri Uzmanı" },
     { label: "Şirket", value: "Turkcell Global Bilgi (SunExpress projesi)" },
@@ -813,9 +939,21 @@ export const customerRelations = {
       caption: "Reel: Türkiye kıyılarında yaz rotaları",
     },
     posts: [
-      { src: "/images/work/sunexpress/moodboard-izmir.jpg", alt: "SunExpress Instagram post: Moodboard Izmir", caption: "Moodboard: İzmir" },
-      { src: "/images/work/sunexpress/top-5.jpg", alt: "SunExpress Instagram post: Top 5 bucket list destinations", caption: "Mutlaka görülmesi gereken 5 rota" },
-      { src: "/images/work/sunexpress/romantic-escapes.jpg", alt: "SunExpress Instagram post: Moodboard Romantic Escapes", caption: "Moodboard: Romantik kaçamaklar" },
+      {
+        src: "/images/work/sunexpress/moodboard-izmir.jpg",
+        alt: "SunExpress Instagram post: Moodboard Izmir",
+        caption: "Moodboard: İzmir",
+      },
+      {
+        src: "/images/work/sunexpress/top-5.jpg",
+        alt: "SunExpress Instagram post: Top 5 bucket list destinations",
+        caption: "Mutlaka görülmesi gereken 5 rota",
+      },
+      {
+        src: "/images/work/sunexpress/romantic-escapes.jpg",
+        alt: "SunExpress Instagram post: Moodboard Romantic Escapes",
+        caption: "Moodboard: Romantik kaçamaklar",
+      },
     ],
   },
   earthquake: {
@@ -832,9 +970,22 @@ export const customerRelations = {
       },
     ],
     posts: [
-      { src: "/images/work/sunexpress/quake-1.jpg", alt: "SunExpress post sending condolences after the earthquake", caption: "İlk gün: depremden etkilenen herkese başsağlığı mesajı" },
-      { src: "/images/work/sunexpress/quake-2.jpg", alt: "SunExpress post announcing free flights to and from the earthquake region", caption: "Ardından: 13 Şubat'a kadar bölgedeki altı şehre ücretsiz uçuş" },
-      { src: "/images/work/sunexpress/quake-3.jpg", alt: "Aid boxes being loaded onto a SunExpress plane", caption: "Yardımlar SunExpress uçuşlarıyla bölgeye ulaşıyor" },
+      {
+        src: "/images/work/sunexpress/quake-1.jpg",
+        alt: "SunExpress post sending condolences after the earthquake",
+        caption: "İlk gün: depremden etkilenen herkese başsağlığı mesajı",
+      },
+      {
+        src: "/images/work/sunexpress/quake-2.jpg",
+        alt: "SunExpress post announcing free flights to and from the earthquake region",
+        caption:
+          "Ardından: 13 Şubat'a kadar bölgedeki altı şehre ücretsiz uçuş",
+      },
+      {
+        src: "/images/work/sunexpress/quake-3.jpg",
+        alt: "Aid boxes being loaded onto a SunExpress plane",
+        caption: "Yardımlar SunExpress uçuşlarıyla bölgeye ulaşıyor",
+      },
     ],
   },
   results: [
