@@ -24,21 +24,21 @@ export default function BrandContentPage() {
       <Container className="pb-24 pt-6">
         {/* 01 Podcast */}
         <FormatBlock id="podcast" first kicker={podcast.kicker} title={podcast.title} columns={podcast.columns}>
-          <div className="flex flex-wrap items-stretch gap-6">
-            <MediaItem width={270} caption={podcast.cover.caption}>
+          <div className="flex flex-wrap items-start gap-6">
+            <MediaItem width={198} caption={podcast.cover.caption}>
               <Image
                 src={podcast.cover.src}
                 alt={podcast.cover.alt}
                 width={806}
                 height={1390}
-                sizes="270px"
-                className="block h-auto w-full rounded-[18px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+                sizes="198px"
+                className="block aspect-[9/16] h-auto w-full rounded-[18px] object-cover shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
               />
             </MediaItem>
-            <MediaItem width={270} caption={podcast.reel.caption}>
+            <MediaItem width={198} caption={podcast.reel.caption}>
               <Reel src={podcast.reel.src} poster={podcast.reel.poster} label={podcast.reel.label} />
             </MediaItem>
-            <div className="flex min-w-0 flex-[1_1_280px] flex-col justify-between gap-6 rounded-[18px] bg-navy p-7 text-cream md:p-9">
+            <div className="flex min-w-0 flex-[1_1_280px] flex-col justify-between gap-6 rounded-[18px] bg-navy px-8 py-7 text-cream md:h-[352px]">
               <div className="flex flex-col gap-3">
                 <span className="font-hand text-[30px] leading-none text-gold">{podcast.highlight.note}</span>
                 <span className="font-display text-2xl font-semibold leading-[1.2]">
@@ -82,19 +82,19 @@ export default function BrandContentPage() {
               href={mm.youtube.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex min-w-0 flex-[1_1_440px] flex-col gap-2.5"
+              className="flex min-w-0 max-w-full flex-[0_1_626px] flex-col gap-2.5"
             >
               <Image
                 src={mm.youtube.image.src}
                 alt={mm.youtube.image.alt}
                 width={680}
                 height={376}
-                sizes="(max-width: 768px) 100vw, 520px"
-                className="block h-auto w-full rounded-[14px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+                sizes="(max-width: 768px) 100vw, 626px"
+                className="block aspect-[626/352] h-auto w-full rounded-[14px] object-cover shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
               />
               <span className="text-[15px] font-semibold">{mm.youtube.label}</span>
             </a>
-            <MediaItem width={270} caption={mm.reel.caption}>
+            <MediaItem width={220} caption={mm.reel.caption}>
               <Reel
                 src={mm.reel.src}
                 poster={mm.reel.poster}
@@ -103,8 +103,8 @@ export default function BrandContentPage() {
                 fit="contain"
               />
             </MediaItem>
-            <MediaItem width={352} caption={mm.carousel.caption}>
-              <Carousel slides={mm.carousel.slides} label="Marketplace Monday carousel" />
+            <MediaItem width={282} caption={mm.carousel.caption}>
+              <Carousel slides={mm.carousel.slides} label="Marketplace Monday carousel" sizes="282px" />
             </MediaItem>
           </div>
         </FormatBlock>
@@ -115,11 +115,11 @@ export default function BrandContentPage() {
             {bdd.carousels.map((c) => (
               <MediaItem
                 key={c.tag}
-                width={270}
+                width={282}
                 tag={c.tag}
                 caption={`${c.caption} Swipe for ${c.slides.length} slides →`}
               >
-                <Carousel slides={c.slides} label={`Prime Big Deal Days: ${c.tag}`} sizes="270px" />
+                <Carousel slides={c.slides} label={`Prime Big Deal Days: ${c.tag}`} sizes="282px" />
               </MediaItem>
             ))}
           </div>
@@ -131,7 +131,7 @@ export default function BrandContentPage() {
             {accelerate.items.map((item) => (
               <MediaItem
                 key={item.tag}
-                width={item.kind === "image" ? 300 : 220}
+                width={item.kind === "image" ? 352 : 198}
                 tag={item.tag}
                 caption={item.caption}
               >
@@ -143,8 +143,8 @@ export default function BrandContentPage() {
                     alt={item.alt}
                     width={800}
                     height={804}
-                    sizes="300px"
-                    className="block h-auto w-full rounded-[14px] shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
+                    sizes="352px"
+                    className="block aspect-square h-auto w-full rounded-[14px] object-cover shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
                   />
                 )}
               </MediaItem>
@@ -158,11 +158,11 @@ export default function BrandContentPage() {
             {fullService.carousels.map((c) => (
               <MediaItem
                 key={c.tag}
-                width={352}
+                width={282}
                 tag={c.tag}
                 caption={`${c.caption} Swipe for ${c.slides.length} slides →`}
               >
-                <Carousel slides={c.slides} label={`${c.tag} full-service carousel`} />
+                <Carousel slides={c.slides} label={`${c.tag} full-service carousel`} sizes="282px" />
               </MediaItem>
             ))}
           </div>

@@ -25,7 +25,7 @@ function Visual({ visual }: { visual: (typeof workCards)[number]["visual"] }) {
           width={900}
           height={1683}
           sizes="(max-width: 768px) 80vw, 330px"
-          className="h-auto max-h-[600px] w-auto max-w-full rounded-[28px] border-[6px] border-ink shadow-[0_24px_48px_rgba(0,0,0,0.35)]"
+          className="h-auto max-h-[600px] w-auto max-w-full rounded-[28px] md:h-[600px] border-[6px] border-ink shadow-[0_24px_48px_rgba(0,0,0,0.35)]"
         />
       </div>
     );
@@ -62,7 +62,7 @@ function Visual({ visual }: { visual: (typeof workCards)[number]["visual"] }) {
             width={934}
             height={1400}
             sizes="(max-width: 768px) 70vw, 380px"
-            className="block h-auto max-h-[520px] w-auto max-w-full"
+            className="block h-auto max-h-[560px] w-auto max-w-full md:h-[560px]"
           />
         </div>
       </div>
@@ -93,7 +93,7 @@ export default function WorkPage() {
               href={c.href}
               className={cx("flex min-h-[360px] flex-wrap overflow-hidden rounded", tone.card)}
             >
-              <div className="flex flex-[1_1_520px] flex-col justify-between gap-10 p-8 md:p-11">
+              <div className="flex flex-[1_1_520px] flex-col justify-start gap-6 p-8 md:p-11">
                 <span className="text-xs font-semibold uppercase tracking-[0.16em] opacity-85">
                   {c.longLabel}
                 </span>

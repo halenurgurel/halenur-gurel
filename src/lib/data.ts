@@ -213,7 +213,7 @@ export const journey = [
   {
     period: "2021 – 2025",
     short: "2021–25",
-    title: "Talking to customers",
+    title: "Where it all started",
     where: "Social Media Customer Relations, Turkcell Global Bilgi for SunExpress Airlines",
     summary: "Social media customer relations for SunExpress Airlines.",
     text: "Three and a half years in an airline's Instagram, X and Facebook inbox: solving problems in public, updating content, tracking competitors and reporting KPIs every week.",
@@ -459,7 +459,7 @@ export const myChannels = {
       ],
     },
   ],
-  algorithmsTitle: "What I've learned about the algorithms",
+  algorithmsTitle: "What I've learned about the social media algorithms",
   algorithmsIntro:
     "These rules hold on Instagram, TikTok and YouTube Shorts alike. The details change often, so I keep checking them.",
   lessons: [
