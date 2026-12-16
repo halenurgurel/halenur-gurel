@@ -51,7 +51,8 @@ Fonts: `font-display` (Syne), `font-sans` (Inter), `font-hand` (Caveat). Utiliti
 
 ## Conventions
 
-- All page content lives in `src/lib/data.ts`. Edit copy there, not in components.
+- All page content lives in `src/lib/data.ts` (English) and `src/lib/data.tr.ts` (Turkish, same shape). Edit copy there, not in components. A change to one language usually needs the same change in the other file.
+- Turkish pages live under `/tr/...`. Each `src/app/**/page.tsx` and `src/app/tr/**/page.tsx` only renders a view from `src/views/` with `lang`. Views read copy with `getContent(lang)` and build internal links with `localHref` (`src/lib/i18n.ts`). The EN/TR switch is in the header.
 - Optional content: an empty string or empty list in `data.ts` hides that section on the live site. Search for `TODO` to find what still needs content.
 - `site.cvUrl` empty hides every "Download CV" button.
 - Images: put files in `public/images/...` and reference them as `/images/...` in `data.ts`.

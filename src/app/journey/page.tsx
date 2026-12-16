@@ -1,64 +1,9 @@
 import type { Metadata } from "next";
-import Footer from "@/components/layout/Footer";
-import PageHero from "@/components/layout/PageHero";
-import NextCase from "@/components/ui/NextCase";
-import Polaroid from "@/components/ui/Polaroid";
-import { Container } from "@/components/ui/Section";
-import { cx } from "@/lib/cx";
-import { journey, journeyPage } from "@/lib/data";
+import JourneyView from "@/views/Journey";
+import { getContent } from "@/lib/i18n";
 
-export const metadata: Metadata = { title: "My journey" };
-
-const rotations = [-3, 2, -2, 3, -2, 2, -3];
+export const metadata: Metadata = { title: getContent("en").ui.meta.journey };
 
 export default function JourneyPage() {
-  return (
-    <main className="overflow-hidden">
-      <PageHero
-        kicker={journeyPage.kicker}
-        title={journeyPage.title}
-        intro={journeyPage.intro}
-      />
-
-      <section className="bg-sand">
-        <Container className="flex flex-col pb-24 pt-10">
-          {journey.map((c, i) => (
-            <article
-              key={c.title}
-              className={cx(
-                "flex flex-wrap items-center gap-10 border-t border-[#d3c9b8] py-8 md:gap-14",
-                i % 2 === 1 && "md:flex-row-reverse",
-              )}
-            >
-              <div className="mx-auto w-full max-w-[300px] flex-[0_1_300px] px-4 py-2 md:mx-0">
-                <Polaroid
-                  src={c.image.src}
-                  alt={c.image.alt}
-                  caption={c.period}
-                  position={c.image.position}
-                  rotate={rotations[i % rotations.length]}
-                />
-              </div>
-              <div className="flex min-w-0 flex-[999_1_480px] flex-col gap-3.5">
-                <span className="font-display text-[15px] font-semibold text-coral-dark">
-                  Chapter {String(i + 1).padStart(2, "0")}
-                </span>
-                <h2 className="m-0 font-display text-[clamp(28px,3vw,36px)] font-semibold leading-[1.1] tracking-[-0.02em]">
-                  {c.title}
-                </h2>
-                <span className="text-[15px] font-semibold text-muted">{c.where}</span>
-                <p className="m-0 text-lg leading-[1.7]">{c.text}</p>
-                <span className="font-hand text-[26px] text-coral-dark">
-                  What it gave me: {c.gave}
-                </span>
-              </div>
-            </article>
-          ))}
-        </Container>
-      </section>
-
-      <NextCase href="/work" title="See the work" label="Next" />
-      <Footer />
-    </main>
-  );
+  return <JourneyView lang="en" />;
 }

@@ -1,5 +1,6 @@
 import Link from "next/link";
-import { workCards, type Tone } from "@/lib/data";
+import type { Tone } from "@/lib/data";
+import type { Content } from "@/lib/i18n";
 import { cx } from "@/lib/cx";
 
 export const toneStyles: Record<Tone, { card: string; text: string }> = {
@@ -10,7 +11,7 @@ export const toneStyles: Record<Tone, { card: string; text: string }> = {
 };
 
 /* Compact work card used on Home. */
-export default function WorkCard({ card }: { card: (typeof workCards)[number] }) {
+export default function WorkCard({ card }: { card: Content["workCards"][number] }) {
   const tone = toneStyles[card.tone];
   return (
     <Link
