@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { contact, footer, site } from "@/lib/data";
 import Button from "@/components/ui/Button";
 
@@ -21,6 +20,9 @@ export default function Footer({ big = false }: { big?: boolean }) {
             <Button href={contact.instagram} variant="outline-light" external>
               Instagram
             </Button>
+            <Button href={contact.github} variant="outline-light" external>
+              GitHub
+            </Button>
           </div>
         </div>
 
@@ -35,12 +37,7 @@ export default function Footer({ big = false }: { big?: boolean }) {
 
         <div className="flex flex-wrap justify-between gap-3 border-t border-ink-line pt-5 text-sm text-[#a9b0c0]">
           <span>© {new Date().getFullYear()} {site.name}</span>
-          <span>
-            <Link href="/dev" className="border-b border-current">
-              Dev projects
-            </Link>{" "}
-            · {site.location}
-          </span>
+          <span>{site.location}</span>
         </div>
       </div>
     </footer>

@@ -1,21 +1,28 @@
 /*
  * All site copy lives here. Pages only read from this file.
  *
- * Placeholders: text in [square brackets] is a placeholder that is shown on the
- * live site until you replace it. Search this file for "[" to find them all.
- * Pictures with src: "" show a grey box with their label; put your file in
- * /public/images/work/ and write its path, e.g. src: "/images/work/reel.jpg".
- *
- * Optional fields: if a text is "" or a list is empty, that section is hidden.
+ * Pictures and videos live in /public/images/... and are referenced as
+ * "/images/...". Optional fields: if a text is "" or a list is empty, that
+ * part of the page is hidden.
  */
 
-import type { Picture } from "@/components/ui/PictureSlot";
+export type Tone = "coral" | "navy" | "paper" | "sand";
+
+export type Media = { src: string; alt: string };
+
+export type Video = {
+  src: string;
+  poster: string;
+  label: string;
+};
+
+export type Slide = { src: string; alt: string };
 
 export const site = {
-  name: "Halenur Gürel",
-  shortName: "HALENUR",
-  location: "İzmir · Open to remote",
-  // TODO: put your CV in /public (e.g. /public/halenur-gurel-cv.pdf) and set the path here.
+  name: "Halenur Gurel",
+  shortName: "HALENUR GUREL",
+  location: "İzmir",
+  // Put your CV in /public (e.g. /public/halenur-gurel-cv.pdf) and set the path here.
   // While this is empty, every "Download CV" button stays hidden.
   cvUrl: "",
 };
@@ -47,8 +54,9 @@ export const home = {
   hello: "Hi, I'm Hale.",
   title: "Social media, from the comment box to the content plan.",
   intro:
-    "Social media and content specialist. I've looked after customers in the DMs, run brand channels, read the data behind them, and grown my own audience as a creator.",
-  photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gürel" },
+    "Social media and content specialist. From an airline's DMs to a B2B brand's every channel to my own creator accounts, I make content people save and share.",
+  sayHi: "or say hi:",
+  photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gurel" },
   pillarsTitle: "What I bring to a social team",
   pillarsNote: "six sides of the same job →",
   stats: [
@@ -63,14 +71,14 @@ export const home = {
   /* Short cards on Home. The Skills page uses the longer `pillars` list below. */
   pillars: [
     {
-      title: "Social media customer relations",
-      text: "3+ years answering, calming and winning back customers for SunExpress Airlines on Instagram, X and Facebook.",
-      href: "/work/customer-relations",
-    },
-    {
       title: "Content strategy & management",
       text: "Planning calendars, writing scripts and running brand channels from idea to published post.",
       href: "/skills",
+    },
+    {
+      title: "Brand reputation & customer relations",
+      text: "3+ years managing SunExpress Airlines' reputation on Instagram, X and Facebook, keeping customer satisfaction high in public.",
+      href: "/work/customer-relations",
     },
     {
       title: "Video & podcast production",
@@ -84,34 +92,23 @@ export const home = {
     },
     {
       title: "Algorithms & trends",
-      text: "Studying what each platform rewards, and testing formats on my own channels first.",
-      href: "/work/my-channels",
+      text: "Studying which formats grow organically and what creators in every category do. Social media is a psychology game: win the first 3 seconds.",
+      href: "/skills",
     },
     {
-      title: "Creator on my own channels",
-      text: "Growing itshalegurel on Instagram, TikTok and YouTube for over a year.",
+      title: "Content Creator on Instagram, TikTok and YouTube",
+      text: "Testing formats, hooks and edits on my own channels, within my own category.",
       href: "/work/my-channels",
     },
   ],
   journeyTitle: "My journey",
   journeyIntro:
-    "Sociology taught me how people behave. Customer relations taught me how they talk to brands. Code and content taught me how to reach them.",
+    "Sociology taught me how people behave. Customer relations taught me how they talk to brands. Content taught me how to reach them, and code taught me how products are built.",
   workTitle: "Selected work",
 };
 
 /* The six skill pillars on the Skills page. */
 export const pillars = [
-  {
-    title: "Social media customer relations",
-    long: "Answering in public, calmly and fast. Turning a complaint into a follower.",
-    tags: [
-      "Inbox and comment management",
-      "Crisis-aware replies",
-      "Sentiment tracking",
-      "CRM and sales personas",
-    ],
-    href: "/work/customer-relations",
-  },
   {
     title: "Content strategy & management",
     long: "From content pillars to a calendar the team can actually keep.",
@@ -125,6 +122,17 @@ export const pillars = [
     href: "/work/brand-content",
   },
   {
+    title: "Brand reputation & customer relations",
+    long: "3+ years managing SunExpress Airlines' reputation on Instagram, X and Facebook, keeping customer satisfaction high in public.",
+    tags: [
+      "Inbox and comment management",
+      "Crisis-aware replies",
+      "Sentiment tracking",
+      "CRM and sales personas",
+    ],
+    href: "/work/customer-relations",
+  },
+  {
     title: "Video & podcast production",
     long: "Shooting, editing and cutting one recording into many pieces.",
     tags: [
@@ -132,6 +140,7 @@ export const pillars = [
       "CapCut",
       "Podcast production end to end",
       "Canva carousels & visuals",
+      "AI video & image tools (Higgsfield, Sora, Veo3)",
     ],
     href: "/work/brand-content",
   },
@@ -148,25 +157,25 @@ export const pillars = [
   },
   {
     title: "Algorithms & trends",
-    long: "Watching what each platform rewards, then testing it on my own channels.",
+    long: "Studying which formats grow organically and what creators in every category do. Social media is a psychology game: win the first 3 seconds.",
     tags: [
       "Trend & competitor monitoring",
-      "Hook and format testing",
+      "Organic format research",
       "Instagram & TikTok analytics",
-      "[your method]",
+      "Audience psychology",
     ],
     href: "/work/my-channels",
   },
   {
-    title: "AI-powered content",
-    long: "Using AI to move faster without losing the human voice.",
+    title: "Content Creator on Instagram, TikTok and YouTube",
+    long: "Testing formats, hooks and edits on my own channels, within my own category.",
     tags: [
-      "Claude & Claude Design",
-      "GPT Image",
-      "Higgsfield, Sora, Veo3, Nano Banana",
-      "Static to motion visuals",
+      "Hook and format testing",
+      "Filming & editing",
+      "Instagram, TikTok, YouTube",
+      "Claude & GPT Image",
     ],
-    href: "/work/brand-content",
+    href: "/work/my-channels",
   },
 ];
 
@@ -216,8 +225,9 @@ export const journey = [
     short: "2024",
     title: "Learning the craft",
     where: "Digital Marketing Bootcamp, Digital Hub",
-    summary: "Digital Marketing Bootcamp: SEO, Meta Business, influencer marketing.",
-    text: "Performance marketing on Meta, SEO with Semrush and Google Analytics, influencer marketing and viral content strategy.",
+    summary:
+      "Digital Marketing Bootcamp: SEO, Meta Business, Social Media and Influencer Marketing.",
+    text: "Performance marketing on Meta, SEO with Semrush and Google Analytics, Social Media Marketing, Influencer Marketing and Viral Content Strategy.",
     gave: "the marketing toolbox",
     image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "left center" },
   },
@@ -239,8 +249,7 @@ export const journey = [
     summary: "Front-end developer at JuniusTech and Invora. I learned how products are built.",
     text: "Interfaces for an online therapy platform at JuniusTech, then an enterprise SaaS product at Invora. React, Next.js and TypeScript, UX and UI decisions, and close work with backend teams.",
     gave: "how products get built and shipped",
-    // TODO: add a photo from this period to /public/images/journey/ and set src, e.g. "/images/journey/frontend.jpg"
-    image: { src: "", alt: "Photo from JuniusTech or Invora", position: "center" },
+    image: { src: "/images/journey/frontend.jpg", alt: "At my desk as a front-end developer", position: "center" },
   },
   {
     period: "2026",
@@ -253,13 +262,13 @@ export const journey = [
     image: { src: "/images/journey/filming.jpg", alt: "Selfie while filming", position: "center 30%" },
   },
   {
-    period: "Now",
-    short: "Now",
-    title: "Creating on my own channels",
+    period: "Dec 2025 – now",
+    short: "Dec 25 – now",
+    title: "Creating my own content",
     where: "itshalegurel on Instagram, TikTok and YouTube",
-    summary: "Creating on my own channels and looking for my next brand.",
-    text: "Testing formats and hooks on my own audience, and looking for the next brand to grow.",
-    gave: "what's next",
+    summary: "Content creator on Instagram, TikTok and YouTube.",
+    text: "Content for Instagram, TikTok and YouTube since December 2025. I test formats, hooks and edits within my own category and learn what holds an audience.",
+    gave: "what works, first-hand",
     image: { src: "/images/journey/creator.jpg", alt: "Shooting creator content", position: "center 35%" },
   },
 ];
@@ -270,62 +279,76 @@ export const journey = [
 
 export const workPage = {
   kicker: "selected work",
-  title: "Work that started conversations.",
-  intro:
-    "Three kinds of work: talking to customers, building brand channels, and growing my own.",
-  insideTitle: "Inside the brand work",
-  insideNote: "smaller pieces →",
+  title: "From my own channels to a brand's whole voice.",
 };
 
-export type Tone = "coral" | "navy" | "paper";
-
-export const caseStudies = [
+/* Work cards, newest first. Used on Home (short) and the Work page (long). */
+export const workCards = [
   {
-    slug: "my-channels",
+    href: "/work/my-channels",
     tone: "coral" as Tone,
-    label: "My own channels",
-    longLabel: "My own channels",
-    title: "Growing itshalegurel",
-    teaser: "Who each post is for, the hook, and why it landed.",
+    label: "Content Creator",
+    longLabel: "Content Creator · Dec 2025 – now",
+    title: "Content that solves a problem gets shared",
+    teaser: "A beauty channel with 17.6M Instagram views in 2026.",
     description:
-      "Who each post is for, the hook, and why it landed. Plus what I've learned about each platform's algorithm.",
-    image: {
-      src: "/images/work/instagram-profile.jpg",
-      alt: "Instagram profile of itshalegurel",
+      "A beauty channel on manicure, makeup and skincare. 17.6M views on Instagram in 2026. Three of the posts broken down, plus what I've learned about getting a post shown to more people.",
+    cta: "See the work →",
+    visual: {
       kind: "phone" as const,
       background: "#8F3322",
+      images: [{ src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" }],
     },
   },
   {
-    slug: "customer-relations",
-    tone: "navy" as Tone,
-    label: "Customer relations",
-    longLabel: "Customer relations · SunExpress Airlines",
-    title: "Turning complaints into loyal followers",
-    teaser: "How I handled an airline's social inbox, and what the KPI reports showed.",
-    description:
-      "How I handled an airline's social inbox for three and a half years, and what the weekly KPI reports showed.",
-    image: {
-      src: "/images/work/sunexpress.jpg",
-      alt: "SunExpress Airlines illustration",
-      kind: "contain" as const,
-      background: "#F29200",
-    },
-  },
-  {
-    slug: "brand-content",
+    href: "/work/brand-content",
     tone: "paper" as Tone,
-    label: "Brand content",
-    longLabel: "Brand content · Eva Commerce",
-    title: "A podcast, Reels and LinkedIn for a B2B brand",
+    label: "Marketing · Eva Commerce",
+    longLabel: "Marketing · Eva Commerce · 2026",
+    title: "Building a B2B brand's voice across every channel",
     teaser: "Why we made each format and how I shot and edited it.",
-    description:
-      "Why we made each format, how I shot and edited it, and what changed.",
-    image: {
-      src: "/images/work/eva-accelerate.jpg",
-      alt: "Eva Commerce post for Amazon Accelerate 2026",
+    description: "Why we made each format, how I shot and edited it, and what changed.",
+    cta: "See the work →",
+    visual: {
       kind: "contain" as const,
       background: "#FFFFFF",
+      images: [{ src: "/images/work/eva-accelerate.jpg", alt: "Eva Commerce at Amazon Accelerate 2026 post" }],
+    },
+  },
+  {
+    href: "/dev",
+    tone: "sand" as Tone,
+    label: "Front-end developer",
+    longLabel: "Front-end developer · JuniusTech & Invora · Jan – Jul 2026",
+    title: "Building products with React and Next.js",
+    teaser: "Half a year at JuniusTech and Invora, and the projects I built along the way.",
+    description:
+      "Half a year at JuniusTech and Invora, and the six projects I built along the way, from a calorie tracker to a therapist booking app.",
+    cta: "See the projects →",
+    visual: {
+      kind: "screens" as const,
+      background: "#D6CCB9",
+      images: [
+        { src: "/screenshots/slim-mom1.png", alt: "Slim Mom project" },
+        { src: "/screenshots/money-guard1.png", alt: "Money Guard project" },
+      ],
+    },
+  },
+  {
+    href: "/work/customer-relations",
+    tone: "navy" as Tone,
+    label: "Customer relations · SunExpress",
+    longLabel: "Customer relations · SunExpress Airlines · 2021 – 2025",
+    title: "Managing an airline's reputation on social",
+    teaser:
+      "Where it all started: social customer care for SunExpress, trend ideas for the feed, and our response to the 2023 earthquake.",
+    description:
+      "Where it all started. Three and a half years looking after SunExpress Airlines' reputation with my team, plus two things we're proud of: trend research for the marketing team and our response to the 2023 earthquake.",
+    cta: "See the work →",
+    visual: {
+      kind: "photo" as const,
+      background: "#2C3A5C",
+      images: [{ src: "/images/work/sunexpress-flag.jpg", alt: "SunExpress flag on the customer relations desk" }],
     },
   },
 ];
@@ -333,194 +356,433 @@ export const caseStudies = [
 /* ---------- Case study: my own channels ---------- */
 
 export const myChannels = {
-  kicker: "case study · my own channels",
-  title: "I test ideas on my own audience first.",
+  kicker: "content creator · itshalegurel",
+  title: "Content that solves a problem gets shared.",
   intro:
     "Over a year of growing itshalegurel on Instagram, TikTok and YouTube: what I post, who it's for, and what the numbers taught me.",
   stats: [
-    { value: "6.4K", label: "Instagram followers" },
-    { value: "171", label: "Instagram posts" },
-    { value: "3", label: "Platforms: Instagram, TikTok, YouTube" },
+    { value: "6.5K", label: "Instagram followers" },
+    { value: "17.6M", label: "Instagram views in 2026" },
+    { value: "3M", label: "YouTube views" },
+    { value: "102K", label: "TikTok likes" },
     { value: "12+", label: "Months creating" },
   ],
   profileTitle: "The profile today",
   profileText:
-    "A beauty channel built around nail polish, makeup and skincare. Every post is a small test: a hook, a format, a time of day.",
-  // Who you make content for (2–3 audiences).
+    "A beauty channel built around manicure, makeup and skincare. Every post is a small test: a hook, a format, and a reason to stop scrolling.",
+  profileImage: { src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" },
+  audiencesTitle: "Who I make content for",
+  audiencesIntro:
+    "Every post either solves a problem or teaches something, and I design it around what the viewer gets out of it. When someone finds the answer to their own problem in a post, they save it, share it, and it spreads.",
   audiences: [
-    { title: "[Audience 1]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
-    { title: "[Audience 2]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
-    { title: "[Audience 3]", text: "[Who they are, what they want from my content, and what makes them save or share.]" },
+    {
+      title: "Manicure & nail care",
+      text: "For people who want to try new colours and keep their nails healthy.",
+      points: [
+        "Trying eye-catching and newly released polishes",
+        "Comparing similar shades of one colour, from reds to blues, so viewers can see which tone suits them",
+        "Matching each nail problem to a fix: a 4-step buffer for smooth nails, cuticle oil for brittle nails, strengtheners for thin nails",
+        "Tips that make polish last: thin coats, sealing the edges, a durable top coat",
+      ],
+    },
+    {
+      title: "Makeup",
+      text: "For people who want to know if a product is worth it before they buy.",
+      points: [
+        "Testing viral products, so viewers see an honest review before they buy",
+        "Makeup hacks, from long-lasting lip combos to colourful looks",
+        "Side-by-side comparisons of similar products",
+      ],
+    },
+    {
+      title: "Skincare",
+      text: "For people who want skin that looks good with or without makeup.",
+      points: [
+        "Skincare tricks that help makeup sit better",
+        "What I did to take my skin from acne-prone to smooth",
+        "My skincare routines",
+      ],
+    },
   ],
-  // Your best posts. Add or remove items to change how many are shown.
+  postsTitle: "Post breakdowns",
+  postsNote: "who it was for, and why it landed",
   posts: [
     {
-      format: "[Reel / Carousel / TikTok]",
-      title: "[Post title or topic]",
-      image: { src: "", alt: "Post 01 cover" },
-      madeFor: "[Target audience]",
-      hook: "[First line or first 2 seconds]",
-      whyItWorked: "[Trend, timing, relatability, format]",
-      howIEdited: "[Cuts, captions, sound, cover]",
+      title: "5 summer nail polishes",
+      video: { src: "/images/work/creator/reel01.mp4", poster: "/images/work/creator/reel01.jpg", label: "5 summer nail polishes Reel" },
+      madeFor: "People looking for new polish colours to wear this summer",
+      hook: "“5 summer nail polishes”, with every shade already on screen",
+      whyItWorked:
+        "I showed all five polishes up front, on my nails and on the brush. Viewers stayed to the end to learn each shade's number.",
       results: [
-        { value: "[views]", label: "Views" },
-        { value: "[saves]", label: "Saves" },
-        { value: "[shares]", label: "Shares" },
-        { value: "[follows]", label: "Follows from post" },
+        { value: "1.7M", label: "Views" },
+        { value: "15.4K", label: "Likes" },
+        { value: "29.9K", label: "Saves" },
+        { value: "27K", label: "Shares" },
       ],
+      links: [{ label: "See it on Instagram ↗", href: "https://www.instagram.com/p/DYhlcI2sEWv/" }],
     },
     {
-      format: "[Reel / Carousel / TikTok]",
-      title: "[Post title or topic]",
-      image: { src: "", alt: "Post 02 cover" },
-      madeFor: "[Target audience]",
-      hook: "[First line or first 2 seconds]",
-      whyItWorked: "[Trend, timing, relatability, format]",
-      howIEdited: "[Cuts, captions, sound, cover]",
+      title: "Light polish picks for back to school",
+      video: { src: "/images/work/creator/reel02.mp4", poster: "/images/work/creator/reel02.jpg", label: "Light polish picks Reel" },
+      madeFor: "People heading back to school or work who want a light, clean polish",
+      hook: "Text: “5 light polishes you can wear to school”. Visual: every bottle held up to the camera",
+      whyItWorked:
+        "A side-by-side of light shades for people who want nails that look clean and natural. It spoke to exactly that need, and over 40K people saved it.",
       results: [
-        { value: "[views]", label: "Views" },
-        { value: "[saves]", label: "Saves" },
-        { value: "[shares]", label: "Shares" },
-        { value: "[follows]", label: "Follows from post" },
+        { value: "1.2M", label: "Views" },
+        { value: "17.4K", label: "Likes" },
+        { value: "40.6K", label: "Saves" },
+        { value: "18.3K", label: "Shares" },
+      ],
+      links: [{ label: "See it on Instagram ↗", href: "https://www.instagram.com/p/DdMlopssOEx/" }],
+    },
+    {
+      title: "LYKD's viral highlighter",
+      video: { src: "/images/work/creator/reel03.mp4", poster: "/images/work/creator/reel03.jpg", label: "LYKD highlighter review Reel" },
+      madeFor: "People who want to see a viral product tried before they buy it",
+      hook: "Text: “LYKD's viral highlighter”, with the product in hand from the first second",
+      whyItWorked:
+        "The product was already viral, so people curious about it wanted to see someone try it. A simple review grew past 100K views and reached the retailer selling it, who asked to repost it on their own TikTok.",
+      results: [
+        { value: "157K", label: "Views" },
+        { value: "1.8K", label: "Likes" },
+        { value: "3.1K", label: "Saves" },
+        { value: "1.8K", label: "Shares" },
+      ],
+      links: [
+        { label: "See it on Instagram ↗", href: "https://www.instagram.com/p/DfnBQftsr23/" },
+        {
+          label: "See the retailer's repost on TikTok ↗",
+          href: "https://www.tiktok.com/@gratistr/video/7713920853964115221",
+        },
       ],
     },
-  ] as {
-    format: string;
-    title: string;
-    image: Picture;
-    madeFor: string;
-    hook: string;
-    whyItWorked: string;
-    howIEdited: string;
-    results: { value: string; label: string }[];
-  }[],
-  // What each platform rewards and how you test it.
-  algorithms: [
-    { platform: "Instagram", text: "[What you've noticed this platform rewards, and how you test it.]" },
-    { platform: "TikTok", text: "[What you've noticed this platform rewards, and how you test it.]" },
-    { platform: "YouTube", text: "[What you've noticed this platform rewards, and how you test it.]" },
   ],
+  algorithmsTitle: "What I've learned about the algorithms",
+  algorithmsIntro:
+    "These rules hold on Instagram, TikTok and YouTube Shorts alike. The details change often, so I keep checking them.",
+  lessons: [
+    {
+      title: "Know the viewer's psychology",
+      text: "Understanding what my audience worries about and wants shapes every script. Vertical content has to be built around a problem and its solution.",
+    },
+    {
+      title: "Win the first 3 seconds",
+      text: "In the first 3 seconds the viewer has to see what they will get from the video, told in the most attention-grabbing way.",
+    },
+    {
+      title: "Hook with words, voice or visuals",
+      text: "A written, spoken or visual hook is what makes someone stop scrolling and stay.",
+    },
+    {
+      title: "Deliver, then earn the save",
+      text: "After the hook, the post has to give the answer it promised. If people find it valuable enough to save or send to a friend, it gets shown to more people.",
+    },
+  ],
+  hooksTitle: "Hooks that keep people watching",
+  hooks: [
+    "“If you want to …, you should (never) …”",
+    "“You're doing … and still not seeing results, because …”",
+    "“Check these 3 things before you …”",
+    "“5 ways to …”",
+    "“Everyone says …, but actually it's the opposite.”",
+    "“Would you do this if you were me?”",
+    "“Am I wrong for thinking this?”",
+  ],
+  reach: {
+    title: "How I get a post shown to more people",
+    intro:
+      "The algorithm pushes a post further when viewers find it valuable. I build every video to pass these checks:",
+    checks: [
+      "It holds the viewer in the first 3 seconds.",
+      "They keep watching after the hook.",
+      "It takes one problem and carries it through to a solution.",
+      "At least half of viewers are still watching at the halfway point.",
+      "It's valuable enough to save, or to send to someone.",
+    ],
+    outro: "Likes matter less now. When a post does all of this, it reaches a much wider audience.",
+    stats: [
+      { value: "326K", label: "Saves", highlight: true },
+      { value: "173K", label: "Shares", highlight: true },
+      { value: "169K", label: "Likes", highlight: false },
+    ],
+    note: "My Instagram in 2026: people saved and shared my posts more often than they liked them.",
+  },
+  upToDate: {
+    label: "Instagram · staying up to date",
+    text: "I follow Adam Mosseri, the head of Instagram. His Friday Q&As in Stories and his Voice Notes channel are where algorithm changes and tips show up first.",
+    link: { label: "@mosseri on Instagram ↗", href: "https://www.instagram.com/mosseri/" },
+  },
 };
 
-/* ---------- Case study: customer relations ---------- */
+/* ---------- Case study: brand content (Eva Commerce) ---------- */
+
+export const brandContent = {
+  kicker: "marketing · Eva Commerce",
+  title: "Building a B2B brand's voice across every channel.",
+  intro:
+    "What I built for Eva Commerce, an ecommerce services group: why we made each format, and how I made it.",
+  facts: [
+    { label: "Role", value: "Marketing Specialist" },
+    { label: "Company", value: "Eva Commerce" },
+    { label: "When", value: "Jul 2026 – Nov 2026" },
+    { label: "Tools", value: "CapCut · Canva · Notion · AI tools" },
+  ],
+  podcast: {
+    kicker: "01 · Podcast · YouTube, Instagram & Spotify",
+    title: "Connected Commerce, from zero",
+    columns: [
+      {
+        label: "Why we made it",
+        text: "Selling on one marketplace isn't enough. The show is about being on every platform at once, with guests from across ecommerce: sellers, platform CEOs and brand managers.",
+      },
+      {
+        label: "How I made & edited it",
+        text: "I edited and published every piece from August to October. For each Reel I found one problem-and-solution moment and cut it to 40–50 seconds, with no pauses or filler.",
+      },
+      {
+        label: "What changed",
+        text: "13 episodes, 13 guests. Each guest got a content kit (links, video, cover and a collab link) to share it from their own accounts.",
+      },
+    ],
+    cover: { src: "/images/work/eva/podcast/cover.jpg", alt: "Connected Commerce episode cover", caption: "Episode cover" },
+    reel: {
+      src: "/images/work/eva/podcast/reel.mp4",
+      poster: "/images/work/eva/podcast/reel-poster.jpg",
+      label: "Connected Commerce Reel",
+      caption: "The Reel",
+    },
+    highlight: {
+      note: "a B2B reel that travelled",
+      quote: "“Your Amazon listing has two audiences now: humans and AI.”",
+      text: "Eva's CEO and Yuliia Arsheniuk of White Label Agency on writing Amazon listings that both shoppers and AI understand. Posted as a collab with the guest.",
+      stats: [
+        { value: "17.1K", label: "Views", highlight: true },
+        { value: "91", label: "Comments", highlight: true },
+        { value: "54", label: "Likes", highlight: false },
+      ],
+      links: [
+        { label: "Watch the full episode on YouTube ↗", href: "https://youtu.be/mNiDR6sa0-c" },
+        { label: "See the Reel on Instagram ↗", href: "https://www.instagram.com/reel/DecS3f2CPiw/" },
+      ],
+    },
+  },
+  marketplaceMonday: {
+    kicker: "02 · Weekly series · YouTube, Reels & carousel",
+    title: "Marketplace Monday",
+    columns: [
+      {
+        label: "Why we made it",
+        text: "Every Monday, a short recap of what happened in ecommerce the week before: Amazon, Shopify, TikTok Shop, Walmart, Google and Meta.",
+      },
+      {
+        label: "How I made it",
+        text: "I named the show, designed its logo, wrote the script and presented it on camera. One episode became a 4–5 minute YouTube video, a one-line-per-platform Reel and a carousel.",
+      },
+    ],
+    youtube: {
+      href: "https://youtu.be/McQJeF4S8Xs",
+      image: { src: "/images/work/eva/marketplace-monday/youtube.jpg", alt: "Marketplace Monday YouTube episode thumbnail" },
+      label: "Watch the episode on YouTube ↗",
+    },
+    reel: {
+      src: "/images/work/eva/marketplace-monday/reel.mp4",
+      poster: "/images/work/eva/marketplace-monday/reel-cover.jpg",
+      label: "Marketplace Monday Reel",
+      caption: "The Reel: one line per platform",
+    },
+    carousel: {
+      caption: "The carousel: swipe for all 9 slides →",
+      slides: Array.from({ length: 9 }, (_, i) => ({
+        src: `/images/work/eva/marketplace-monday/slide-${i + 1}.jpg`,
+        alt: `Marketplace Monday carousel slide ${i + 1}`,
+      })),
+    },
+  },
+  bigDealDays: {
+    kicker: "03 · Campaign · Carousels",
+    title: "Prime Big Deal Days, before and after",
+    columns: [
+      {
+        label: "Why we made it",
+        text: "Sellers needed a plan before Amazon's October sale, and proof afterwards that it worked.",
+      },
+      {
+        label: "How I made it",
+        text: "I researched and designed all four carousels myself: the plan, two days of real client results, and what to do next.",
+      },
+    ],
+    carousels: [
+      { tag: "Before", caption: "A 6-step plan to leave the event with profit.", file: "c1", count: 8 },
+      { tag: "Day 1", caption: "Three client stores: up to 3.3× a usual day.", file: "c2", count: 6 },
+      { tag: "Day 2", caption: "Two days: up to 2× the week before.", file: "c3", count: 6 },
+      { tag: "After", caption: "Five moves for the week after.", file: "c4", count: 7 },
+    ].map((c) => ({
+      tag: c.tag,
+      caption: c.caption,
+      slides: Array.from({ length: c.count }, (_, i) => ({
+        src: `/images/work/eva/big-deal-days/${c.file}-${i + 1}.jpg`,
+        alt: `Prime Big Deal Days ${c.tag.toLowerCase()} carousel slide ${i + 1}`,
+      })),
+    })),
+  },
+  accelerate: {
+    kicker: "04 · Live event · Reels & post",
+    title: "Amazon Accelerate, on the ground",
+    columns: [
+      {
+        label: "Why we made it",
+        text: "Eva had Booth #112 at Amazon Accelerate 2026. The content had to bring sellers to the booth and bring the event to everyone who wasn't there.",
+      },
+      {
+        label: "How I made it",
+        text: "A teaser before the event, then a post or a Reel from the booth on each day, through to the last day.",
+      },
+    ],
+    items: [
+      {
+        tag: "Before",
+        kind: "video" as const,
+        src: "/images/work/eva/accelerate/teaser.mp4",
+        poster: "/images/work/eva/accelerate/teaser.jpg",
+        alt: "Amazon Accelerate teaser Reel",
+        caption: "The teaser: a hands-on bracelet bar at the booth",
+      },
+      {
+        tag: "Day 1",
+        kind: "image" as const,
+        src: "/images/work/eva/accelerate/day-1.jpg",
+        poster: "",
+        alt: "Amazon Accelerate Day 1 post: come visit Eva at Booth #112",
+        caption: "The Day 1 post: come visit us at Booth #112",
+      },
+      {
+        tag: "At the booth",
+        kind: "video" as const,
+        src: "/images/work/eva/accelerate/booth.mp4",
+        poster: "/images/work/eva/accelerate/booth.jpg",
+        alt: "Reel from Eva's booth at Amazon Accelerate",
+        caption: "What's happening at Booth 112: everyone making bracelets",
+      },
+      {
+        tag: "Last day",
+        kind: "video" as const,
+        src: "/images/work/eva/accelerate/last-day.mp4",
+        poster: "/images/work/eva/accelerate/last-day.jpg",
+        alt: "Last day of Amazon Accelerate Reel",
+        caption: "The last day, with a thank-you from the booth",
+      },
+    ],
+  },
+  fullService: {
+    kicker: "05 · Service · Carousels",
+    title: "Explaining the Amazon & Shopify full service",
+    columns: [
+      {
+        label: "Why we made it",
+        text: "A full service is hard to picture. Each carousel turns one offer into a few slides a seller can read in a minute.",
+      },
+      {
+        label: "How I made it",
+        text: "One carousel per platform: Amazon as one system run by one team, and Shopify through an SEO and AI search checklist.",
+      },
+    ],
+    carousels: [
+      {
+        tag: "Amazon",
+        caption: "Advertising, search, creative, operations and recovery, run as one system.",
+        slides: Array.from({ length: 6 }, (_, i) => ({
+          src: `/images/work/eva/full-service/amazon-${i + 1}.jpg`,
+          alt: `Amazon full-service carousel slide ${i + 1}`,
+        })),
+      },
+      {
+        tag: "Shopify",
+        caption: "AI search readiness starts with Shopify SEO basics.",
+        slides: Array.from({ length: 5 }, (_, i) => ({
+          src: `/images/work/eva/full-service/shopify-${i + 1}.jpg`,
+          alt: `Shopify SEO and AI search carousel slide ${i + 1}`,
+        })),
+      },
+    ],
+  },
+};
+
+/* ---------- Case study: customer relations (SunExpress) ---------- */
 
 export const customerRelations = {
-  kicker: "case study · customer relations",
-  title: "Turning complaints into loyal followers.",
+  kicker: "Social Media Customer Relations · SunExpress",
+  title: "Managing an airline's reputation on social.",
   intro:
-    "Three and a half years answering SunExpress Airlines customers in public, on Instagram, X and Facebook.",
+    "Where it all started. For three and a half years my team and I looked after SunExpress Airlines' reputation on Instagram, X and Facebook. The role got me hooked on social media, and in summer 2024 I took a digital marketing bootcamp alongside it.",
+  photo: { src: "/images/work/sunexpress/hq.jpg", alt: "Hale at SunExpress headquarters", caption: "where it all started" },
   facts: [
     { label: "Role", value: "Social Media Customer Relations Specialist" },
     { label: "Where", value: "Turkcell Global Bilgi for SunExpress" },
     { label: "When", value: "Oct 2021 – Feb 2025" },
     { label: "Channels", value: "Instagram · X · Facebook" },
   ],
-  challenge:
-    "[Airline customers write when something has gone wrong: a delay, lost luggage, a refund. Describe the volume, the tone, and why answering well in public mattered for the brand.]",
-  handled: [
-    "Answered and resolved inquiries across three platforms, often while the whole timeline was watching",
+  didTitle: "What we did for SunExpress",
+  did: [
+    "Answered and resolved customer messages on Instagram, X and Facebook, often while the whole timeline was watching",
     "Kept the brand's social content fresh and in line with current trends",
     "Monitored brand and competitor conversations, turning them into insights for B2B clients",
     "Prepared weekly KPI reports: engagement, audience demographics and sentiment",
     "Joined B2B meetings to shape CRM solutions, sales personas and social selling",
   ],
-  // One real (anonymised) conversation. Blur names and photos in the screenshots.
-  proudReply: {
-    text: "[Walk through one real (anonymised) conversation: what the customer needed, how you answered, and how it ended.]",
-    images: [
-      { src: "", alt: "Anonymised complaint", ratio: "4 / 5" },
-      { src: "", alt: "My reply and the outcome", ratio: "4 / 5" },
-    ] as Picture[],
+  proudTitle: "Two things we're proud of",
+  trends: {
+    kicker: "01 · Trend research · Instagram",
+    title: "Trends that fed the marketing team",
+    columns: [
+      {
+        label: "Why it mattered",
+        text: "A travel feed needs fresh ideas every season, and the customer team sees what people ask for first.",
+      },
+      {
+        label: "What we did",
+        text: "We researched what was trending in travel content and brought it to the marketing team as ideas for the SunExpress feed.",
+      },
+    ],
+    reel: {
+      src: "/images/work/sunexpress/reel.mp4",
+      poster: "/images/work/sunexpress/reel-poster.jpg",
+      label: "SunExpress summer destinations Reel",
+      caption: "Reel: summer spots on the Turkish coast",
+    },
+    posts: [
+      { src: "/images/work/sunexpress/moodboard-izmir.jpg", alt: "SunExpress Instagram post: Moodboard Izmir", caption: "Moodboard: İzmir" },
+      { src: "/images/work/sunexpress/top-5.jpg", alt: "SunExpress Instagram post: Top 5 bucket list destinations", caption: "Top 5 bucket list destinations" },
+      { src: "/images/work/sunexpress/romantic-escapes.jpg", alt: "SunExpress Instagram post: Moodboard Romantic Escapes", caption: "Moodboard: Romantic Escapes" },
+    ],
+  },
+  earthquake: {
+    kicker: "02 · Crisis response · 6 February 2023",
+    title: "A bridge to help after the earthquake",
+    columns: [
+      {
+        label: "Why it mattered",
+        text: "After the Kahramanmaraş earthquake, messages flooded in: people needed to change tickets, and many asked for free rescue flights.",
+      },
+      {
+        label: "What we did",
+        text: "We passed the flight requests to corporate communications fast so they could act, and pointed people and volunteers abroad who wanted to help to the right places.",
+      },
+    ],
+    posts: [
+      { src: "/images/work/sunexpress/quake-1.jpg", alt: "SunExpress post sending condolences after the earthquake", caption: "Day one: condolences to everyone affected" },
+      { src: "/images/work/sunexpress/quake-2.jpg", alt: "SunExpress post announcing free flights to and from the earthquake region", caption: "Then: free flights to and from six cities in the region, until 13 February" },
+      { src: "/images/work/sunexpress/quake-3.jpg", alt: "Aid boxes being loaded onto a SunExpress plane", caption: "Aid on its way on SunExpress flights" },
+    ],
   },
   results: [
     { value: "+100%", label: "Customer loyalty growth, year on year" },
     { value: "+75%", label: "Customer satisfaction" },
     { value: "+80%", label: "User engagement on refreshed content" },
   ],
-  // Shown under the numbers. Leave "" to hide.
-  resultsNote: "[Add context: how each was measured and over what period.]",
-  taught:
-    "[How talking to customers every day shapes the way you write content now: tone, empathy, speed.]",
-};
-
-/* ---------- Case study: brand content ---------- */
-
-export const brandContent = {
-  kicker: "case study · brand content",
-  title: "A podcast, Reels and LinkedIn for a B2B brand.",
-  intro:
-    "What I built for Eva Commerce, an ecommerce services group: why we made each format, and how I made it.",
-  facts: [
-    { label: "Role", value: "Marketing Specialist" },
-    { label: "Company", value: "Eva Commerce" },
-    { label: "When", value: "Jul 2026 – [end]" },
-    { label: "Tools", value: "CapCut · Canva · Notion · AI tools" },
-  ],
-  // For each block: why we made it, how you made it, what changed, and pictures.
-  blocks: [
-    {
-      id: "podcast",
-      label: "Podcast",
-      title: "Connected Commerce, from zero",
-      why: "[The goal of the podcast and who it was for.]",
-      how: "Guest outreach, scripting, recording and editing, then cutting clips for Shorts, Instagram and LinkedIn. [Your editing process.]",
-      changed: "[Episodes published, listens, guests.]",
-      images: [
-        { src: "", alt: "Episode cover", ratio: "1 / 1" },
-        { src: "", alt: "Recording still", ratio: "16 / 9" },
-        { src: "", alt: "Short clip", ratio: "9 / 16" },
-      ] as Picture[],
-    },
-    {
-      id: "instagram",
-      label: "Instagram",
-      title: "Reels and a daily rhythm",
-      why: "[What the account looked like before, and who the brand needed to reach.]",
-      how: "Introduced Reels, a daily posting cadence and branded Story Highlights; carousels in Canva; motion from AI visuals. [Your hooks and cuts.]",
-      changed: "Average views per post up more than 400% in 90 days. [From X to Y.]",
-      images: [
-        { src: "", alt: "Reel", ratio: "9 / 16" },
-        { src: "", alt: "Carousel", ratio: "4 / 5" },
-        { src: "", alt: "Highlights", ratio: "1 / 1" },
-      ] as Picture[],
-    },
-    {
-      id: "linkedin",
-      label: "LinkedIn",
-      title: "Newsletter and CEO posts",
-      why: "[Why LinkedIn mattered for a B2B brand.]",
-      how: "Wrote the company newsletter and designed a CEO amplification plan with original posts and reposts.",
-      changed: "In 90 days: impressions +41%, page views +40%, new followers +32%. [Add real numbers.]",
-      images: [
-        { src: "", alt: "Newsletter", ratio: "4 / 5" },
-        { src: "", alt: "CEO post", ratio: "4 / 5" },
-      ] as Picture[],
-    },
-    {
-      id: "youtube",
-      label: "YouTube",
-      title: "Marketplace Monday and a channel brought back",
-      why: "[Why restart the channel.]",
-      how: "Filmed, edited and produced the Marketplace Monday series in CapCut, and moved reporting to an API data pipeline.",
-      changed: "Views and watch time grew sharply in 90 days. [From X to Y views.]",
-      images: [
-        { src: "", alt: "Video thumbnail", ratio: "16 / 9" },
-        { src: "", alt: "Series still", ratio: "16 / 9" },
-      ] as Picture[],
-    },
-    {
-      id: "sub-brands",
-      label: "Sub-brands",
-      title: "Positioning Ravlexo and Vueria",
-      why: "[What each sub-brand needed.]",
-      how: "Developed social media positioning for Ravlexo and wrote employee-generated content scripts for Vueria.",
-      changed: "[Launch, first posts, reception.]",
-      images: [
-        { src: "", alt: "Ravlexo visual", ratio: "1 / 1" },
-        { src: "", alt: "Vueria script or still", ratio: "9 / 16" },
-      ] as Picture[],
-    },
-  ],
+  resultsNote:
+    "Measured monthly and yearly from comment volume and sentiment, likes, and DMs that turned positive.",
 };
 
 /* ------------------------------------------------------------------ */
@@ -531,7 +793,7 @@ export const skillsPage = {
   kicker: "what i bring",
   title: "Six sides of the same job.",
   intro:
-    "Social media is customer care, content, production, data and a bit of algorithm-reading. Here is what I bring to each.",
+    "Social media is strategy, reputation, production, data, trends and creating. Here is what I bring to each, and where you can see it in practice.",
 };
 
 /* ------------------------------------------------------------------ */
@@ -549,7 +811,7 @@ export const experience = [
   {
     role: "Marketing Specialist",
     company: "Eva Commerce",
-    period: "Jul 2026 – [end]",
+    period: "Jul 2026 – Nov 2026",
     location: "Remote",
     tag: "Brand content",
     bullets: [
@@ -559,6 +821,7 @@ export const experience = [
       "Reactivated the YouTube channel; filmed, edited and produced the Marketplace Monday video series in CapCut",
       "Built social media brand positioning for Ravlexo and wrote employee-generated content scripts for Vueria",
       "Ran the client case study and testimonial pipeline, and partnership outreach to ecommerce agencies",
+      "Wrote SEO-focused blog articles guided by Google Analytics, and kept the community engaged by answering comments quickly",
       "Designed carousels and blog visuals in Canva, and created images and video with AI tools",
       "Tracked LinkedIn, Instagram and YouTube in monthly reports, moving YouTube reporting to an API-based pipeline",
     ],
@@ -573,6 +836,7 @@ export const experience = [
       "Built an enterprise SaaS product with React, Redux Toolkit, Next.js and TypeScript",
       "Designed the product's UX and UI with user-centred, accessible decisions",
       "Audited API endpoints against UI needs and tracked gaps with the backend team in Notion",
+      "Contributed to full-stack features, connecting client-side logic with the wider product structure",
     ],
   },
   {
@@ -632,7 +896,7 @@ export const certificates = [
 export const languages = ["Turkish · Native", "English · Advanced"];
 
 /* ------------------------------------------------------------------ */
-/* Dev projects (footer link only)                                     */
+/* Dev projects (linked from the "Front-end developer" work card)      */
 /* ------------------------------------------------------------------ */
 
 export const devPage = {

@@ -9,7 +9,7 @@ import { journey, journeyPage } from "@/lib/data";
 
 export const metadata: Metadata = { title: "My journey" };
 
-const rotations = [-3, 2, -2, 3, -2, 2];
+const rotations = [-3, 2, -2, 3, -2, 2, -3];
 
 export default function JourneyPage() {
   return (
@@ -26,11 +26,11 @@ export default function JourneyPage() {
             <article
               key={c.title}
               className={cx(
-                "flex flex-wrap items-center gap-10 border-t border-[#d3c9b8] py-12 md:gap-14",
+                "flex flex-wrap items-center gap-10 border-t border-[#d3c9b8] py-8 md:gap-14",
                 i % 2 === 1 && "md:flex-row-reverse",
               )}
             >
-              <div className="mx-auto w-full max-w-[300px] flex-[0_1_300px] p-4 md:mx-0">
+              <div className="mx-auto w-full max-w-[300px] flex-[0_1_300px] px-4 py-2 md:mx-0">
                 <Polaroid
                   src={c.image.src}
                   alt={c.image.alt}

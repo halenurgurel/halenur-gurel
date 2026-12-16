@@ -7,7 +7,7 @@ import Polaroid from "@/components/ui/Polaroid";
 import StatBand from "@/components/ui/StatBand";
 import { Container, Pill } from "@/components/ui/Section";
 import WorkCard from "@/components/ui/WorkCard";
-import { caseStudies, home, journey, learning, site } from "@/lib/data";
+import { contact, home, journey, learning, site, workCards } from "@/lib/data";
 
 const tilt = [
   { rotate: -3, mt: "md:mt-0" },
@@ -42,6 +42,28 @@ export default function Home() {
                 </Button>
               )}
             </div>
+            <div className="flex flex-wrap items-center gap-x-[22px] gap-y-2.5 text-[15px]">
+              <span className="font-hand text-2xl text-gold">{home.sayHi}</span>
+              <a href={`mailto:${contact.email}`} className="border-b border-current font-semibold">
+                Email ↗
+              </a>
+              <a
+                href={contact.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-b border-current font-semibold"
+              >
+                LinkedIn ↗
+              </a>
+              <a
+                href={contact.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border-b border-current font-semibold"
+              >
+                Instagram ↗
+              </a>
+            </div>
           </div>
           <div className="relative flex-[1_1_300px] max-w-[440px]">
             <div className="relative aspect-[4/5] w-full overflow-hidden rounded-[220px_220px_24px_24px]">
@@ -65,9 +87,9 @@ export default function Home() {
           <h2 className="m-0 max-w-[720px] font-display text-[clamp(36px,4.2vw,60px)] font-semibold leading-[1.05] tracking-[-0.02em]">
             {home.pillarsTitle}
           </h2>
-          <span className="max-w-[320px] font-hand text-[28px] text-coral-dark">
+          <Link href="/skills" className="max-w-[320px] font-hand text-[28px] text-coral-dark">
             {home.pillarsNote}
-          </span>
+          </Link>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,340px),1fr))] gap-4">
           {home.pillars.map((p, i) => (
@@ -145,9 +167,9 @@ export default function Home() {
             All work →
           </Link>
         </div>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,320px),1fr))] gap-4">
-          {caseStudies.map((c) => (
-            <WorkCard key={c.slug} study={c} />
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,260px),1fr))] gap-4">
+          {workCards.map((c) => (
+            <WorkCard key={c.href} card={c} />
           ))}
         </div>
       </Container>
