@@ -6,7 +6,7 @@ const { ui, site } = getContent("tr");
 
 export const metadata: Metadata = {
   title: {
-    default: ui.meta.siteTitle,
+    absolute: ui.meta.siteTitle,
     template: `%s · ${site.name}`,
   },
   description: ui.meta.description,
