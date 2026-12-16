@@ -44,11 +44,11 @@ export const nav = [
 
 export const footer = {
   title: "Looking for someone to own your social?",
-  emailMe: "Email me ↗",
 };
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
 export const ui = {
+  social: { email: "Email me", linkedin: "LinkedIn", instagram: "Instagram", github: "GitHub" },
   langSwitch: { label: "TR", title: "Türkçe" },
   meta: {
     siteTitle: "Halenur Gurel · Social media & content",
@@ -67,9 +67,6 @@ export const ui = {
   home: {
     seeMyWork: "See my work ↗",
     downloadCv: "Download CV",
-    email: "Email ↗",
-    linkedin: "LinkedIn ↗",
-    instagram: "Instagram ↗",
     readJourney: "Read the full journey →",
     allWork: "All work →",
     learningTitle: "Always learning",
@@ -268,7 +265,7 @@ export const journey = [
     summary: "BA Sociology, İzmir University of Economics. Full scholarship.",
     text: "Full merit scholarship. Social research methods, consumer behaviour and how groups make decisions.",
     gave: "why people do what they do",
-    image: { src: "/images/journey/campus.jpg", alt: "Graduation day", position: "center 30%" },
+    image: { src: "/images/journey/campus.jpg", alt: "Graduation day", position: "center 30%", wide: false },
   },
   {
     period: "2021 – 2025",
@@ -278,7 +275,7 @@ export const journey = [
     summary: "Social media customer relations for SunExpress Airlines.",
     text: "Three and a half years in an airline's Instagram, X and Facebook inbox: solving problems in public, updating content, tracking competitors and reporting KPIs every week.",
     gave: "how people talk to brands",
-    image: { src: "/images/journey/work.jpg", alt: "At work for SunExpress", position: "center 30%" },
+    image: { src: "/images/journey/work.jpg", alt: "At work for SunExpress", position: "center 30%", wide: false },
   },
   {
     period: "2024",
@@ -289,7 +286,7 @@ export const journey = [
       "Digital Marketing Bootcamp: SEO, Meta Business, Social Media and Influencer Marketing.",
     text: "Performance marketing on Meta, SEO with Semrush and Google Analytics, Social Media Marketing, Influencer Marketing and Viral Content Strategy.",
     gave: "the marketing toolbox",
-    image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "left center" },
+    image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "center", wide: true },
   },
   {
     period: "2025 – 2026",
@@ -299,7 +296,7 @@ export const journey = [
     summary: "Full-Stack bootcamp at GoIT: React, TypeScript, Next.js and Node.js.",
     text: "React, TypeScript, Next.js and Node.js, with team projects run as Agile sprints: standups, code reviews and shared deadlines.",
     gave: "how to think in systems",
-    image: { src: "/images/journey/coding.jpg", alt: "My coding setup", position: "center 55%" },
+    image: { src: "/images/journey/coding.jpg", alt: "My coding setup", position: "center 55%", wide: false },
   },
   {
     period: "Jan – Jul 2026",
@@ -309,7 +306,7 @@ export const journey = [
     summary: "Front-end developer at JuniusTech and Invora. I learned how products are built.",
     text: "Interfaces for an online therapy platform at JuniusTech, then an enterprise SaaS product at Invora. React, Next.js and TypeScript, UX and UI decisions, and close work with backend teams.",
     gave: "how products get built and shipped",
-    image: { src: "/images/journey/frontend.jpg", alt: "At my desk as a front-end developer", position: "center" },
+    image: { src: "/images/journey/frontend.jpg", alt: "At my desk as a front-end developer", position: "center", wide: false },
   },
   {
     period: "2026",
@@ -319,7 +316,7 @@ export const journey = [
     summary: "Marketing Specialist: podcast, video and brand social for an ecommerce group.",
     text: "A podcast from zero, Reels, LinkedIn and YouTube, two sub-brands, and monthly reports built on the data.",
     gave: "putting it all together",
-    image: { src: "/images/journey/filming.jpg", alt: "Selfie while filming", position: "center 30%" },
+    image: { src: "/images/journey/filming.jpg", alt: "Selfie while filming", position: "center 30%", wide: false },
   },
   {
     period: "Dec 2025 – now",
@@ -329,7 +326,7 @@ export const journey = [
     summary: "Content creator on Instagram, TikTok and YouTube.",
     text: "Content for Instagram, TikTok and YouTube since December 2025. I test formats, hooks and edits within my own category and learn what holds an audience.",
     gave: "what works, first-hand",
-    image: { src: "/images/journey/creator.jpg", alt: "Shooting creator content", position: "center 35%" },
+    image: { src: "/images/journey/creator.jpg", alt: "Shooting creator content", position: "center 35%", wide: false },
   },
 ];
 
