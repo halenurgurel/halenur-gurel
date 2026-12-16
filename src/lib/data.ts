@@ -24,7 +24,7 @@ export const site = {
   location: "İzmir",
   // Put your CV in /public (e.g. /public/halenur-gurel-cv.pdf) and set the path here.
   // While this is empty, every "Download CV" button stays hidden.
-  cvUrl: "",
+  cvUrl: "/Halenur-Gurel-CV.pdf",
 };
 
 export const contact = {
