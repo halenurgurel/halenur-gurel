@@ -16,6 +16,7 @@ const tilt = [
   { rotate: 3, mt: "md:mt-12" },
   { rotate: -2, mt: "md:mt-1" },
   { rotate: 2, mt: "md:mt-9" },
+  { rotate: -3, mt: "md:mt-3" },
 ];
 
 export default function Home() {
@@ -100,12 +101,12 @@ export default function Home() {
               {home.journeyIntro}
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-x-5 gap-y-10 xl:justify-between">
+          <div className="flex flex-wrap justify-center gap-x-4 gap-y-10 xl:justify-between">
             {journey.map((c, i) => (
               <Link
                 key={c.title}
                 href="/journey"
-                className={`flex w-[180px] flex-col gap-3.5 ${tilt[i % tilt.length].mt}`}
+                className={`flex w-[156px] flex-col gap-3.5 ${tilt[i % tilt.length].mt}`}
                 style={{ transform: `rotate(${tilt[i % tilt.length].rotate}deg)` }}
               >
                 <Polaroid
@@ -114,7 +115,7 @@ export default function Home() {
                   caption={c.short}
                   position={c.image.position}
                   size="sm"
-                  sizes="180px"
+                  sizes="160px"
                 />
                 <span className="text-center text-[15px] leading-normal">
                   {c.summary}

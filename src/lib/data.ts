@@ -187,7 +187,7 @@ export const journeyPage = {
   kicker: "my journey",
   title: "From sociology to social media.",
   intro:
-    "Six chapters that look different on paper, and each one is part of how I work today.",
+    "Seven chapters that look different on paper, and each one is part of how I work today.",
 };
 
 export const journey = [
@@ -224,12 +224,23 @@ export const journey = [
   {
     period: "2025 – 2026",
     short: "2025–26",
-    title: "Learning how products are built",
-    where: "Full-Stack Bootcamp at GoIT, then JuniusTech and Invora",
-    summary: "Full-Stack bootcamp, then front-end roles. I learned how products are built.",
-    text: "React, TypeScript and Next.js. Agile teams, code reviews, and designing interfaces people find easy.",
+    title: "Learning to code",
+    where: "Full-Stack Web Developer Bootcamp, GoIT",
+    summary: "Full-Stack bootcamp at GoIT: React, TypeScript, Next.js and Node.js.",
+    text: "React, TypeScript, Next.js and Node.js, with team projects run as Agile sprints: standups, code reviews and shared deadlines.",
     gave: "how to think in systems",
     image: { src: "/images/journey/coding.jpg", alt: "My coding setup", position: "center 55%" },
+  },
+  {
+    period: "Jan – Jul 2026",
+    short: "Jan–Jul 26",
+    title: "Building products",
+    where: "Front-End Developer, JuniusTech and Invora",
+    summary: "Front-end developer at JuniusTech and Invora. I learned how products are built.",
+    text: "Interfaces for an online therapy platform at JuniusTech, then an enterprise SaaS product at Invora. React, Next.js and TypeScript, UX and UI decisions, and close work with backend teams.",
+    gave: "how products get built and shipped",
+    // TODO: add a photo from this period to /public/images/journey/ and set src, e.g. "/images/journey/frontend.jpg"
+    image: { src: "", alt: "Photo from JuniusTech or Invora", position: "center" },
   },
   {
     period: "2026",
