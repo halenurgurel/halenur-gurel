@@ -25,8 +25,82 @@ export default function MyChannelsPage() {
         </div>
       </PageHero>
 
+      {/* Algorithms */}
+      <Container className="flex flex-col gap-10 pb-10 pt-24">
+        <div className="flex max-w-[760px] flex-col gap-4">
+          <SectionHeading title={mc.algorithmsTitle} />
+          <p className="m-0 text-lg leading-relaxed text-muted">{mc.algorithmsIntro}</p>
+        </div>
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {mc.lessons.map((l, i) => (
+            <div key={l.title} className="flex flex-col gap-2.5 border-t-2 border-ink py-7">
+              <span className="font-display text-sm font-semibold text-coral-dark">
+                {String(i + 1).padStart(2, "0")}
+              </span>
+              <span className="font-display text-xl font-semibold">{l.title}</span>
+              <span className="text-base leading-relaxed text-muted">{l.text}</span>
+            </div>
+          ))}
+        </div>
+        <div className="grid items-start gap-8 lg:grid-cols-[1.3fr_1fr]">
+          <div className="flex flex-col gap-6">
+            <div className="flex flex-col gap-3 rounded-[20px] bg-paper p-7 md:p-9">
+              <Label>{mc.hooksTitle}</Label>
+              <ul className="m-0 list-none p-0">
+                {mc.hooks.map((h) => (
+                  <li
+                    key={h}
+                    className="border-b border-[#e4dccd] py-3 text-[17px] leading-normal last:border-b-0"
+                  >
+                    {h}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="flex flex-col gap-3.5 rounded-[20px] bg-blush p-7 md:p-9">
+              <Label className="text-coral-dark">{mc.upToDate.label}</Label>
+              <span className="text-[17px] leading-relaxed">{mc.upToDate.text}</span>
+              <a
+                href={mc.upToDate.link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-coral-dark"
+              >
+                {mc.upToDate.link.label}
+              </a>
+            </div>
+          </div>
+          <div className="flex flex-col gap-3.5 rounded-[20px] bg-navy p-7 text-cream md:p-9">
+            <span className="font-hand text-[32px] leading-none text-gold">{mc.reach.title}</span>
+            <span className="text-base leading-relaxed text-sub">{mc.reach.intro}</span>
+            <ul className="m-0 list-none p-0">
+              {mc.reach.checks.map((c) => (
+                <li key={c} className="flex gap-3 border-b border-[#2c3a5c] py-2.5 text-base leading-normal">
+                  <span className="font-semibold text-coral">✓</span>
+                  <span>{c}</span>
+                </li>
+              ))}
+            </ul>
+            <span className="text-base leading-relaxed">{mc.reach.outro}</span>
+            <div className="flex gap-6 border-t border-[#2c3a5c] pt-4">
+              {mc.reach.stats.map((s) => (
+                <div key={s.label} className="flex flex-col gap-0.5">
+                  <span
+                    className={`font-display text-[28px] font-semibold ${s.highlight ? "text-gold" : "text-cream"}`}
+                  >
+                    {s.value}
+                  </span>
+                  <span className="text-[13px] text-sub">{s.label}</span>
+                </div>
+              ))}
+            </div>
+            <span className="text-[13px] leading-normal text-sub">{mc.reach.note}</span>
+          </div>
+        </div>
+      </Container>
+
       {/* Profile */}
-      <Container className="flex flex-wrap items-center gap-12 pb-10 pt-24">
+      <Container className="flex flex-wrap items-center gap-12 pb-10 pt-12">
         <div className="flex min-w-0 flex-[999_1_420px] flex-col gap-5">
           <SectionHeading title={mc.profileTitle} />
           <p className="m-0 max-w-[560px] text-lg leading-[1.7] text-muted">{mc.profileText}</p>
@@ -39,20 +113,20 @@ export default function MyChannelsPage() {
             See it on Instagram ↗
           </a>
         </div>
-        <div className="flex w-full max-w-full flex-[0_1_420px] justify-center rounded bg-[#8f3322] p-6 md:p-9">
+        <div className="flex w-full max-w-full flex-[0_1_360px] justify-center rounded bg-[#8f3322] p-7">
           <Image
             src={mc.profileImage.src}
             alt={mc.profileImage.alt}
             width={900}
             height={1683}
-            sizes="(max-width: 768px) 80vw, 330px"
-            className="h-auto max-h-[600px] w-auto max-w-full rounded-[28px] border-[6px] border-ink shadow-[0_24px_48px_rgba(0,0,0,0.35)]"
+            sizes="(max-width: 768px) 60vw, 240px"
+            className="h-auto max-h-[440px] w-auto md:h-[440px] max-w-full rounded-[22px] border-[5px] border-ink shadow-[0_24px_48px_rgba(0,0,0,0.35)]"
           />
         </div>
       </Container>
 
       {/* Audiences */}
-      <Container className="flex flex-col gap-10 pb-14 pt-24">
+      <Container className="flex flex-col gap-10 pb-14 pt-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading title={mc.audiencesTitle} />
           <p className="m-0 max-w-[560px] text-[17px] leading-[1.7] text-muted">{mc.audiencesIntro}</p>
@@ -82,130 +156,59 @@ export default function MyChannelsPage() {
       <section className="bg-sand">
         <Container className="flex flex-col gap-10 py-24">
           <SectionHeading title={mc.postsTitle} note={mc.postsNote} />
-          <div>
+          <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,340px),1fr))] items-stretch gap-5">
             {mc.posts.map((p) => (
-              <article
-                key={p.title}
-                className="flex flex-wrap items-center gap-12 border-t border-[#d3c9b8] py-12"
-              >
-                <div className="mx-auto w-full max-w-[270px] flex-[0_0_270px] md:mx-0">
-                  <Reel src={p.video.src} poster={p.video.poster} label={p.video.label} />
+              <article key={p.title} className="flex flex-col gap-5 rounded bg-paper p-6">
+                <div className="flex items-start gap-5">
+                  <div className="w-[120px] flex-none sm:w-[150px]">
+                    <Reel src={p.video.src} poster={p.video.poster} label={p.video.label} />
+                  </div>
+                  <div className="flex min-w-0 flex-1 flex-col gap-4">
+                    <h3 className="m-0 font-display text-[21px] font-semibold leading-[1.2]">{p.title}</h3>
+                    <div className="grid grid-cols-2 gap-x-3.5 gap-y-3">
+                      {p.results.map((r) => (
+                        <div key={r.label} className="flex flex-col">
+                          <span className="font-display text-[22px] font-semibold leading-[1.2] text-coral-dark">
+                            {r.value}
+                          </span>
+                          <span className="text-xs text-muted">{r.label}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
                 </div>
-                <div className="flex min-w-0 flex-[999_1_480px] flex-col gap-[22px]">
-                  <h3 className="m-0 font-display text-[30px] font-semibold leading-[1.15]">{p.title}</h3>
-                  <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-5">
-                    {[
-                      ["Made for", p.madeFor],
-                      ["The hook", p.hook],
-                      ["Why it worked", p.whyItWorked],
-                    ].map(([label, text]) => (
-                      <div key={label} className="flex flex-col gap-1.5">
-                        <Label>{label}</Label>
-                        <span className="text-base leading-relaxed">{text}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="flex flex-wrap gap-8 border-t border-[#d3c9b8] pt-[18px]">
-                    {p.results.map((r) => (
-                      <div key={r.label} className="flex flex-col gap-0.5">
-                        <span className="font-display text-[28px] font-semibold text-coral-dark">{r.value}</span>
-                        <span className="text-sm text-muted">{r.label}</span>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="flex flex-wrap gap-x-6 gap-y-2">
-                    {p.links.map((l) => (
-                      <a
-                        key={l.href}
-                        href={l.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="border-b border-current text-[15px] font-semibold"
-                      >
-                        {l.label}
-                      </a>
-                    ))}
-                  </div>
+                <div className="flex flex-col gap-3.5 border-t border-sand pt-[18px]">
+                  {[
+                    ["Made for", p.madeFor],
+                    ["The hook", p.hook],
+                    ["Why it worked", p.whyItWorked],
+                  ].map(([label, text]) => (
+                    <div key={label} className="flex flex-col gap-1">
+                      <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-muted">
+                        {label}
+                      </span>
+                      <span className="text-[15px] leading-[1.55]">{text}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2">
+                  {p.links.map((l) => (
+                    <a
+                      key={l.href}
+                      href={l.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="border-b border-current text-sm font-semibold"
+                    >
+                      {l.label}
+                    </a>
+                  ))}
                 </div>
               </article>
             ))}
           </div>
         </Container>
       </section>
-
-      {/* Algorithms */}
-      <Container className="flex flex-col gap-10 pb-10 pt-24">
-        <div className="flex max-w-[760px] flex-col gap-4">
-          <SectionHeading title={mc.algorithmsTitle} />
-          <p className="m-0 text-lg leading-relaxed text-muted">{mc.algorithmsIntro}</p>
-        </div>
-        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {mc.lessons.map((l, i) => (
-            <div key={l.title} className="flex flex-col gap-2.5 border-t-2 border-ink py-7">
-              <span className="font-display text-sm font-semibold text-coral-dark">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <span className="font-display text-xl font-semibold">{l.title}</span>
-              <span className="text-base leading-relaxed text-muted">{l.text}</span>
-            </div>
-          ))}
-        </div>
-        <div className="grid items-start gap-8 lg:grid-cols-[1.3fr_1fr]">
-          <div className="flex flex-col gap-3 rounded-[20px] bg-paper p-7 md:p-9">
-            <Label>{mc.hooksTitle}</Label>
-            <ul className="m-0 list-none p-0">
-              {mc.hooks.map((h) => (
-                <li
-                  key={h}
-                  className="border-b border-[#e4dccd] py-3.5 font-display text-[clamp(17px,1.6vw,20px)] font-medium leading-snug last:border-b-0"
-                >
-                  {h}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div className="flex flex-col gap-6">
-            <div className="flex flex-col gap-3.5 rounded-[20px] bg-navy p-7 text-cream md:p-9">
-              <span className="font-hand text-[32px] leading-none text-gold">{mc.reach.title}</span>
-              <span className="text-base leading-relaxed text-sub">{mc.reach.intro}</span>
-              <ul className="m-0 flex list-none flex-col gap-2.5 p-0">
-                {mc.reach.checks.map((c) => (
-                  <li key={c} className="flex gap-2.5 text-base leading-normal">
-                    <span className="font-semibold text-coral">✓</span>
-                    <span>{c}</span>
-                  </li>
-                ))}
-              </ul>
-              <span className="text-base leading-relaxed">{mc.reach.outro}</span>
-              <div className="flex gap-6 border-t border-[#2c3a5c] pt-4">
-                {mc.reach.stats.map((s) => (
-                  <div key={s.label} className="flex flex-col gap-0.5">
-                    <span
-                      className={`font-display text-[28px] font-semibold ${s.highlight ? "text-gold" : "text-cream"}`}
-                    >
-                      {s.value}
-                    </span>
-                    <span className="text-[13px] text-sub">{s.label}</span>
-                  </div>
-                ))}
-              </div>
-              <span className="text-[13px] leading-normal text-sub">{mc.reach.note}</span>
-            </div>
-            <div className="flex flex-col gap-3.5 rounded-[20px] bg-blush p-7 md:p-9">
-              <Label className="text-coral-dark">{mc.upToDate.label}</Label>
-              <span className="text-[17px] leading-relaxed">{mc.upToDate.text}</span>
-              <a
-                href={mc.upToDate.link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-coral-dark"
-              >
-                {mc.upToDate.link.label}
-              </a>
-            </div>
-          </div>
-        </div>
-      </Container>
 
       <NextCase href="/work/brand-content" title="Building a B2B brand's voice across every channel" />
       <Footer />
