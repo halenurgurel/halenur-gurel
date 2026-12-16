@@ -10,10 +10,12 @@ export default function Carousel({
   slides,
   label,
   sizes = "352px",
+  labels = { previous: "Previous slide", next: "Next slide", of: "of", goTo: "Go to slide" },
 }: {
   slides: Slide[];
   label: string;
   sizes?: string;
+  labels?: { previous: string; next: string; of: string; goTo: string };
 }) {
   const track = useRef<HTMLDivElement>(null);
   const [index, setIndex] = useState(0);
@@ -50,7 +52,7 @@ export default function Carousel({
               key={s.src}
               className="relative w-full flex-none snap-start"
               aria-roledescription="slide"
-              aria-label={`${i + 1} of ${slides.length}`}
+              aria-label={`${i + 1} ${labels.of} ${slides.length}`}
             >
               <Image
                 src={s.src}
@@ -70,7 +72,7 @@ export default function Carousel({
           type="button"
           onClick={() => go(index - 1)}
           disabled={index === 0}
-          aria-label="Previous slide"
+          aria-label={labels.previous}
           className="absolute left-2 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-lg text-ink shadow transition-opacity disabled:opacity-0"
         >
           ‹
@@ -79,7 +81,7 @@ export default function Carousel({
           type="button"
           onClick={() => go(index + 1)}
           disabled={index === slides.length - 1}
-          aria-label="Next slide"
+          aria-label={labels.next}
           className="absolute right-2 top-1/2 flex size-9 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-lg text-ink shadow transition-opacity disabled:opacity-0"
         >
           ›
@@ -91,7 +93,7 @@ export default function Carousel({
             key={s.src}
             type="button"
             onClick={() => go(i)}
-            aria-label={`Go to slide ${i + 1}`}
+            aria-label={`${labels.goTo} ${i + 1}`}
             className={cx(
               "size-2 rounded-full transition-colors",
               i === index ? "bg-coral-dark" : "bg-[#cfc5b3]",

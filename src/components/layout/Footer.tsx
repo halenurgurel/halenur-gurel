@@ -1,8 +1,9 @@
-import { contact, footer, site } from "@/lib/data";
+import { getContent, type Lang } from "@/lib/i18n";
 import Button from "@/components/ui/Button";
 
 /* Dark footer with the contact call to action. `big` shows the giant name (Home only). */
-export default function Footer({ big = false }: { big?: boolean }) {
+export default function Footer({ big = false, lang = "en" }: { big?: boolean; lang?: Lang }) {
+  const { contact, footer, site } = getContent(lang);
   return (
     <footer id="contact" className="bg-ink text-cream">
       <div className="mx-auto flex max-w-[1280px] flex-col gap-12 px-5 pb-10 pt-24 sm:px-8 md:pt-28">
@@ -12,7 +13,7 @@ export default function Footer({ big = false }: { big?: boolean }) {
           </h2>
           <div className="flex flex-wrap gap-3">
             <Button href={`mailto:${contact.email}`} variant="light">
-              Email me ↗
+              {footer.emailMe}
             </Button>
             <Button href={contact.linkedin} variant="outline-light" external>
               LinkedIn

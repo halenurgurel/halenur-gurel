@@ -44,6 +44,66 @@ export const nav = [
 
 export const footer = {
   title: "Looking for someone to own your social?",
+  emailMe: "Email me ↗",
+};
+
+/* Small interface texts: buttons, labels, page titles in the browser tab. */
+export const ui = {
+  langSwitch: { label: "TR", title: "Türkçe" },
+  meta: {
+    siteTitle: "Halenur Gurel · Social media & content",
+    description:
+      "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
+    locale: "en_US",
+    journey: "My journey",
+    work: "Work",
+    myChannels: "Content creator",
+    brandContent: "Eva Commerce brand content",
+    customerRelations: "SunExpress customer relations",
+    skills: "Skills",
+    experience: "Experience",
+    dev: "Dev projects",
+  },
+  home: {
+    seeMyWork: "See my work ↗",
+    downloadCv: "Download CV",
+    email: "Email ↗",
+    linkedin: "LinkedIn ↗",
+    instagram: "Instagram ↗",
+    readJourney: "Read the full journey →",
+    allWork: "All work →",
+    learningTitle: "Always learning",
+    learningNote: "courses, bootcamps, certificates",
+  },
+  journey: {
+    chapter: "Chapter {n}",
+    gave: "What it gave me: ",
+    nextLabel: "Next",
+    nextTitle: "See the work",
+  },
+  next: "Next",
+  backTo: "Back to",
+  allWork: "All work",
+  seeOnInstagram: "See it on Instagram ↗",
+  madeFor: "Made for",
+  theHook: "The hook",
+  whyItWorked: "Why it worked",
+  swipe: "Swipe for {n} slides →",
+  seeInPractice: "See it in practice →",
+  downloadCv: "Download CV",
+  roles: "Roles",
+  certificates: "Certificates",
+  languages: "Languages",
+  education: "Education",
+  live: "Live ↗",
+  github: "GitHub ↗",
+  screenshot: "screenshot",
+  carousel: {
+    previous: "Previous slide",
+    next: "Next slide",
+    of: "of",
+    goTo: "Go to slide",
+  },
 };
 
 /* ------------------------------------------------------------------ */
