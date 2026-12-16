@@ -30,7 +30,7 @@ export default function Footer({ big = false, lang = "en" }: { big?: boolean; la
         {big && (
           <div
             aria-hidden
-            className="overflow-hidden whitespace-nowrap font-display text-[clamp(64px,15vw,220px)] font-semibold leading-[0.9] tracking-[0.08em] text-ink-line"
+            className="overflow-hidden whitespace-nowrap font-display text-[clamp(28px,7.4vw,108px)] font-semibold leading-[0.9] tracking-[0.06em] text-ink-line"
           >
             {site.shortName}
           </div>
