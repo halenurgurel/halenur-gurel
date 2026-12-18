@@ -39,7 +39,7 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
               </PhoneFrame>
             </MediaItem>
             <MediaItem width={170} caption={podcast.reel.caption}>
-              <Reel src={podcast.reel.src} poster={podcast.reel.poster} label={podcast.reel.label} />
+              <Reel src={podcast.reel.src} poster={podcast.reel.poster} label={podcast.reel.label} ig={podcast.reel.ig} labels={ui.reel} />
             </MediaItem>
             <div className="flex min-w-0 flex-[1_1_280px] flex-col justify-between gap-6 rounded-[18px] bg-navy px-8 py-7 text-cream md:h-[352px]">
               <div className="flex flex-col gap-3">
@@ -98,7 +98,7 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
               <span className="text-[15px] font-semibold">{mm.youtube.label}</span>
             </a>
             <MediaItem width={170} caption={mm.reel.caption}>
-              <Reel src={mm.reel.src} poster={mm.reel.poster} label={mm.reel.label} />
+              <Reel src={mm.reel.src} poster={mm.reel.poster} label={mm.reel.label} ig={mm.reel.ig} labels={ui.reel} />
             </MediaItem>
             <MediaItem width={282} caption={mm.carousel.caption}>
               <Carousel slides={mm.carousel.slides} label="Marketplace Monday carousel" labels={ui.carousel} sizes="282px" />
@@ -133,7 +133,7 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
                 caption={item.caption}
               >
                 {item.kind === "video" ? (
-                  <Reel src={item.src} poster={item.poster} label={item.alt} />
+                  <Reel src={item.src} poster={item.poster} label={item.alt} ig={item.ig} labels={ui.reel} />
                 ) : (
                   <Image
                     src={item.src}

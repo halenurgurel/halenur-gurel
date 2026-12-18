@@ -182,7 +182,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
               <article key={p.title} className="flex flex-col gap-5 rounded bg-paper p-6">
                 <div className="flex items-start gap-5">
                   <div className="w-[120px] flex-none sm:w-[160px]">
-                    <Reel src={p.video.src} poster={p.video.poster} label={p.video.label} />
+                    <Reel src={p.video.src} poster={p.video.poster} label={p.video.label} ig={p.video.ig} labels={ui.reel} />
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col gap-4">
                     <h3 className="m-0 font-display text-[21px] font-semibold leading-[1.2]">{p.title}</h3>

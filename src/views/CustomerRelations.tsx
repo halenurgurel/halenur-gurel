@@ -84,7 +84,7 @@ export default function CustomerRelationsPage({ lang }: { lang: Lang }) {
         <FormatBlock id="trends" first kicker={cr.trends.kicker} title={cr.trends.title} columns={cr.trends.columns}>
           <div className="flex flex-wrap items-start gap-6">
             <MediaItem width={200} caption={cr.trends.reel.caption}>
-              <Reel src={cr.trends.reel.src} poster={cr.trends.reel.poster} label={cr.trends.reel.label} />
+              <Reel src={cr.trends.reel.src} poster={cr.trends.reel.poster} label={cr.trends.reel.label} ig={cr.trends.reel.ig} labels={ui.reel} />
             </MediaItem>
             {cr.trends.posts.map((p) => (
               <Post key={p.src} post={p} />

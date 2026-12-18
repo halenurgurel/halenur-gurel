@@ -18,6 +18,11 @@ export type Video = {
 
 export type Slide = { src: string; alt: string };
 
+/* Instagram accounts shown on the reel screens. */
+const IG_HALE = { account: "itshalegurel", avatar: "/images/ig/hale.png", verified: true, follow: false };
+const IG_EVA = { account: "eva_commerce", avatar: "/images/ig/eva.png", verified: false, follow: true };
+const IG_SUN = { account: "sunexpress", avatar: "/images/ig/sunexpress.png", verified: true, follow: true };
+
 export const site = {
   name: "Halenur Gurel",
   shortName: "HALENUR GUREL",
@@ -109,6 +114,14 @@ export const ui = {
     next: "Next slide",
     of: "of",
     goTo: "Go to slide",
+  },
+  reel: {
+    follow: "Follow",
+    addComment: "Add a comment…",
+    play: "Play",
+    pause: "Pause",
+    soundOn: "Turn sound on",
+    soundOff: "Turn sound off",
   },
 };
 
@@ -480,7 +493,7 @@ export const myChannels = {
   posts: [
     {
       title: "5 summer nail polishes",
-      video: { src: "/images/work/creator/reel01.mp4", poster: "/images/work/creator/reel01.jpg", label: "5 summer nail polishes Reel" },
+      video: { src: "/images/work/creator/reel01.mp4", poster: "/images/work/creator/reel01.jpg", label: "5 summer nail polishes Reel", ig: { ...IG_HALE, caption: "5 tane olayyy niteliğinde Pastel marka yaz ...", music: "manifest, Ajda Pekkan", counts: ["15.4K", "187", "648", "27K", "29.8K"] } },
       madeFor: "People looking for new polish colours to wear this summer",
       hook: "“5 summer nail polishes”, with every shade already on screen",
       whyItWorked:
@@ -495,7 +508,7 @@ export const myChannels = {
     },
     {
       title: "Light polish picks for back to school",
-      video: { src: "/images/work/creator/reel02.mp4", poster: "/images/work/creator/reel02.jpg", label: "Light polish picks Reel" },
+      video: { src: "/images/work/creator/reel02.mp4", poster: "/images/work/creator/reel02.jpg", label: "Light polish picks Reel", ig: { ...IG_HALE, caption: "Abla okulda sürebileceğim açık renkli oje ...", music: "", counts: ["17.4K", "96", "580", "18.4K", "40.6K"] } },
       madeFor: "People heading back to school or work who want a light, clean polish",
       hook: "Text: “5 light polishes you can wear to school”. Visual: every bottle held up to the camera",
       whyItWorked:
@@ -510,7 +523,7 @@ export const myChannels = {
     },
     {
       title: "LYKD's viral highlighter",
-      video: { src: "/images/work/creator/reel03.mp4", poster: "/images/work/creator/reel03.jpg", label: "LYKD highlighter review Reel" },
+      video: { src: "/images/work/creator/reel03.mp4", poster: "/images/work/creator/reel03.jpg", label: "LYKD highlighter review Reel", ig: { ...IG_HALE, caption: "Lykd’ın cam gibi aydınlatan viral highlighter’ı ...", music: "", counts: ["1,806", "26", "23", "1,828", "3,155"] } },
       madeFor: "People who want to see a viral product tried before they buy it",
       hook: "Text: “LYKD's viral highlighter”, with the product in hand from the first second",
       whyItWorked:
@@ -622,6 +635,7 @@ export const brandContent = {
       src: "/images/work/eva/podcast/reel.mp4",
       poster: "/images/work/eva/podcast/reel-poster.jpg",
       label: "Connected Commerce Reel",
+      ig: { ...IG_EVA, account: "eva_commerce and arshenyuk.growth", caption: "Your Amazon listing has two audiences now ...", music: "", counts: ["55", "91", "7", "153", "4"] },
       caption: "The Reel",
     },
     highlight: {
@@ -661,6 +675,7 @@ export const brandContent = {
       src: "/images/work/eva/marketplace-monday/reel.mp4",
       poster: "",
       label: "Marketplace Monday Reel",
+      ig: { ...IG_EVA, caption: "Six platforms. One big shift ...", music: "", counts: ["11", "", "", "", ""] },
       caption: "The Reel: one line per platform",
     },
     carousel: {
@@ -718,6 +733,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/giveaway.mp4",
         poster: "/images/work/eva/accelerate/giveaway.jpg",
         alt: "Amazon Accelerate ticket giveaway video",
+        ig: { ...IG_EVA, caption: "We are heading to Amazon Accelerate 👀 ...", music: "", counts: ["10", "", "", "2", ""] },
         caption: "The $599 ticket giveaway: we took one follower to Accelerate with us. Idea, shoot and edit by me.",
       },
       {
@@ -726,6 +742,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/teaser.mp4",
         poster: "/images/work/eva/accelerate/teaser.jpg",
         alt: "Amazon Accelerate teaser Reel",
+        ig: { ...IG_EVA, caption: "We’re heading to Amazon Accelerate, and ...", music: "", counts: ["4", "", "", "", ""] },
         caption: "The teaser: a hands-on bracelet bar at the booth",
       },
       {
@@ -742,6 +759,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/booth.mp4",
         poster: "/images/work/eva/accelerate/booth.jpg",
         alt: "Reel from Eva's booth at Amazon Accelerate",
+        ig: { ...IG_EVA, caption: "Where are you ...", music: "", counts: ["12", "6", "", "", ""] },
         caption: "What's happening at Booth 112: everyone making bracelets",
       },
       {
@@ -750,6 +768,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/last-day.mp4",
         poster: "/images/work/eva/accelerate/last-day.jpg",
         alt: "Last day of Amazon Accelerate Reel",
+        ig: { ...IG_EVA, caption: "Today is the last day of Amazon Accelerate ...", music: "", counts: ["11", "3", "", "", "1"] },
         caption: "The last day, with a thank-you from the booth",
       },
     ],
@@ -828,6 +847,7 @@ export const customerRelations = {
       src: "/images/work/sunexpress/reel.mp4",
       poster: "/images/work/sunexpress/reel-poster.jpg",
       label: "SunExpress summer destinations Reel",
+      ig: { ...IG_SUN, caption: "☀️🌊 Vacation Mode: ON! 🌴✨ ...", music: "", counts: ["86", "5", "", "", "1"] },
       caption: "Reel: summer spots on the Turkish coast",
     },
     posts: [

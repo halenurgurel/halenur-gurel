@@ -19,6 +19,11 @@ export type Video = {
 
 export type Slide = { src: string; alt: string };
 
+/* Instagram accounts shown on the reel screens. */
+const IG_HALE = { account: "itshalegurel", avatar: "/images/ig/hale.png", verified: true, follow: false };
+const IG_EVA = { account: "eva_commerce", avatar: "/images/ig/eva.png", verified: false, follow: true };
+const IG_SUN = { account: "sunexpress", avatar: "/images/ig/sunexpress.png", verified: true, follow: true };
+
 export const site = {
   name: "Halenur Gurel",
   shortName: "HALENUR GUREL",
@@ -110,6 +115,14 @@ export const ui = {
     next: "Sonraki görsel",
     of: "/",
     goTo: "Görsele git",
+  },
+  reel: {
+    follow: "Takip et",
+    addComment: "Yorum ekle…",
+    play: "Oynat",
+    pause: "Durdur",
+    soundOn: "Sesi aç",
+    soundOff: "Sesi kapat",
   },
 };
 
@@ -545,6 +558,7 @@ export const myChannels = {
         src: "/images/work/creator/reel01.mp4",
         poster: "/images/work/creator/reel01.jpg",
         label: "5 summer nail polishes Reel",
+        ig: { ...IG_HALE, caption: "5 tane olayyy niteliğinde Pastel marka yaz ...", music: "manifest, Ajda Pekkan", counts: ["15,4B", "187", "648", "27B", "29,8B"] },
       },
       madeFor: "Bu yaz için yeni oje rengi arayanlar",
       hook: "Yazı: “5 yaz ojesi” ve\nGörsel: İlk saniyeden ekranda tüm ojelerin renklerini gösterme",
@@ -569,6 +583,7 @@ export const myChannels = {
         src: "/images/work/creator/reel02.mp4",
         poster: "/images/work/creator/reel02.jpg",
         label: "Light polish picks Reel",
+        ig: { ...IG_HALE, caption: "Abla okulda sürebileceğim açık renkli oje ...", music: "", counts: ["17,4B", "96", "580", "18,4B", "40,6B"] },
       },
       madeFor: "Okula ya da işe dönerken sade ve açık renk bir oje arayanlar",
       hook: "Yazı: “Okulda sürebileceğin 5 açık renkli oje”. Görsel: Kameraya doğru tutulan oje şişeleri",
@@ -593,6 +608,7 @@ export const myChannels = {
         src: "/images/work/creator/reel03.mp4",
         poster: "/images/work/creator/reel03.jpg",
         label: "LYKD highlighter review Reel",
+        ig: { ...IG_HALE, caption: "Lykd’ın cam gibi aydınlatan viral highlighter’ı ...", music: "", counts: ["1.806", "26", "23", "1.828", "3.155"] },
       },
       madeFor: "Viral bir ürünü almadan önce denenmiş halini görmek isteyenler",
       hook: "Yazı: “Lykd'ın viral aydınlatıcısı”\nGörsel: İlk saniyeden ürünü gösterme",
@@ -719,6 +735,7 @@ export const brandContent = {
       src: "/images/work/eva/podcast/reel.mp4",
       poster: "/images/work/eva/podcast/reel-poster.jpg",
       label: "Connected Commerce Reel",
+      ig: { ...IG_EVA, account: "eva_commerce ve arshenyuk.growth", caption: "Your Amazon listing has two audiences now ...", music: "", counts: ["55", "91", "7", "153", "4"] },
       caption: "Reel",
     },
     highlight: {
@@ -768,6 +785,7 @@ export const brandContent = {
       src: "/images/work/eva/marketplace-monday/reel.mp4",
       poster: "",
       label: "Marketplace Monday Reel",
+      ig: { ...IG_EVA, caption: "Six platforms. One big shift ...", music: "", counts: ["11", "", "", "", ""] },
       caption: "Reel: her platform için tek cümle",
     },
     carousel: {
@@ -846,6 +864,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/giveaway.mp4",
         poster: "/images/work/eva/accelerate/giveaway.jpg",
         alt: "Amazon Accelerate ticket giveaway video",
+        ig: { ...IG_EVA, caption: "We are heading to Amazon Accelerate 👀 ...", music: "", counts: ["10", "", "", "2", ""] },
         caption: "599$ değerindeki bilet çekilişi: bir takipçimizi Accelerate'e yanımızda götürdük. Fikir, çekim ve kurgu bana ait.",
       },
       {
@@ -854,6 +873,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/teaser.mp4",
         poster: "/images/work/eva/accelerate/teaser.jpg",
         alt: "Amazon Accelerate teaser Reel",
+        ig: { ...IG_EVA, caption: "We’re heading to Amazon Accelerate, and ...", music: "", counts: ["4", "", "", "", ""] },
         caption: "Tanıtım videosu: standdaki bileklik atölyesi",
       },
       {
@@ -870,6 +890,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/booth.mp4",
         poster: "/images/work/eva/accelerate/booth.jpg",
         alt: "Reel from Eva's booth at Amazon Accelerate",
+        ig: { ...IG_EVA, caption: "Where are you ...", music: "", counts: ["12", "6", "", "", ""] },
         caption: "112 numaralı standda neler oluyor: herkes bileklik yapıyor",
       },
       {
@@ -878,6 +899,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/last-day.mp4",
         poster: "/images/work/eva/accelerate/last-day.jpg",
         alt: "Last day of Amazon Accelerate Reel",
+        ig: { ...IG_EVA, caption: "Today is the last day of Amazon Accelerate ...", music: "", counts: ["11", "3", "", "", "1"] },
         caption: "Son gün, standdan bir teşekkür mesajı",
       },
     ],
@@ -962,6 +984,7 @@ export const customerRelations = {
       src: "/images/work/sunexpress/reel.mp4",
       poster: "/images/work/sunexpress/reel-poster.jpg",
       label: "SunExpress summer destinations Reel",
+      ig: { ...IG_SUN, caption: "☀️🌊 Vacation Mode: ON! 🌴✨ ...", music: "", counts: ["86", "5", "", "", "1"] },
       caption: "Reel: Türkiye kıyılarında yaz rotaları",
     },
     posts: [
