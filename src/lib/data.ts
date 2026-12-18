@@ -400,7 +400,7 @@ export const workCards = [
     label: "Front-end developer",
     longLabel: "Front-end developer · JuniusTech & Invora · Jan – Jul 2026",
     title: "Building products with React and Next.js",
-    teaser: "Half a year at JuniusTech and Invora, and the projects I built along the way.",
+    teaser: "Seven months at JuniusTech and Invora, and the projects I built along the way.",
     description:
       "Seven months at JuniusTech and Invora, and the six projects I built along the way, from a calorie tracker to a therapist booking app.",
     cta: "See the projects →",

@@ -453,7 +453,7 @@ export const workCards = [
     longLabel: "Front-end geliştirici · JuniusTech ve Invora · Oca – Tem 2026",
     title: "React ve Next.js ile ürün geliştirmek",
     teaser:
-      "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim projeler.",
+      "JuniusTech ve Invora'da geçen yedi ay ve bu sürede geliştirdiğim projeler.",
     description:
       "JuniusTech ve Invora'da geçen yedi ay ve bu sürede geliştirdiğim altı proje: kalori takip uygulamasından terapist randevu uygulamasına.",
     cta: "Projeleri incele →",
