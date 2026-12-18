@@ -713,6 +713,14 @@ export const brandContent = {
     ],
     items: [
       {
+        tag: "Giveaway",
+        kind: "video" as const,
+        src: "/images/work/eva/accelerate/giveaway.mp4",
+        poster: "/images/work/eva/accelerate/giveaway.jpg",
+        alt: "Amazon Accelerate ticket giveaway video",
+        caption: "The $599 ticket giveaway: we took one follower to Accelerate with us. Idea, shoot and edit by me.",
+      },
+      {
         tag: "Before",
         kind: "video" as const,
         src: "/images/work/eva/accelerate/teaser.mp4",
