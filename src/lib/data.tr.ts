@@ -32,6 +32,9 @@ export const contact = {
   email: "halenur.gurel@hotmail.com",
   linkedin: "https://www.linkedin.com/in/halenurgurel/",
   instagram: "https://instagram.com/itshalegurel",
+  tiktok: "https://tiktok.com/@itshalegurel",
+  youtube: "https://youtube.com/@itshalegurel",
+  creatorSite: "https://itshalegurel.vercel.app",
   github: "https://github.com/halenurgurel",
 };
 
@@ -49,10 +52,17 @@ export const footer = {
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
 export const ui = {
-  social: { email: "E-posta gönder", linkedin: "LinkedIn", instagram: "Instagram", github: "GitHub" },
+  social: {
+    email: "E-posta gönder",
+    linkedin: "LinkedIn",
+    instagram: "Instagram",
+    tiktok: "TikTok",
+    youtube: "YouTube",
+    github: "GitHub",
+  },
   langSwitch: { label: "EN", title: "English" },
   meta: {
-    siteTitle: "Halenur Gurel · Sosyal medya ve içerik",
+    siteTitle: "Halenur Gurel · Sosyal medya ve içerik uzmanı",
     description:
       "Sosyal medya ve içerik uzmanı: müşteri ilişkileri, marka içerikleri, veri ve kendi içerik üretici kanallarım.",
     locale: "tr_TR",
@@ -82,7 +92,6 @@ export const ui = {
   next: "Sıradaki",
   backTo: "Geri dön",
   allWork: "Tüm çalışmalar",
-  seeOnInstagram: "Instagram'da incele ↗",
   madeFor: "Hedef kitle",
   theHook: "Hook",
   whyItWorked: "Neden işe yaradı?",
@@ -485,6 +494,11 @@ export const myChannels = {
   profileTitle: "Bugün itshalegurel Profilim",
   profileText:
     "Manikür, makyaj ve cilt bakımı üzerine kurulu bir güzellik kanalı. Her paylaşım küçük bir deney haline getiriyorum. Bir kanca, bir format ve izleyicinin kaydırmayı bırakması için bir sebep olacak içerikler üretiyorum.",
+  creatorPortfolio: {
+    note: "içerik üretici portfolyom",
+    title: "İçerik üretici portfolyoma göz at",
+    button: "Siteye git ↗",
+  },
   profileImage: {
     src: "/images/work/instagram-profile.jpg",
     alt: "itshalegurel Instagram profile",
@@ -752,7 +766,7 @@ export const brandContent = {
     },
     reel: {
       src: "/images/work/eva/marketplace-monday/reel.mp4",
-      poster: "/images/work/eva/marketplace-monday/reel-cover.jpg",
+      poster: "",
       label: "Marketplace Monday Reel",
       caption: "Reel: her platform için tek cümle",
     },

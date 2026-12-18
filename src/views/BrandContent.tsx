@@ -6,6 +6,7 @@ import Carousel from "@/components/ui/Carousel";
 import FormatBlock, { MediaItem } from "@/components/ui/FormatBlock";
 import NextCase from "@/components/ui/NextCase";
 import Reel from "@/components/ui/Reel";
+import PhoneFrame from "@/components/ui/PhoneFrame";
 import { Container } from "@/components/ui/Section";
 import { fill, getContent, localHref, type Lang } from "@/lib/i18n";
 
@@ -25,17 +26,19 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
         {/* 01 Podcast */}
         <FormatBlock id="podcast" first kicker={podcast.kicker} title={podcast.title} columns={podcast.columns}>
           <div className="flex flex-wrap items-start gap-6">
-            <MediaItem width={198} caption={podcast.cover.caption}>
-              <Image
-                src={podcast.cover.src}
-                alt={podcast.cover.alt}
-                width={806}
-                height={1390}
-                sizes="198px"
-                className="block aspect-[9/16] h-auto w-full rounded-[18px] object-cover shadow-[0_18px_36px_rgba(27,31,42,0.18)]"
-              />
+            <MediaItem width={170} caption={podcast.cover.caption}>
+              <PhoneFrame>
+                <Image
+                  src={podcast.cover.src}
+                  alt={podcast.cover.alt}
+                  width={806}
+                  height={1390}
+                  sizes="156px"
+                  className="block h-full w-full object-cover"
+                />
+              </PhoneFrame>
             </MediaItem>
-            <MediaItem width={198} caption={podcast.reel.caption}>
+            <MediaItem width={170} caption={podcast.reel.caption}>
               <Reel src={podcast.reel.src} poster={podcast.reel.poster} label={podcast.reel.label} />
             </MediaItem>
             <div className="flex min-w-0 flex-[1_1_280px] flex-col justify-between gap-6 rounded-[18px] bg-navy px-8 py-7 text-cream md:h-[352px]">
@@ -94,14 +97,8 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
               />
               <span className="text-[15px] font-semibold">{mm.youtube.label}</span>
             </a>
-            <MediaItem width={220} caption={mm.reel.caption}>
-              <Reel
-                src={mm.reel.src}
-                poster={mm.reel.poster}
-                label={mm.reel.label}
-                ratio="391 / 626"
-                fit="contain"
-              />
+            <MediaItem width={170} caption={mm.reel.caption}>
+              <Reel src={mm.reel.src} poster={mm.reel.poster} label={mm.reel.label} />
             </MediaItem>
             <MediaItem width={282} caption={mm.carousel.caption}>
               <Carousel slides={mm.carousel.slides} label="Marketplace Monday carousel" labels={ui.carousel} sizes="282px" />
@@ -131,7 +128,7 @@ export default function BrandContentPage({ lang }: { lang: Lang }) {
             {accelerate.items.map((item) => (
               <MediaItem
                 key={item.tag}
-                width={item.kind === "image" ? 352 : 198}
+                width={item.kind === "image" ? 352 : 170}
                 tag={item.tag}
                 caption={item.caption}
               >

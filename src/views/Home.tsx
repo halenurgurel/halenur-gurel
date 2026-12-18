@@ -48,6 +48,7 @@ export default function Home({ lang }: { lang: Lang }) {
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
               <span className="font-hand text-2xl text-gold">{home.sayHi}</span>
               <SocialLinks
+                variant="circle-light"
                 links={[
                   { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
                   { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },

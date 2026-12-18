@@ -3,6 +3,7 @@ import Footer from "@/components/layout/Footer";
 import PageHero from "@/components/layout/PageHero";
 import NextCase from "@/components/ui/NextCase";
 import Reel from "@/components/ui/Reel";
+import SocialLinks from "@/components/ui/SocialLinks";
 import { Container, Label, SectionHeading } from "@/components/ui/Section";
 import { getContent, localHref, type Lang } from "@/lib/i18n";
 
@@ -104,16 +105,36 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
         <div className="flex min-w-0 flex-[999_1_420px] flex-col gap-5">
           <SectionHeading title={mc.profileTitle} />
           <p className="m-0 max-w-[560px] text-lg leading-[1.7] text-muted">{mc.profileText}</p>
-          <a
-            href={contact.instagram}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="self-start border-b-[1.5px] border-current pb-0.5 text-[15px] font-semibold"
-          >
-            {ui.seeOnInstagram}
-          </a>
+          <SocialLinks
+            variant="circle"
+            links={[
+              { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
+              { kind: "tiktok", href: contact.tiktok, label: ui.social.tiktok },
+              { kind: "youtube", href: contact.youtube, label: ui.social.youtube },
+            ]}
+          />
+          <div className="mt-2 flex max-w-[560px] flex-wrap items-center justify-between gap-5 rounded-[20px] bg-navy px-8 py-7 text-cream">
+            <div className="flex min-w-0 flex-col gap-1.5">
+              <span className="font-hand text-[26px] leading-none text-gold">{mc.creatorPortfolio.note}</span>
+              <span className="font-display text-[22px] font-semibold leading-[1.25]">{mc.creatorPortfolio.title}</span>
+            </div>
+            <a
+              href={contact.creatorSite}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="whitespace-nowrap rounded-full bg-coral-dark px-6 py-3.5 text-[15px] font-semibold text-white transition-opacity hover:opacity-85"
+            >
+              {mc.creatorPortfolio.button}
+            </a>
+          </div>
         </div>
-        <div className="flex w-full max-w-full flex-[0_1_360px] justify-center rounded bg-[#8f3322] p-7">
+        <a
+          href={contact.instagram}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={mc.profileImage.alt}
+          className="flex w-full max-w-full flex-[0_1_360px] justify-center rounded bg-[#8f3322] p-7"
+        >
           <Image
             src={mc.profileImage.src}
             alt={mc.profileImage.alt}
@@ -122,7 +143,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
             sizes="(max-width: 768px) 60vw, 240px"
             className="h-auto max-h-[440px] w-auto md:h-[440px] max-w-full rounded-[22px] border-[5px] border-ink shadow-[0_24px_48px_rgba(0,0,0,0.35)]"
           />
-        </div>
+        </a>
       </Container>
 
       {/* Audiences */}
@@ -160,7 +181,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
             {mc.posts.map((p) => (
               <article key={p.title} className="flex flex-col gap-5 rounded bg-paper p-6">
                 <div className="flex items-start gap-5">
-                  <div className="w-[120px] flex-none sm:w-[150px]">
+                  <div className="w-[120px] flex-none sm:w-[160px]">
                     <Reel src={p.video.src} poster={p.video.poster} label={p.video.label} />
                   </div>
                   <div className="flex min-w-0 flex-1 flex-col gap-4">
