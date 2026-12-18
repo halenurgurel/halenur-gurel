@@ -841,6 +841,14 @@ export const brandContent = {
     ],
     items: [
       {
+        tag: "Bilet çekilişi",
+        kind: "video" as const,
+        src: "/images/work/eva/accelerate/giveaway.mp4",
+        poster: "/images/work/eva/accelerate/giveaway.jpg",
+        alt: "Amazon Accelerate ticket giveaway video",
+        caption: "599$ değerindeki bilet çekilişi: bir takipçimizi Accelerate'e yanımızda götürdük. Fikir, çekim ve kurgu bana ait.",
+      },
+      {
         tag: "Öncesi",
         kind: "video" as const,
         src: "/images/work/eva/accelerate/teaser.mp4",
