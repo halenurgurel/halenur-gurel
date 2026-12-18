@@ -53,7 +53,6 @@ export default function Home({ lang }: { lang: Lang }) {
                 links={[
                   { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
                   { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },
-                  { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
                 ]}
               />
             </div>

@@ -17,7 +17,6 @@ export default function Footer({ big = false, lang = "en" }: { big?: boolean; la
             links={[
               { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
               { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },
-              { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
               { kind: "github", href: contact.github, label: ui.social.github },
             ]}
           />
