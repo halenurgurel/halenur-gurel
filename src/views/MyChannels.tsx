@@ -6,6 +6,7 @@ import Reel from "@/components/ui/Reel";
 import SocialLinks from "@/components/ui/SocialLinks";
 import { Container, Label, SectionHeading } from "@/components/ui/Section";
 import { getContent, localHref, type Lang } from "@/lib/i18n";
+import Rich from "@/components/ui/Rich";
 
 
 export default function MyChannelsPage({ lang }: { lang: Lang }) {
@@ -30,7 +31,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
       <Container className="flex flex-col gap-10 pb-10 pt-24">
         <div className="flex max-w-[760px] flex-col gap-4">
           <SectionHeading title={mc.algorithmsTitle} />
-          <p className="m-0 text-lg leading-relaxed text-muted">{mc.algorithmsIntro}</p>
+          {mc.algorithmsIntro && <p className="m-0 text-lg leading-relaxed text-muted">{mc.algorithmsIntro}</p>}
         </div>
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {mc.lessons.map((l, i) => (
@@ -82,7 +83,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
                 </li>
               ))}
             </ul>
-            <span className="text-base leading-relaxed">{mc.reach.outro}</span>
+            <span className="text-base leading-relaxed"><Rich text={mc.reach.outro} lang={lang} /></span>
             <div className="flex gap-6 border-t border-[#2c3a5c] pt-4">
               {mc.reach.stats.map((s) => (
                 <div key={s.label} className="flex flex-col gap-0.5">
@@ -95,7 +96,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
                 </div>
               ))}
             </div>
-            <span className="text-[13px] leading-normal text-sub">{mc.reach.note}</span>
+            <span className="text-[13px] leading-normal text-sub"><Rich text={mc.reach.note} lang={lang} /></span>
           </div>
         </div>
       </Container>
@@ -104,7 +105,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
       <Container className="flex flex-wrap items-center gap-12 pb-10 pt-12">
         <div className="flex min-w-0 flex-[999_1_420px] flex-col gap-5">
           <SectionHeading title={mc.profileTitle} />
-          <p className="m-0 max-w-[560px] text-lg leading-[1.7] text-muted">{mc.profileText}</p>
+          <p className="m-0 max-w-[560px] text-lg leading-[1.7] text-muted"><Rich text={mc.profileText} lang={lang} /></p>
           <SocialLinks
             variant="circle"
             links={[
@@ -150,7 +151,7 @@ export default function MyChannelsPage({ lang }: { lang: Lang }) {
       <Container className="flex flex-col gap-10 pb-14 pt-16">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <SectionHeading title={mc.audiencesTitle} />
-          <p className="m-0 max-w-[560px] text-[17px] leading-[1.7] text-muted">{mc.audiencesIntro}</p>
+          <p className="m-0 max-w-[560px] text-[17px] leading-[1.7] text-muted"><Rich text={mc.audiencesIntro} lang={lang} /></p>
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,280px),1fr))] gap-4">
           {mc.audiences.map((a, i) => (

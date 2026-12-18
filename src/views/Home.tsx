@@ -9,6 +9,7 @@ import { Container, Pill } from "@/components/ui/Section";
 import SocialLinks from "@/components/ui/SocialLinks";
 import WorkCard from "@/components/ui/WorkCard";
 import { getContent, localHref, type Lang } from "@/lib/i18n";
+import Rich from "@/components/ui/Rich";
 
 const tilt = [
   { rotate: -3, mt: "md:mt-0" },
@@ -35,7 +36,7 @@ export default function Home({ lang }: { lang: Lang }) {
               {home.title}
             </h1>
             <p className="m-0 max-w-[580px] text-[19px] leading-[1.65] text-sub">
-              {home.intro}
+              <Rich text={home.intro} lang={lang} />
             </p>
             <div className="flex flex-wrap gap-3">
               <Button href={href("/work")}>{ui.home.seeMyWork}</Button>

@@ -52,7 +52,7 @@ export const nav = [
 ];
 
 export const footer = {
-  title: "Sosyal medyanızı emanet edebileceğiniz birini mi arıyorsunuz?",
+  title: "Markanızın sosyal medya hesaplarını birlikte büyütelim.",
 };
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
@@ -134,7 +134,7 @@ export const home = {
   hello: "Merhaba, ben Hale.",
   title: "Sosyal medya, yorumlardan içerik planlamasına.",
   intro:
-    "Sosyal medya ve içerik uzmanı olarak bir havayolu şirketinin DM kutusundan, B2B markanın tüm kanallarına, oradan kendi içerik üretici hesaplarıma; insanların kaydettiği ve paylaştığı içerikler üretiyorum.",
+    "Sosyal medya ve içerik uzmanı olarak bir havayolu şirketinin DM kutusundan, B2B markanın tüm kanallarına, oradan kendi içerik üretici hesaplarıma; insanların **kaydettiği ve paylaştığı içerikler** üretiyorum.",
   sayHi: "ya da bana bi' merhaba de:",
   photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gurel" },
   pillarsTitle: "Sosyal medya ekibinize neler katabilirim?",
@@ -287,7 +287,7 @@ export const journey = [
     title: "İnsanı anlamak",
     where: "Sosyoloji (İngilizce), İzmir Ekonomi Üniversitesi",
     summary: "İzmir Ekonomi Üniversitesi, Sosyoloji. Tam burslu.",
-    text: "Tam başarı bursuyla okudum. Sosyal araştırma yöntemleri, tüketici davranışı ve grupların nasıl karar aldığı üzerine çalıştım.",
+    text: "%100 başarı bursuyla okudum. Sosyal araştırma yöntemleri, tüketici davranışı ve grupların nasıl karar aldığı üzerine çalıştım.",
     gave: "insanların davranışlarının ardındaki nedenleri görmek",
     image: {
       src: "/images/journey/campus.jpg",
@@ -319,7 +319,7 @@ export const journey = [
     where: "Dijital Pazarlama Bootcamp, Digital Hub",
     summary:
       "Dijital Pazarlama Bootcamp: SEO, Meta Business, sosyal medya ve influencer pazarlaması.",
-    text: "Neler Öğrendim?\nMeta'da performans pazarlaması, Semrush ve Google Analytics ile SEO, sosyal medya pazarlaması, influencer pazarlaması ve viral içerik stratejisi.",
+    text: "^^Neler Öğrendim?^^\nMeta'da performans pazarlaması, Semrush ve Google Analytics ile SEO, sosyal medya pazarlaması, influencer pazarlaması ve viral içerik stratejisi.",
     gave: "pazarlamanın temel araçları",
     image: {
       src: "/images/journey/bootcamp.jpg",
@@ -455,7 +455,7 @@ export const workCards = [
     teaser:
       "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim projeler.",
     description:
-      "JuniusTech ve Invora'da geçen altı ay ve bu sürede geliştirdiğim altı proje: kalori takip uygulamasından terapist randevu uygulamasına.",
+      "JuniusTech ve Invora'da geçen yedi ay ve bu sürede geliştirdiğim altı proje: kalori takip uygulamasından terapist randevu uygulamasına.",
     cta: "Projeleri incele →",
     visual: {
       kind: "screens" as const,
@@ -475,7 +475,7 @@ export const workCards = [
     teaser:
       "Her şeyin başladığı yer: SunExpress için sosyal medyada müşteri hizmetleri, akışa trend fikirleri ve 2023 depreminde yaptıklarımız.",
     description:
-      "Her şeyin başladığı yer. Ekibimle birlikte üç buçuk yıl boyunca SunExpress Havayolları'nın sosyal medyadaki itibarını yönettik. Gurur duyduğumuz iki çalışma da burada: pazarlama ekibi için trend araştırmaları ve 2023 depreminde yaptıklarımız.",
+      "Her şeyin başladığı yer. Ekibimle birlikte üç buçuk yıl boyunca SunExpress Havayolları'nın sosyal medyadaki marka itibarını yönettik. Gurur duyduğumuz iki çalışma da burada: pazarlama ekibi için trend araştırmaları ve 2023 depreminde yaptıklarımız.",
     cta: "İncele →",
     visual: {
       kind: "photo" as const,
@@ -506,7 +506,7 @@ export const myChannels = {
   ],
   profileTitle: "Bugün itshalegurel Profilim",
   profileText:
-    "Manikür, makyaj ve cilt bakımı üzerine kurulu bir güzellik kanalı. Her paylaşım küçük bir deney haline getiriyorum. Bir kanca, bir format ve izleyicinin kaydırmayı bırakması için bir sebep olacak içerikler üretiyorum.",
+    "Manikür, makyaj ve cilt bakımı üzerine kurulu bir güzellik kanalı. Her paylaşım küçük bir deney haline getiriyorum. Bir kanca, bir format ve izleyicinin **kaydırmayı bırakması** için bir sebep olacak içerikler üretiyorum.",
   creatorPortfolio: {
     note: "içerik üretici portfolyom",
     title: "İçerik üretici portfolyoma göz at",
@@ -518,7 +518,7 @@ export const myChannels = {
   },
   audiencesTitle: "Kimler için içerik üretiyorum?",
   audiencesIntro:
-    "Her içeriğimi hedef kitlemin duygularına, yaşadıklarına ve sorunlarına hitap edecek şekilde kurguluyorum. İlk anda merak uyandırmak çok önemli: izleyiciyi videoda tutan, sonra kaydetmesini ya da paylaşmasını sağlayan şey de aslında bu merak.",
+    "Her içeriğimi hedef kitlemin duygularına, yaşadıklarına ve sorunlarına hitap edecek şekilde kurguluyorum. İlk anda **merak uyandırmak** çok önemli: izleyiciyi videoda tutan, sonra **kaydetmesini** ya da **paylaşmasını** sağlayan şey de aslında bu merak.",
   audiences: [
     {
       title: "Manikür ve tırnak bakımı",
@@ -561,7 +561,7 @@ export const myChannels = {
         ig: { ...IG_HALE, caption: "5 tane olayyy niteliğinde Pastel marka yaz ...", music: "manifest, Ajda Pekkan", counts: ["15,4B", "187", "648", "27B", "29,8B"] },
       },
       madeFor: "Bu yaz için yeni oje rengi arayanlar",
-      hook: "Yazı: “5 yaz ojesi” ve\nGörsel: İlk saniyeden ekranda tüm ojelerin renklerini gösterme",
+      hook: "Yazı: “5 yaz ojesi”\nGörsel: İlk saniyeden ekranda tüm ojelerin renklerini gösterme",
       whyItWorked:
         "Beş ojeyi de en başta hem tırnağımda hem fırçada gösterdim. İzleyiciler renklerin numaralarını öğrenmek için videoyu sonuna kadar izledi.",
       results: [
@@ -586,7 +586,7 @@ export const myChannels = {
         ig: { ...IG_HALE, caption: "Abla okulda sürebileceğim açık renkli oje ...", music: "", counts: ["17,4B", "96", "580", "18,4B", "40,6B"] },
       },
       madeFor: "Okula ya da işe dönerken sade ve açık renk bir oje arayanlar",
-      hook: "Yazı: “Okulda sürebileceğin 5 açık renkli oje”. Görsel: Kameraya doğru tutulan oje şişeleri",
+      hook: "Yazı: “Okulda sürebileceğin 5 açık renkli oje” Görsel: Kameraya doğru tutulan oje şişeleri",
       whyItWorked:
         "Temiz ve doğal görünen tırnaklar isteyenler için açık tonları yan yana gösterdim. Video tam olarak bu ihtiyaca cevap verdi ve 40 binden fazla kişi kaydetti.",
       results: [
@@ -633,8 +633,7 @@ export const myChannels = {
     },
   ],
   algorithmsTitle: "Sosyal medya algoritmalarından öğrendiklerim",
-  algorithmsIntro:
-    "Bu kurallar Instagram, TikTok ve YouTube Shorts için aynı şekilde geçerli. Detaylar sık değiştiği için güncel gelişmeleri sürekli takip ediyorum.",
+  algorithmsIntro: "",
   lessons: [
     {
       title: "İzleyicinin psikolojisini anla",
@@ -669,23 +668,23 @@ export const myChannels = {
       "Algoritma, izleyicinin değerli bulduğu içeriği daha fazla kişiye gösterir. Her videomu bu maddeleri karşılayacak şekilde hazırlıyorum:",
     checks: [
       "İlk 3 saniyede izleyiciyi yakalıyorum.",
-      "Kanca'dan sonra izleyici videoyu izlemeye devam ediyor.",
+      "Kanca'dan sonra kullanıcılar videoyu izlemeye devam ediyor.",
       "Tek bir soruna odaklanıp onu çözüme kavuşturuyorum.",
-      "Videonun yarısında izleyicilerin en az yarısı hâlâ izliyor.",
+      "Videonun yarısında izleyicilerin en az yarısının hâlâ izlemesi gerekiyor.",
       "Gönderilerimi kaydedilecek ya da birine gönderilecek kadar değerli hale getiriyorum.",
     ],
     outro:
-      "Beğeniler artık eskisi kadar önemli değil. Bunların hepsini karşılayan bir içerik çok daha geniş bir kitleye ulaşıyor. Bunu Instagram'ın CEO'su Adam Mosseri söylüyor.",
+      "Beğeniler artık eskisi kadar önemli değil. Bunların hepsini karşılayan bir içerik çok daha geniş bir kitleye ulaşıyor. Bunu Instagram'ın **CEO'su Adam Mosseri** söylüyor.",
     stats: [
       { value: "326B", label: "Kaydetme", highlight: true },
       { value: "173B", label: "Paylaşım", highlight: true },
       { value: "169B", label: "Beğeni", highlight: false },
     ],
-    note: "2026'da Instagram hesabımdaki içerikler beğenilmekten çok kaydedildi ve paylaşıldı.",
+    note: "2026'da Instagram hesabımdaki içerikler beğenilmekten çok **kaydedildi ve paylaşıldı.**",
   },
   upToDate: {
     label: "Instagram · güncel kalmak",
-    text: "Instagram'ın başındaki isim Adam Mosseri'yi takip ediyorum. Algoritma değişiklikleri ve ipuçları ilk olarak onun cuma günleri hikâyelerde yaptığı soru-cevaplarda ve Voice Notes kanalında paylaşılıyor.",
+    text: "Instagram'ın CEO'su Adam Mosseri'yi çok yakından takip ediyorum. Algoritma değişiklikleri ve ipuçları ilk olarak onun hesabında paylaşılıyor. Cuma günleri hikâyelerde yaptığı soru-cevaplarda ve Voice Notes kanalında Instagram algoritmasını anlamaya yönelik bir sürü bilgi ediniyorum.",
     link: {
       label: "Instagram'da @mosseri ↗",
       href: "https://www.instagram.com/mosseri/",
@@ -786,7 +785,7 @@ export const brandContent = {
       poster: "",
       label: "Marketplace Monday Reel",
       ig: { ...IG_EVA, caption: "Six platforms. One big shift ...", music: "", counts: ["11", "", "", "", ""] },
-      caption: "Reel: her platform için tek cümle",
+      caption: "Her platform için tek cümlelik reelslar",
     },
     carousel: {
       caption: "Carousel: 9 görselin tamamı için kaydır →",
@@ -874,7 +873,7 @@ export const brandContent = {
         poster: "/images/work/eva/accelerate/teaser.jpg",
         alt: "Amazon Accelerate teaser Reel",
         ig: { ...IG_EVA, caption: "We’re heading to Amazon Accelerate, and ...", music: "", counts: ["4", "", "", "", ""] },
-        caption: "Tanıtım videosu: standdaki bileklik atölyesi",
+        caption: "Accelerate Tanıtım Videosu",
       },
       {
         tag: "1. gün",
@@ -882,7 +881,7 @@ export const brandContent = {
         src: "/images/work/eva/accelerate/day-1.jpg",
         poster: "",
         alt: "Amazon Accelerate Day 1 post: come visit Eva at Booth #112",
-        caption: "1. gün postu: sizi 112 numaralı standa bekliyoruz",
+        caption: "1. gün postu: Sizi 112 numaralı standa bekliyoruz",
       },
       {
         tag: "Standda",
@@ -900,13 +899,13 @@ export const brandContent = {
         poster: "/images/work/eva/accelerate/last-day.jpg",
         alt: "Last day of Amazon Accelerate Reel",
         ig: { ...IG_EVA, caption: "Today is the last day of Amazon Accelerate ...", music: "", counts: ["11", "3", "", "", "1"] },
-        caption: "Son gün, standdan bir teşekkür mesajı",
+        caption: "Son gün, CEO'dan bir teşekkür mesajı",
       },
     ],
   },
   fullService: {
     kicker: "05 · Hizmet tanıtımı · Carousel",
-    title: "Amazon ve Shopify full service hizmetlerini anlatmak",
+    title: "Amazon ve Shopify full service hizmetlerini anlattım",
     columns: [
       {
         label: "Neden hazırladık?",
@@ -946,7 +945,7 @@ export const customerRelations = {
   kicker: "Sosyal Medya Müşteri İlişkileri · SunExpress",
   title: "Bir havayolu şirketinin sosyal medyadaki itibarını yönetmek.",
   intro:
-    "Her şeyin başladığı yer. Ekibimle birlikte üç buçuk yıl boyunca SunExpress Havayolları'nın Instagram, X ve Facebook'taki sosyal medya hesaplarını yönettik. Buradaki pozisyonum sayesinde sosyal medyaya ilgim arttı ve 2024 yazında bir dijital pazarlama bootcamp'ine katıldım.",
+    "Her şeyin başladığı yer. Ekibimle birlikte üç buçuk yıl boyunca SunExpress Havayolları'nın Instagram, X ve Facebook'taki sosyal medya hesaplarını yönettik. Buradaki pozisyonum sayesinde sosyal medyaya ilgim arttı ve 2024 yazında bir [dijital pazarlama bootcamp](/experience)'ine katıldım.",
   photo: {
     src: "/images/work/sunexpress/hq.jpg",
     alt: "Hale at SunExpress headquarters",
@@ -1007,7 +1006,7 @@ export const customerRelations = {
   },
   earthquake: {
     kicker: "02 · Kriz yönetimi · 6 Şubat 2023",
-    title: "Depremde yardıma köprü olmak",
+    title: "Depremde yardıma köprü olduk",
     columns: [
       {
         label: "Neden önemliydi?",
