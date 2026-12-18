@@ -26,13 +26,13 @@ const caveat = Caveat({
 export const metadata: Metadata = {
   metadataBase: new URL("https://halenurgurel.vercel.app"),
   title: {
-    default: "Halenur Gurel · Social media & content",
+    default: "Halenur Gurel · Social media and content specialist",
     template: "%s · Halenur Gurel",
   },
   description:
     "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
   openGraph: {
-    title: "Halenur Gurel · Social media & content",
+    title: "Halenur Gurel · Social media and content specialist",
     description:
       "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
     siteName: "Halenur Gurel",

@@ -31,6 +31,9 @@ export const contact = {
   email: "halenur.gurel@hotmail.com",
   linkedin: "https://www.linkedin.com/in/halenurgurel/",
   instagram: "https://instagram.com/itshalegurel",
+  tiktok: "https://tiktok.com/@itshalegurel",
+  youtube: "https://youtube.com/@itshalegurel",
+  creatorSite: "https://itshalegurel.vercel.app",
   github: "https://github.com/halenurgurel",
 };
 
@@ -48,10 +51,17 @@ export const footer = {
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
 export const ui = {
-  social: { email: "Email me", linkedin: "LinkedIn", instagram: "Instagram", github: "GitHub" },
+  social: {
+    email: "Email me",
+    linkedin: "LinkedIn",
+    instagram: "Instagram",
+    tiktok: "TikTok",
+    youtube: "YouTube",
+    github: "GitHub",
+  },
   langSwitch: { label: "TR", title: "Türkçe" },
   meta: {
-    siteTitle: "Halenur Gurel · Social media & content",
+    siteTitle: "Halenur Gurel · Social media and content specialist",
     description:
       "Social media and content specialist: customer relations, brand content, data and my own creator channels.",
     locale: "en_US",
@@ -81,7 +91,6 @@ export const ui = {
   next: "Next",
   backTo: "Back to",
   allWork: "All work",
-  seeOnInstagram: "See it on Instagram ↗",
   madeFor: "Made for",
   theHook: "The hook",
   whyItWorked: "Why it worked",
@@ -427,6 +436,11 @@ export const myChannels = {
   profileTitle: "The profile today",
   profileText:
     "A beauty channel built around manicure, makeup and skincare. Every post is a small test: a hook, a format, and a reason to stop scrolling.",
+  creatorPortfolio: {
+    note: "my creator portfolio",
+    title: "Take a look at my content creator portfolio",
+    button: "Visit the site ↗",
+  },
   profileImage: { src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" },
   audiencesTitle: "Who I make content for",
   audiencesIntro:
@@ -645,7 +659,7 @@ export const brandContent = {
     },
     reel: {
       src: "/images/work/eva/marketplace-monday/reel.mp4",
-      poster: "/images/work/eva/marketplace-monday/reel-cover.jpg",
+      poster: "",
       label: "Marketplace Monday Reel",
       caption: "The Reel: one line per platform",
     },
