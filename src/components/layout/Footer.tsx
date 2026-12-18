@@ -12,12 +12,11 @@ export default function Footer({ big = false, lang = "en" }: { big?: boolean; la
             {footer.title}
           </h2>
           <SocialLinks
-            size="lg"
+            variant="circle-light"
             className="gap-3"
             links={[
               { kind: "email", href: `mailto:${contact.email}`, label: ui.social.email },
               { kind: "linkedin", href: contact.linkedin, label: ui.social.linkedin },
-              { kind: "instagram", href: contact.instagram, label: ui.social.instagram },
               { kind: "github", href: contact.github, label: ui.social.github },
             ]}
           />
