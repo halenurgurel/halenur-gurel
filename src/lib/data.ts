@@ -51,7 +51,7 @@ export const nav = [
 ];
 
 export const footer = {
-  title: "Looking for someone to own your social?",
+  title: "Let's grow your brand's social media together.",
 };
 
 /* Small interface texts: buttons, labels, page titles in the browser tab. */
@@ -133,7 +133,7 @@ export const home = {
   hello: "Hi, I'm Hale.",
   title: "Social media, from the comment box to the content plan.",
   intro:
-    "Social media and content specialist. From an airline's DMs to a B2B brand's every channel to my own creator accounts, I make content people save and share.",
+    "Social media and content specialist. From an airline's DMs to a B2B brand's every channel to my own creator accounts, I make **content people save and share**.",
   sayHi: "or say hi:",
   photo: { src: "/halenur-gurel.jpg", alt: "Portrait of Halenur Gurel" },
   pillarsTitle: "What I bring to a social team",
@@ -285,7 +285,7 @@ export const journey = [
     title: "Studying people",
     where: "BA Sociology (English), İzmir University of Economics",
     summary: "BA Sociology, İzmir University of Economics. Full scholarship.",
-    text: "Full merit scholarship. Social research methods, consumer behaviour and how groups make decisions.",
+    text: "100% merit scholarship. Social research methods, consumer behaviour and how groups make decisions.",
     gave: "why people do what they do",
     image: { src: "/images/journey/campus.jpg", alt: "Graduation day", position: "center 30%", wide: false },
   },
@@ -306,7 +306,7 @@ export const journey = [
     where: "Digital Marketing Bootcamp, Digital Hub",
     summary:
       "Digital Marketing Bootcamp: SEO, Meta Business, Social Media and Influencer Marketing.",
-    text: "Performance marketing on Meta, SEO with Semrush and Google Analytics, Social Media Marketing, Influencer Marketing and Viral Content Strategy.",
+    text: "^^What I learned^^\nPerformance marketing on Meta, SEO with Semrush and Google Analytics, Social Media Marketing, Influencer Marketing and Viral Content Strategy.",
     gave: "the marketing toolbox",
     image: { src: "/images/journey/bootcamp.jpg", alt: "Digital Marketing Bootcamp certificate", position: "center", wide: true },
   },
@@ -402,7 +402,7 @@ export const workCards = [
     title: "Building products with React and Next.js",
     teaser: "Half a year at JuniusTech and Invora, and the projects I built along the way.",
     description:
-      "Half a year at JuniusTech and Invora, and the six projects I built along the way, from a calorie tracker to a therapist booking app.",
+      "Seven months at JuniusTech and Invora, and the six projects I built along the way, from a calorie tracker to a therapist booking app.",
     cta: "See the projects →",
     visual: {
       kind: "screens" as const,
@@ -422,7 +422,7 @@ export const workCards = [
     teaser:
       "Where it all started: social customer care for SunExpress, trend ideas for the feed, and our response to the 2023 earthquake.",
     description:
-      "Where it all started. Three and a half years looking after SunExpress Airlines' reputation with my team, plus two things we're proud of: trend research for the marketing team and our response to the 2023 earthquake.",
+      "Where it all started. Three and a half years looking after SunExpress Airlines' brand reputation with my team, plus two things we're proud of: trend research for the marketing team and our response to the 2023 earthquake.",
     cta: "See the work →",
     visual: {
       kind: "photo" as const,
@@ -448,7 +448,7 @@ export const myChannels = {
   ],
   profileTitle: "The profile today",
   profileText:
-    "A beauty channel built around manicure, makeup and skincare. Every post is a small test: a hook, a format, and a reason to stop scrolling.",
+    "A beauty channel built around manicure, makeup and skincare. Every post is a small test: a hook, a format, and a reason to **stop scrolling**.",
   creatorPortfolio: {
     note: "my creator portfolio",
     title: "Take a look at my content creator portfolio",
@@ -457,7 +457,7 @@ export const myChannels = {
   profileImage: { src: "/images/work/instagram-profile.jpg", alt: "itshalegurel Instagram profile" },
   audiencesTitle: "Who I make content for",
   audiencesIntro:
-    "Every post either solves a problem or teaches something, and I design it around what the viewer gets out of it. When someone finds the answer to their own problem in a post, they save it, share it, and it spreads.",
+    "Every post either solves a problem or teaches something, and I design it around what the viewer gets out of it. When someone finds the answer to their own problem in a post, they **save it**, **share it**, and it spreads.",
   audiences: [
     {
       title: "Manicure & nail care",
@@ -544,8 +544,7 @@ export const myChannels = {
     },
   ],
   algorithmsTitle: "What I've learned about the social media algorithms",
-  algorithmsIntro:
-    "These rules hold on Instagram, TikTok and YouTube Shorts alike. The details change often, so I keep checking them.",
+  algorithmsIntro: "",
   lessons: [
     {
       title: "Know the viewer's psychology",
@@ -580,22 +579,22 @@ export const myChannels = {
       "The algorithm pushes a post further when viewers find it valuable. I build every video to pass these checks:",
     checks: [
       "It holds the viewer in the first 3 seconds.",
-      "They keep watching after the hook.",
+      "Users keep watching after the hook.",
       "It takes one problem and carries it through to a solution.",
-      "At least half of viewers are still watching at the halfway point.",
+      "At least half of viewers need to still be watching at the halfway point.",
       "It's valuable enough to save, or to send to someone.",
     ],
-    outro: "Likes matter less now. When a post does all of this, it reaches a much wider audience.",
+    outro: "Likes matter less now. When a post does all of this, it reaches a much wider audience. That comes from **Instagram's CEO Adam Mosseri**.",
     stats: [
       { value: "326K", label: "Saves", highlight: true },
       { value: "173K", label: "Shares", highlight: true },
       { value: "169K", label: "Likes", highlight: false },
     ],
-    note: "My Instagram in 2026: people saved and shared my posts more often than they liked them.",
+    note: "My Instagram in 2026: people **saved and shared** my posts more often than they liked them.",
   },
   upToDate: {
     label: "Instagram · staying up to date",
-    text: "I follow Adam Mosseri, the head of Instagram. His Friday Q&As in Stories and his Voice Notes channel are where algorithm changes and tips show up first.",
+    text: "I follow Instagram's CEO Adam Mosseri very closely. Algorithm changes and tips show up on his account first, and his Friday Q&As in Stories and his Voice Notes channel teach me a lot about how the Instagram algorithm works.",
     link: { label: "@mosseri on Instagram ↗", href: "https://www.instagram.com/mosseri/" },
   },
 };
@@ -676,7 +675,7 @@ export const brandContent = {
       poster: "",
       label: "Marketplace Monday Reel",
       ig: { ...IG_EVA, caption: "Six platforms. One big shift ...", music: "", counts: ["11", "", "", "", ""] },
-      caption: "The Reel: one line per platform",
+      caption: "Reels with one line per platform",
     },
     carousel: {
       caption: "The carousel: swipe for all 9 slides →",
@@ -743,7 +742,7 @@ export const brandContent = {
         poster: "/images/work/eva/accelerate/teaser.jpg",
         alt: "Amazon Accelerate teaser Reel",
         ig: { ...IG_EVA, caption: "We’re heading to Amazon Accelerate, and ...", music: "", counts: ["4", "", "", "", ""] },
-        caption: "The teaser: a hands-on bracelet bar at the booth",
+        caption: "The Accelerate teaser video",
       },
       {
         tag: "Day 1",
@@ -769,13 +768,13 @@ export const brandContent = {
         poster: "/images/work/eva/accelerate/last-day.jpg",
         alt: "Last day of Amazon Accelerate Reel",
         ig: { ...IG_EVA, caption: "Today is the last day of Amazon Accelerate ...", music: "", counts: ["11", "3", "", "", "1"] },
-        caption: "The last day, with a thank-you from the booth",
+        caption: "The last day, with a thank-you from our CEO",
       },
     ],
   },
   fullService: {
     kicker: "05 · Service · Carousels",
-    title: "Explaining the Amazon & Shopify full service",
+    title: "I explained the Amazon & Shopify full service",
     columns: [
       {
         label: "Why we made it",
@@ -813,7 +812,7 @@ export const customerRelations = {
   kicker: "Social Media Customer Relations · SunExpress",
   title: "Managing an airline's reputation on social.",
   intro:
-    "Where it all started. For three and a half years my team and I looked after SunExpress Airlines' reputation on Instagram, X and Facebook. The role got me hooked on social media, and in summer 2024 I took a digital marketing bootcamp alongside it.",
+    "Where it all started. For three and a half years my team and I looked after SunExpress Airlines' reputation on Instagram, X and Facebook. The role got me hooked on social media, and in summer 2024 I took a [digital marketing bootcamp](/experience) alongside it.",
   photo: { src: "/images/work/sunexpress/hq.jpg", alt: "Hale at SunExpress headquarters", caption: "where it all started" },
   facts: [
     { label: "Role", value: "Social Media Customer Relations Specialist" },
@@ -858,7 +857,7 @@ export const customerRelations = {
   },
   earthquake: {
     kicker: "02 · Crisis response · 6 February 2023",
-    title: "A bridge to help after the earthquake",
+    title: "We became a bridge to help after the earthquake",
     columns: [
       {
         label: "Why it mattered",

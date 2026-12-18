@@ -8,6 +8,7 @@ import Reel from "@/components/ui/Reel";
 import StatBand from "@/components/ui/StatBand";
 import { Container } from "@/components/ui/Section";
 import { getContent, localHref, type Lang } from "@/lib/i18n";
+import Rich from "@/components/ui/Rich";
 
 
 function Post({ post }: { post: { src: string; alt: string; caption: string } }) {
@@ -38,7 +39,7 @@ export default function CustomerRelationsPage({ lang }: { lang: Lang }) {
             <div className="flex min-w-0 flex-[1_1_560px] flex-col gap-[22px]">
               <span className="font-hand text-[30px] text-gold">{cr.kicker}</span>
               <h1 className="title-xl m-0 max-w-[1000px]">{cr.title}</h1>
-              <p className="m-0 max-w-[640px] text-[19px] leading-[1.65] text-sub">{cr.intro}</p>
+              <p className="m-0 max-w-[640px] text-[19px] leading-[1.65] text-sub"><Rich text={cr.intro} lang={lang} /></p>
             </div>
             <div className="relative mx-auto flex-none rotate-2 bg-paper px-3 pb-11 pt-3 shadow-[0_24px_48px_rgba(0,0,0,0.35)] md:mx-0">
               <Image

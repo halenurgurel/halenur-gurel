@@ -5,6 +5,7 @@ import Polaroid from "@/components/ui/Polaroid";
 import { Container } from "@/components/ui/Section";
 import { cx } from "@/lib/cx";
 import { fill, getContent, localHref, type Lang } from "@/lib/i18n";
+import Rich from "@/components/ui/Rich";
 
 
 const rotations = [-3, 2, -2, 3, -2, 2, -3];
@@ -54,7 +55,7 @@ export default function JourneyPage({ lang }: { lang: Lang }) {
                   {c.title}
                 </h2>
                 <span className="text-[15px] font-semibold text-muted">{c.where}</span>
-                <p className="m-0 whitespace-pre-line text-lg leading-[1.7]">{c.text}</p>
+                <p className="m-0 whitespace-pre-line text-lg leading-[1.7]"><Rich text={c.text} lang={lang} /></p>
                 <span className="font-hand text-[26px] text-coral-dark">
                   {ui.journey.gave}
                   {c.gave}

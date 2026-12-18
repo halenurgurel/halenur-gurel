@@ -71,15 +71,15 @@ a:hover {
   font-size: clamp(32px, 4vw, 56px);
 }
 
-/* Desktop: show the whole site at 80%, as if the browser were zoomed out, so the hero fits
+/* Desktop: show the whole site at 88% (80% plus 10%, Hale Dec 18), as if the browser were zoomed out, so the hero fits
    on one screen and pages read as a whole. Shorter laptop screens get a little more. Phones and tablets are unchanged. */
 @media (min-width: 1024px) {
   html {
-    zoom: 0.8;
+    zoom: 0.88;
   }
 }
 @media (min-width: 1024px) and (max-height: 760px) {
   html {
-    zoom: 0.72;
+    zoom: 0.79;
   }
 }
