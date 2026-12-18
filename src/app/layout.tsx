@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Caveat, Inter, Syne } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
+import BackToTop from "@/components/ui/BackToTop";
 import "./globals.css";
 
 const inter = Inter({
@@ -59,6 +60,7 @@ export default function RootLayout({
     >
       <body className="min-h-screen antialiased">
         {children}
+        <BackToTop />
         <Analytics />
       </body>
     </html>
