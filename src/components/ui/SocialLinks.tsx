@@ -82,9 +82,9 @@ export default function SocialLinks({
   className?: string;
 }) {
   const circle = variant !== "bare";
-  const box = circle ? "size-[52px] rounded-full" : size === "lg" ? "size-14" : "size-11";
+  const box = circle ? "size-11 rounded-full" : size === "lg" ? "size-14" : "size-11";
   const colors = variant === "circle" ? "bg-navy text-cream" : variant === "circle-light" ? "bg-cream text-navy" : "text-cream";
-  const icon = circle ? 26 : size === "lg" ? 34 : 26;
+  const icon = circle ? 24 : size === "lg" ? 34 : 26;
   return (
     <div className={cx("flex flex-wrap gap-2.5", className)}>
       {links.map(({ kind, href, label }) => {
